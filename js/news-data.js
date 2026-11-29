@@ -1,6 +1,6 @@
 // ============================================================
 //  news-data.js — GRC Prep Studio
-//  Aggiornato automaticamente il 2026-11-28 16:03 UTC
+//  Aggiornato automaticamente il 2026-11-29 16:06 UTC
 //  Script: update_news.py | GitHub Actions
 // ============================================================
 
@@ -222,6 +222,18 @@ const NEWS = [
     "link": "https://www.darkreading.com/cybersecurity-operations/cyber-insurers-see-new-ai-divide"
   },
   {
+    "id": "news-a0730b99",
+    "date": "2026-11-25",
+    "dateLabel": "Nov 25, 2026",
+    "category": "Security",
+    "titleEN": "AI Is Exposing Problems Security Has Lived With for Years",
+    "titleIT": "AI Is Exposing Problems Security Has Lived With for Years",
+    "excerptEN": "At Cyber Week 2026, conversations centered on how AI is cutting the time security teams have to respond to threats and exposing gaps in how organizations detect and fix risks.",
+    "excerptIT": "[Sicurezza] At Cyber Week 2026, conversations centered on how AI is cutting the time security teams have to respond to threats and exposing gaps in how organizations detect and fix risks.",
+    "icon": "🔐",
+    "link": "https://www.darkreading.com/cyber-risk/ai-is-exposing-problems-security-has-lived-with-for-years"
+  },
+  {
     "id": "news-ef4961bb",
     "date": "2026-11-25",
     "dateLabel": "Nov 25, 2026",
@@ -234,16 +246,16 @@ const NEWS = [
     "link": "https://www.schneier.com/blog/archives/2026/11/tracking-incidents-of-hacking-using-ai-tools.html"
   },
   {
-    "id": "news-870c8f05",
+    "id": "news-728f147b",
     "date": "2026-11-24",
     "dateLabel": "Nov 24, 2026",
     "category": "Security",
-    "titleEN": "Satellites Have a Ground-Level Cybersecurity Problem",
-    "titleIT": "Satellites Have a Ground-Level Cybersecurity Problem",
-    "excerptEN": "Weaknesses in the ground-based infrastructure supporting satellite services are becoming more consequential as a new space race gathers pace.",
-    "excerptIT": "[Sicurezza] Weaknesses in the ground-based infrastructure supporting satellite services are becoming more consequential as a new space race gathers pace.",
+    "titleEN": "What Chasing the Holy Grail of Hacking Was Like",
+    "titleIT": "What Chasing the Holy Grail of Hacking Was Like",
+    "excerptEN": "Xint.io's Brian Pak shares how an AI system his team built surfaced a critical, unauthenticated remote-code-execution path in nginx in just 90 minutes — and why finding it raised bigger questions...",
+    "excerptIT": "[Sicurezza] Xint.io's Brian Pak shares how an AI system his team built surfaced a critical, unauthenticated remote-code-execution path in nginx in just 90 minutes — and why finding it raised...",
     "icon": "🔐",
-    "link": "https://www.darkreading.com/cyber-risk/satellites-ground-level-cybersecurity-problem"
+    "link": "https://www.darkreading.com/vulnerabilities-threats/chasing-holy-grail-hacking"
   },
   {
     "id": "news-e1a23055",
@@ -268,18 +280,6 @@ const NEWS = [
     "excerptIT": "[ISACA] The ability to demonstrate control is much more meaningful than telling regulators that a Data Protection Impact Assessment took place.",
     "icon": "🏛️",
     "link": "https://www.isaca.org/resources/news-and-trends/isaca-now-blog/2026/beyond-the-dpia-ensuring-ai-models-align-with-real-time-operations"
-  },
-  {
-    "id": "news-840ee393",
-    "date": "2026-11-23",
-    "dateLabel": "Nov 23, 2026",
-    "category": "Security",
-    "titleEN": "Behind the Alias: How One Researcher Unmasked a Decade of Ransomware Actors",
-    "titleIT": "Behind the Alias: How One Researcher Unmasked a Decade of Ransomware Actors",
-    "excerptEN": "Ransomware isn't slowing down. A new framework gives security teams the edge to trace attackers back to their source.",
-    "excerptIT": "[Sicurezza] Ransomware isn't slowing down. A new framework gives security teams the edge to trace attackers back to their source.",
-    "icon": "🔐",
-    "link": "https://www.darkreading.com/cybersecurity-operations/alias-researcher-unmasked-ransomware-actors"
   },
   {
     "id": "news-5939c80e",
