@@ -1,77 +1,173 @@
 // ============================================================
 //  news-data.js — GRC Prep Studio
-//  Aggiornato automaticamente il 2026-11-29 16:06 UTC
+//  Aggiornato automaticamente il 2026-11-30 20:04 UTC
 //  Script: update_news.py | GitHub Actions
 // ============================================================
 
 const NEWS = [
   {
-    "id": "news-ca6e93f2",
-    "date": "2026-11-27",
-    "dateLabel": "Nov 27, 2026",
+    "id": "news-8a730f27",
+    "date": "2026-11-30",
+    "dateLabel": "Nov 30, 2026",
     "category": "Security",
-    "titleEN": "Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign",
-    "titleIT": "Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign",
-    "excerptEN": "A Vietnam-sponsored hacking group has been attributed to attacks targeting Southeast Asian military, government, and legislative organizations with an aim to gather intelligence on South China Sea...",
-    "excerptIT": "[Sicurezza] A Vietnam-sponsored hacking group has been attributed to attacks targeting Southeast Asian military, government, and legislative organizations with an aim to gather intelligence...",
+    "titleEN": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware",
+    "titleIT": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware",
+    "excerptEN": "Cybersecurity researchers have disclosed details of a technique called Weight2Shell that causes two machines running the same artificial intelligence (AI) model and loading identical weights to...",
+    "excerptIT": "[Sicurezza] Cybersecurity researchers have disclosed details of a technique called Weight2Shell that causes two machines running the same artificial intelligence (AI) model and loading...",
     "icon": "🔐",
-    "link": "https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html"
+    "link": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html"
   },
   {
-    "id": "news-5cb2f81f",
-    "date": "2026-11-27",
-    "dateLabel": "Nov 27, 2026",
+    "id": "news-60ba6fed",
+    "date": "2026-11-30",
+    "dateLabel": "Nov 30, 2026",
     "category": "Security",
-    "titleEN": "Microsoft Store App Found Delivering Vinci RAT Capable of Remote System Control",
-    "titleIT": "Microsoft Store App Found Delivering Vinci RAT Capable of Remote System Control",
-    "excerptEN": "Cybersecurity researchers have disclosed details of a cyber attack in which a threat actor leveraged a Microsoft Store application to deliver a remote access trojan (RAT) called Vinci RAT. The...",
-    "excerptIT": "[Sicurezza] Cybersecurity researchers have disclosed details of a cyber attack in which a threat actor leveraged a Microsoft Store application to deliver a remote access trojan (RAT) called...",
+    "titleEN": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps",
+    "titleIT": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps",
+    "excerptEN": "A botnet called GreedyRat has spent years hijacking cheap Android TV boxes and selling their owners' internet bandwidth, XLab, the threat research team of Chinese cybersecurity company QiAnXin, said...",
+    "excerptIT": "[Sicurezza] A botnet called GreedyRat has spent years hijacking cheap Android TV boxes and selling their owners' internet bandwidth, XLab, the threat research team of Chinese cybersecurity...",
     "icon": "🔐",
-    "link": "https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html"
+    "link": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html"
   },
   {
-    "id": "news-c8704612",
-    "date": "2026-11-27",
-    "dateLabel": "Nov 27, 2026",
+    "id": "news-9447aeb9",
+    "date": "2026-11-30",
+    "dateLabel": "Nov 30, 2026",
     "category": "Security",
-    "titleEN": "Hackers Trojanize Official Q-Dir and DesktopOK Downloads to Deliver Remote Access Malware",
-    "titleIT": "Hackers Trojanize Official Q-Dir and DesktopOK Downloads to Deliver Remote Access Malware",
-    "excerptEN": "Cybersecurity researchers have disclosed details of a software supply chain attack that has tampered with Q-Dir and DesktopOK installation files distributed via the official SoftwareOK website....",
-    "excerptIT": "[Sicurezza] Cybersecurity researchers have disclosed details of a software supply chain attack that has tampered with Q-Dir and DesktopOK installation files distributed via the official...",
+    "titleEN": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported",
+    "titleIT": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported",
+    "excerptEN": "A breach at easyDNS has exposed the AWS keys customers stored with the Canadian domain registrar and DNS provider, along with customer contact data and password hashes from its easyMail service. The...",
+    "excerptIT": "[Sicurezza] A breach at easyDNS has exposed the AWS keys customers stored with the Canadian domain registrar and DNS provider, along with customer contact data and password hashes from its...",
     "icon": "🔐",
-    "link": "https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html"
+    "link": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html"
   },
   {
-    "id": "news-f6297a25",
-    "date": "2026-11-27",
-    "dateLabel": "Nov 27, 2026",
+    "id": "news-2a260a69",
+    "date": "2026-11-30",
+    "dateLabel": "Nov 30, 2026",
     "category": "Security",
-    "titleEN": "Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators",
-    "titleIT": "Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators",
-    "excerptEN": "Attackers using AI agents have broken into computer systems at Swiss organizations in four of five confirmed attacks, the first such cases in the country, the country's cybersecurity agency said...",
-    "excerptIT": "[Sicurezza] Attackers using AI agents have broken into computer systems at Swiss organizations in four of five confirmed attacks, the first such cases in the country, the country's...",
+    "titleEN": "⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+    "titleIT": "⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+    "excerptEN": "A job interview, a payment email, a software update. It's getting harder to tell which parts of a normal workday need a second look. Even a real login page can be part of a scam, and a trusted...",
+    "excerptIT": "[Sicurezza] A job interview, a payment email, a software update. It's getting harder to tell which parts of a normal workday need a second look. Even a real login page can be part of a scam,...",
     "icon": "🔐",
-    "link": "https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html"
+    "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html"
   },
   {
-    "id": "news-17fbd252",
-    "date": "2026-11-27",
-    "dateLabel": "Nov 27, 2026",
+    "id": "news-6b84b4a1",
+    "date": "2026-11-30",
+    "dateLabel": "Nov 30, 2026",
     "category": "Security",
-    "titleEN": "Unpatched Cacti Zero-Day Enables RCE in Just Four HTTP Requests via Guest Access",
-    "titleIT": "Unpatched Cacti Zero-Day Enables RCE in Just Four HTTP Requests via Guest Access",
-    "excerptEN": "Details have emerged about a new zero-day vulnerability in Cacti, an open-source network monitoring tool, that could be exploited to achieve remote code execution. The proof-of-concept (PoC) exploit,...",
-    "excerptIT": "[Sicurezza] Details have emerged about a new zero-day vulnerability in Cacti, an open-source network monitoring tool, that could be exploited to achieve remote code execution. The...",
+    "titleEN": "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials",
+    "titleIT": "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials",
+    "excerptEN": "A critical vulnerability in the RabbitMQ message broker allows anyone who can reach the management port to mint privileged access tokens without credentials on deployments that use the management...",
+    "excerptIT": "[Sicurezza] A critical vulnerability in the RabbitMQ message broker allows anyone who can reach the management port to mint privileged access tokens without credentials on deployments that...",
     "icon": "🔐",
-    "link": "https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html"
+    "link": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html"
   },
   {
-    "id": "news-53ece134",
+    "id": "news-f76de5b3",
+    "date": "2026-11-30",
+    "dateLabel": "Nov 30, 2026",
+    "category": "Security",
+    "titleEN": "'TrojanPony' Targets AI Coding Tools, Sends Malware Galloping Across 400+ Repos",
+    "titleIT": "'TrojanPony' Targets AI Coding Tools, Sends Malware Galloping Across 400+ Repos",
+    "excerptEN": "Attackers are threatening the software supply chain via poisoned coding-agent skills and plug-ins, and MopsStealer infections are still spreading.",
+    "excerptIT": "[Sicurezza] Attackers are threatening the software supply chain via poisoned coding-agent skills and plug-ins, and MopsStealer infections are still spreading.",
+    "icon": "🔐",
+    "link": "https://www.darkreading.com/application-security/trojanpony-ai-coding-tools-malware-400-repos"
+  },
+  {
+    "id": "news-45621b4f",
+    "date": "2026-11-30",
+    "dateLabel": "Nov 30, 2026",
+    "category": "Security",
+    "titleEN": "Will AI Break Cryptography This Week?",
+    "titleIT": "Will AI Break Cryptography This Week?",
+    "excerptEN": "Rumors are swirling about some cryptanalytic breakthrough from one of the AI frontier models. Meanwhile, the newly formed Cryptography Incident Review Group (CIRG) will review any cryptanalytic...",
+    "excerptIT": "[Sicurezza] Rumors are swirling about some cryptanalytic breakthrough from one of the AI frontier models. Meanwhile, the newly formed Cryptography Incident Review Group (CIRG) will review any...",
+    "icon": "🔐",
+    "link": "https://www.schneier.com/blog/archives/2026/11/will-ai-break-cryptography-this-week.html"
+  },
+  {
+    "id": "news-c8e41d7f",
+    "date": "2026-11-30",
+    "dateLabel": "Nov 30, 2026",
+    "category": "Security",
+    "titleEN": "Cyber sicurezza nazionale, la sfida non è attribuire nuove competenze ma fare sistema",
+    "titleIT": "Cyber sicurezza nazionale, la sfida non è attribuire nuove competenze ma fare sistema",
+    "excerptEN": "La cyber sicurezza italiana non ha un unico titolare istituzionale, ma si fonda sulla complementarità delle competenze. Il protocollo DORA con la Guardia di Finanza offre l'occasione per riflettere...",
+    "excerptIT": "[Sicurezza] La cyber sicurezza italiana non ha un unico titolare istituzionale, ma si fonda sulla complementarità delle competenze. Il protocollo DORA con la Guardia di Finanza offre...",
+    "icon": "🔐",
+    "link": "https://www.cybersecurity360.it/legal/cyber-sicurezza-nazionale-la-sfida-non-e-attribuire-nuove-competenze-ma-fare-sistema/"
+  },
+  {
+    "id": "news-0a5f3619",
+    "date": "2026-11-30",
+    "dateLabel": "Nov 30, 2026",
+    "category": "Security",
+    "titleEN": "Come la caccia al bug nelle patch software rischia di creare nuove vulnerabilità",
+    "titleIT": "Come la caccia al bug nelle patch software rischia di creare nuove vulnerabilità",
+    "excerptEN": "Il conteggio numerico delle correzioni negli aggiornamenti software non è un indice di sicurezza, ma un fattore di entropia che rischia di introdurre gravi regressioni nei sistemi aziendali e fornire...",
+    "excerptIT": "[Sicurezza] Il conteggio numerico delle correzioni negli aggiornamenti software non è un indice di sicurezza, ma un fattore di entropia che rischia di introdurre gravi regressioni nei sistemi...",
+    "icon": "🔐",
+    "link": "https://www.cybersecurity360.it/soluzioni-aziendali/come-la-caccia-al-bug-nelle-patch-software-rischia-di-creare-nuove-vulnerabilita/"
+  },
+  {
+    "id": "news-b06b9531",
+    "date": "2026-11-30",
+    "dateLabel": "Nov 30, 2026",
+    "category": "Security",
+    "titleEN": "Shadow AI: quando le aziende perdono il controllo su come prendono le decisioni",
+    "titleIT": "Shadow AI: quando le aziende perdono il controllo su come prendono le decisioni",
+    "excerptEN": "Se lo shadow IT rende opaco il luogo in cui si svolge un processo, la shadow AI rischia di rendere invisibile il modo in cui si formano le decisioni. Per le organizzazioni, la vera sfida non è...",
+    "excerptIT": "[Sicurezza] Se lo shadow IT rende opaco il luogo in cui si svolge un processo, la shadow AI rischia di rendere invisibile il modo in cui si formano le decisioni. Per le organizzazioni, la...",
+    "icon": "🔐",
+    "link": "https://www.cybersecurity360.it/nuove-minacce/shadow-ai-quando-le-aziende-perdono-il-controllo-su-come-prendono-le-decisioni/"
+  },
+  {
+    "id": "news-8c1a2067",
+    "date": "2026-11-30",
+    "dateLabel": "Nov 30, 2026",
+    "category": "Security",
+    "titleEN": "Con l’architettura agentica di Chrome Enterprise il browser è un’altra cosa",
+    "titleIT": "Con l’architettura agentica di Chrome Enterprise il browser è un’altra cosa",
+    "excerptEN": "Google ha dettagliato le difese multilivello per gli agenti in Chrome e le ha collocate nell’offerta a pagamento. Il browser smette di essere un client e diventa un perimetro con identità, permessi e...",
+    "excerptIT": "[Sicurezza] Google ha dettagliato le difese multilivello per gli agenti in Chrome e le ha collocate nell’offerta a pagamento. Il browser smette di essere un client e diventa un perimetro con...",
+    "icon": "🔐",
+    "link": "https://www.cybersecurity360.it/outlook/larchitettura-agentica-di-chrome-enterprise-che-rivoluziona-il-browser/"
+  },
+  {
+    "id": "news-6b4f0a87",
+    "date": "2026-11-30",
+    "dateLabel": "Nov 30, 2026",
+    "category": "Security",
+    "titleEN": "Attacco al Ministero della Cultura, sottratti dati e hash delle password",
+    "titleIT": "Attacco al Ministero della Cultura, sottratti dati e hash delle password",
+    "excerptEN": "Il Ministero della Cultura ha rilevato un attacco informatico il 24 novembre 2026: sottratti dati del sistema documentale e hash delle password di alcuni utenti. L’amministrazione invita a cambiare...",
+    "excerptIT": "[Sicurezza] Il Ministero della Cultura ha rilevato un attacco informatico il 24 novembre 2026: sottratti dati del sistema documentale e hash delle password di alcuni utenti. L’amministrazione...",
+    "icon": "🔐",
+    "link": "https://www.cybersecurity360.it/nuove-minacce/attacco-al-ministero-della-cultura-sottratti-dati-e-hash-delle-password/"
+  },
+  {
+    "id": "news-7a7764e2",
+    "date": "2026-11-30",
+    "dateLabel": "Nov 30, 2026",
+    "category": "Tech",
+    "titleEN": "Reti mobili, l’AI detta l’agenda degli investimenti. Ecco lo scenario al 2032",
+    "titleIT": "Reti mobili, l’AI detta l’agenda degli investimenti. Ecco lo scenario al 2032",
+    "excerptEN": "L’Ericsson Mobility Report: quintuplicato in 18 mesi il peso del traffico generato dalle applicazioni di intelligenza artificiale. Cresce la domanda di capacità in uplink. Attesi 6,6 miliardi di...",
+    "excerptIT": "[Tecnologia] L’Ericsson Mobility Report: quintuplicato in 18 mesi il peso del traffico generato dalle applicazioni di intelligenza artificiale. Cresce la domanda di capacità in uplink. Attesi...",
+    "icon": "📡",
+    "link": "https://www.corrierecomunicazioni.it/telco/reti-mobili-lai-detta-lagenda-degli-investimenti-ecco-lo-scenario-al-2032/"
+  },
+  {
+    "id": "news-e4902450",
     "date": "2026-11-27",
     "dateLabel": "Nov 27, 2026",
     "category": "Security",
-    "titleEN": "Matters.AI Lands India’s Largest Cybersecurity Pre-Series A Round to Fight AI Data Risks",
-    "titleIT": "Matters.AI Lands India’s Largest Cybersecurity Pre-Series A Round to Fight AI Data Risks",
+    "titleEN": "Matters.AI Lands India's Largest Cybersecurity Pre-Series A Round to Fight AI Data Risks",
+    "titleIT": "Matters.AI Lands India's Largest Cybersecurity Pre-Series A Round to Fight AI Data Risks",
     "excerptEN": "The security startup consolidates four legacy security tools into an autonomous platform that uses context-aware AI to trace sensitive data lineage, analyze user intent, and automatically remediate...",
     "excerptIT": "[Sicurezza] The security startup consolidates four legacy security tools into an autonomous platform that uses context-aware AI to trace sensitive data lineage, analyze user intent, and...",
     "icon": "🔐",
@@ -88,102 +184,6 @@ const NEWS = [
     "excerptIT": "[Sicurezza] This essay originally appeared in The Guardian . It’s an expanded version of the one I posted as “ We Get the Infrastructure We Pay For .” It’s been a bad week for our...",
     "icon": "🔐",
     "link": "https://www.schneier.com/blog/archives/2026/11/recent-outages-have-economic-causes.html"
-  },
-  {
-    "id": "news-947d6b38",
-    "date": "2026-11-27",
-    "dateLabel": "Nov 27, 2026",
-    "category": "Security",
-    "titleEN": "CRA, arrivano i primi standard europei: la sicurezza entra nel ciclo di vita del prodotto",
-    "titleIT": "CRA, arrivano i primi standard europei: la sicurezza entra nel ciclo di vita del prodotto",
-    "excerptEN": "La pubblicazione delle norme EN 40000-1-1 ed EN 40000-1-2 rappresenta un passaggio concreto nell’attuazione del Cyber Resilience Act. Non conferiscono automaticamente una presunzione di conformità,...",
-    "excerptIT": "[Sicurezza] La pubblicazione delle norme EN 40000-1-1 ed EN 40000-1-2 rappresenta un passaggio concreto nell’attuazione del Cyber Resilience Act. Non conferiscono automaticamente una...",
-    "icon": "🔐",
-    "link": "https://www.cybersecurity360.it/legal/cra-arrivano-i-primi-standard-europei-la-sicurezza-entra-nel-ciclo-di-vita-del-prodotto/"
-  },
-  {
-    "id": "news-698afa21",
-    "date": "2026-11-27",
-    "dateLabel": "Nov 27, 2026",
-    "category": "Security",
-    "titleEN": "Hacker nel cuore delle forze armate USA: quanto è grave l’attacco a Cloud One",
-    "titleIT": "Hacker nel cuore delle forze armate USA: quanto è grave l’attacco a Cloud One",
-    "excerptEN": "Hacker non identificati hanno violato Cloud One, la piattaforma multicloud dell’US Air Force. Il possibile accesso al piano di controllo, il blocco degli aggiornamenti e la natura dei dati ospitati...",
-    "excerptIT": "[Sicurezza] Hacker non identificati hanno violato Cloud One, la piattaforma multicloud dell’US Air Force. Il possibile accesso al piano di controllo, il blocco degli aggiornamenti e la natura...",
-    "icon": "🔐",
-    "link": "https://www.cybersecurity360.it/nuove-minacce/hacker-nel-cuore-delle-forze-armate-usa-quanto-e-grave-lattacco-a-cloud-one/"
-  },
-  {
-    "id": "news-5c291bad",
-    "date": "2026-11-27",
-    "dateLabel": "Nov 27, 2026",
-    "category": "Security",
-    "titleEN": "NFS2ROOT, falla critica nel kernel Linux da dodici anni: come difendersi",
-    "titleIT": "NFS2ROOT, falla critica nel kernel Linux da dodici anni: come difendersi",
-    "excerptEN": "Una falla nel server NFS del kernel Linux, presente dal 2014, può consentire accesso remoto con privilegi di root. La ricerca OpenSec e gli aggiornamenti delle distribuzioni chiariscono quali sistemi...",
-    "excerptIT": "[Sicurezza] Una falla nel server NFS del kernel Linux, presente dal 2014, può consentire accesso remoto con privilegi di root. La ricerca OpenSec e gli aggiornamenti delle distribuzioni...",
-    "icon": "🔐",
-    "link": "https://www.cybersecurity360.it/nuove-minacce/nfs2root-falla-critica-nel-kernel-linux-da-dodici-anni-come-difendersi/"
-  },
-  {
-    "id": "news-329cd858",
-    "date": "2026-11-27",
-    "dateLabel": "Nov 27, 2026",
-    "category": "Security",
-    "titleEN": "Attacchi con agenti AI, il caso ARTEX e il nuovo rischio per le imprese",
-    "titleIT": "Attacchi con agenti AI, il caso ARTEX e il nuovo rischio per le imprese",
-    "excerptEN": "L'ACN ha rilevato campagne di cyber attacchi con agenti AI in Italia e cita ARTEX, già usato in operazioni internazionali. Le intrusioni nelle infrastrutture statunitensi ed europee mostrano perché...",
-    "excerptIT": "[Sicurezza] L'ACN ha rilevato campagne di cyber attacchi con agenti AI in Italia e cita ARTEX, già usato in operazioni internazionali. Le intrusioni nelle infrastrutture statunitensi ed...",
-    "icon": "🔐",
-    "link": "https://www.cybersecurity360.it/nuove-minacce/attacchi-con-agenti-ai-il-caso-artex-e-il-nuovo-rischio-per-le-imprese/"
-  },
-  {
-    "id": "news-c9e37bcc",
-    "date": "2026-11-27",
-    "dateLabel": "Nov 27, 2026",
-    "category": "Security",
-    "titleEN": "Black Friday Proton Unlimited: sconto del 50% a 6,49 euro al mese con 500 GB di cloud crittografato, Proton VPN, Mail e Pass",
-    "titleIT": "Black Friday Proton Unlimited: sconto del 50% a 6,49 euro al mese con 500 GB di cloud crittografato, Proton VPN, Mail e Pass",
-    "excerptEN": "Proton propone per il Black Friday uno sconto del 50% sul piano annuale Unlimited. Il prezzo scende a 6,49 euro mensili, con 500 GB di spazio cloud e accesso ai principali servizi crittografati della...",
-    "excerptIT": "[Sicurezza] Proton propone per il Black Friday uno sconto del 50% sul piano annuale Unlimited. Il prezzo scende a 6,49 euro mensili, con 500 GB di spazio cloud e accesso ai principali servizi...",
-    "icon": "🔐",
-    "link": "https://www.cybersecurity360.it/cultura-cyber/black-friday-proton-unlimited-sconto-50-per-cento/"
-  },
-  {
-    "id": "news-dcb9ec6a",
-    "date": "2026-11-27",
-    "dateLabel": "Nov 27, 2026",
-    "category": "Tech",
-    "titleEN": "Pitigliano, il borgo digitale di Open Fiber conquista il premio Anci",
-    "titleIT": "Pitigliano, il borgo digitale di Open Fiber conquista il premio Anci",
-    "excerptEN": "Il Comune toscano premiato per l’applicazione dell’intelligenza artificiale alla gestione del territorio, alla sicurezza e al turismo. La fibra ottica abilita nuovi servizi anche in Abruzzo, dove...",
-    "excerptIT": "[Tecnologia] Il Comune toscano premiato per l’applicazione dell’intelligenza artificiale alla gestione del territorio, alla sicurezza e al turismo. La fibra ottica abilita nuovi servizi anche...",
-    "icon": "📡",
-    "link": "https://www.corrierecomunicazioni.it/telco/banda-ultralarga/open-fiber-in-abruzzo-oltre-160-milioni-di-euro-investiti-nella-fibra-ottica/"
-  },
-  {
-    "id": "news-29676bc3",
-    "date": "2026-11-27",
-    "dateLabel": "Nov 27, 2026",
-    "category": "Tech",
-    "titleEN": "Space economy, rischio tagli ai fondi Ue. Aschbacher: “In gioco la nostra autonomia”",
-    "titleIT": "Space economy, rischio tagli ai fondi Ue. Aschbacher: “In gioco la nostra autonomia”",
-    "excerptEN": "La proposta del presidente del Consiglio Ue, António Costa, prevede una contrazione del 30% delle risorse destinate a resilienza, sicurezza, industria della difesa e attività satellitari nel bilancio...",
-    "excerptIT": "[Tecnologia] La proposta del presidente del Consiglio Ue, António Costa, prevede una contrazione del 30% delle risorse destinate a resilienza, sicurezza, industria della difesa e attività...",
-    "icon": "📡",
-    "link": "https://www.corrierecomunicazioni.it/spaceconomy/space-economy-rischio-tagli-ai-fondi-ue-aschbacher-in-gioco-la-nostra-autonomia/"
-  },
-  {
-    "id": "news-fb1a60d4",
-    "date": "2026-11-27",
-    "dateLabel": "Nov 27, 2026",
-    "category": "Tech",
-    "titleEN": "AI: il futuro delle telco passa per smartphone, robotica e industria",
-    "titleIT": "AI: il futuro delle telco passa per smartphone, robotica e industria",
-    "excerptEN": "All’Innovation Forum di Hangzhou la GSMA delinea le prospettive di un mercato in cui convergono capacità di elaborazione locale, cloud e connettività. Standard condivisi, interoperabilità e...",
-    "excerptIT": "[Tecnologia] All’Innovation Forum di Hangzhou la GSMA delinea le prospettive di un mercato in cui convergono capacità di elaborazione locale, cloud e connettività. Standard condivisi,...",
-    "icon": "📡",
-    "link": "https://www.corrierecomunicazioni.it/telco/ai-la-sfida-delle-telco-si-gioca-su-smartphone-robotica-e-industria/"
   },
   {
     "id": "news-9a4c4720",
@@ -244,18 +244,6 @@ const NEWS = [
     "excerptIT": "[Sicurezza] Daniel Meissler is tracking incidents of AI-enhanced hacking, and the offensive harnesses the hackers are using.",
     "icon": "🔐",
     "link": "https://www.schneier.com/blog/archives/2026/11/tracking-incidents-of-hacking-using-ai-tools.html"
-  },
-  {
-    "id": "news-728f147b",
-    "date": "2026-11-24",
-    "dateLabel": "Nov 24, 2026",
-    "category": "Security",
-    "titleEN": "What Chasing the Holy Grail of Hacking Was Like",
-    "titleIT": "What Chasing the Holy Grail of Hacking Was Like",
-    "excerptEN": "Xint.io's Brian Pak shares how an AI system his team built surfaced a critical, unauthenticated remote-code-execution path in nginx in just 90 minutes — and why finding it raised bigger questions...",
-    "excerptIT": "[Sicurezza] Xint.io's Brian Pak shares how an AI system his team built surfaced a critical, unauthenticated remote-code-execution path in nginx in just 90 minutes — and why finding it raised...",
-    "icon": "🔐",
-    "link": "https://www.darkreading.com/vulnerabilities-threats/chasing-holy-grail-hacking"
   },
   {
     "id": "news-e1a23055",
@@ -330,18 +318,6 @@ const NEWS = [
     "link": "https://www.schneier.com/blog/archives/2026/11/france-is-blaming-iran-for-the-fridge-cyberattack.html"
   },
   {
-    "id": "news-20ac1f7e",
-    "date": "2026-11-17",
-    "dateLabel": "Nov 17, 2026",
-    "category": "Security",
-    "titleEN": "Formal Verification of the Signal Protocol Using AI",
-    "titleIT": "Formal Verification of the Signal Protocol Using AI",
-    "excerptEN": "This seems like a good thing: Google Deepmind researchers used agentic AI to mathematically prove, or “formally verify,” a number of the Signal protocol’s key cryptographic guarantees­a landmark...",
-    "excerptIT": "[Sicurezza] This seems like a good thing: Google Deepmind researchers used agentic AI to mathematically prove, or “formally verify,” a number of the Signal protocol’s key cryptographic...",
-    "icon": "🔐",
-    "link": "https://www.schneier.com/blog/archives/2026/11/formal-verification-of-the-signal-protocol-using-ai.html"
-  },
-  {
     "id": "news-96cfb8f7",
     "date": "2026-11-11",
     "dateLabel": "Nov 11, 2026",
@@ -364,5 +340,17 @@ const NEWS = [
     "excerptIT": "[Sicurezza] The cybercrime group Qilin has emerged as the world's most active ransomware affiliate program, claiming at least 365 victim organizations in the past three months alone. But even...",
     "icon": "🔐",
     "link": "https://krebsonsecurity.com/2026/11/who-runs-the-ransomware-group-qilin/"
+  },
+  {
+    "id": "news-600a3f77",
+    "date": "2026-11-09",
+    "dateLabel": "Nov 09, 2026",
+    "category": "ISACA",
+    "titleEN": "Auditing the Autonomous SOC",
+    "titleIT": "Auditing the Autonomous SOC",
+    "excerptEN": "The autonomous SOC already is upon us, and the corresponding assurance model needs to evolve to align with the new environment.",
+    "excerptIT": "[ISACA] The autonomous SOC already is upon us, and the corresponding assurance model needs to evolve to align with the new environment.",
+    "icon": "🏛️",
+    "link": "https://www.isaca.org/resources/news-and-trends/isaca-now-blog/2026/auditing-the-autonomous-soc"
   }
 ];
