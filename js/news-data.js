@@ -1,10 +1,190 @@
 // ============================================================
 //  news-data.js — GRC Prep Studio
-//  Aggiornato automaticamente il 2026-12-02 04:12 UTC
+//  Aggiornato automaticamente il 2026-12-03 08:50 UTC
 //  Script: update_news.py | GitHub Actions
 // ============================================================
 
 const NEWS = [
+  {
+    "id": "news-1c9adcf7",
+    "date": "2026-12-03",
+    "dateLabel": "Dec 03, 2026",
+    "category": "Security",
+    "titleEN": "NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries",
+    "titleIT": "NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries",
+    "excerptEN": "The U.S. National Security Agency yesterday told the owners, operators, and vendors of National Security Systems (NSS) to accelerate their transition to post-quantum cryptography immediately....",
+    "excerptIT": "[Sicurezza] The U.S. National Security Agency yesterday told the owners, operators, and vendors of National Security Systems (NSS) to accelerate their transition to post-quantum cryptography...",
+    "icon": "🔐",
+    "link": "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html"
+  },
+  {
+    "id": "news-2029f729",
+    "date": "2026-12-03",
+    "dateLabel": "Dec 03, 2026",
+    "category": "Security",
+    "titleEN": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication",
+    "titleIT": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication",
+    "excerptEN": "JetBrains on Wednesday disclosed a critical security flaw impacting on-premises versions of TeamCity that could be exploited to bypass authentication and take over authorized build agents. The...",
+    "excerptIT": "[Sicurezza] JetBrains on Wednesday disclosed a critical security flaw impacting on-premises versions of TeamCity that could be exploited to bypass authentication and take over authorized...",
+    "icon": "🔐",
+    "link": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html"
+  },
+  {
+    "id": "news-b7bc6637",
+    "date": "2026-12-03",
+    "dateLabel": "Dec 03, 2026",
+    "category": "Security",
+    "titleEN": "Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems",
+    "titleIT": "Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems",
+    "excerptEN": "A pro-Iranian group has been linked to a \"sustained campaign\" targeting internet-exposed industrial control systems (ICS) spanning water, wastewater, and energy organizations in the U.S. and the U.K....",
+    "excerptIT": "[Sicurezza] A pro-Iranian group has been linked to a \"sustained campaign\" targeting internet-exposed industrial control systems (ICS) spanning water, wastewater, and energy organizations in...",
+    "icon": "🔐",
+    "link": "https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html"
+  },
+  {
+    "id": "news-c543e06d",
+    "date": "2026-12-03",
+    "dateLabel": "Dec 03, 2026",
+    "category": "Security",
+    "titleEN": "AI-native networking: quando è la rete a diventare intelligente",
+    "titleIT": "AI-native networking: quando è la rete a diventare intelligente",
+    "excerptEN": "La rete è stato progettata per garantire connettività, disponibilità e prestazioni, ma l’evoluzione delle architetture cloud, la diffusione dell’edge computing e dell’intelligenza artificiale sta...",
+    "excerptIT": "[Sicurezza] La rete è stato progettata per garantire connettività, disponibilità e prestazioni, ma l’evoluzione delle architetture cloud, la diffusione dell’edge computing e dell’intelligenza...",
+    "icon": "🔐",
+    "link": "https://www.cybersecurity360.it/cultura-cyber/ai-native-networking-quando-e-la-rete-a-diventare-intelligente/"
+  },
+  {
+    "id": "news-626bd6c2",
+    "date": "2026-12-03",
+    "dateLabel": "Dec 03, 2026",
+    "category": "Security",
+    "titleEN": "Crittografia post-quantum, il rischio AI spinge USA e Big Tech ad accelerare",
+    "titleIT": "Crittografia post-quantum, il rischio AI spinge USA e Big Tech ad accelerare",
+    "excerptEN": "OpenAI, Anthropic e altre sei Big Tech sostengono l'appello USA ad accelerare la migrazione alla crittografia post-quantistica. Le ricerche AI mettono alla prova le basi matematiche degli algoritmi,...",
+    "excerptIT": "[Sicurezza] OpenAI, Anthropic e altre sei Big Tech sostengono l'appello USA ad accelerare la migrazione alla crittografia post-quantistica. Le ricerche AI mettono alla prova le basi...",
+    "icon": "🔐",
+    "link": "https://www.cybersecurity360.it/quantum-computing/crittografia-post-quantum-il-rischio-ai-spinge-usa-e-big-tech-ad-accelerare/"
+  },
+  {
+    "id": "news-ecb74157",
+    "date": "2026-12-03",
+    "dateLabel": "Dec 03, 2026",
+    "category": "Security",
+    "titleEN": "Il fornitore ha un incidente: quando partono le 24 ore della NIS2",
+    "titleIT": "Il fornitore ha un incidente: quando partono le 24 ore della NIS2",
+    "excerptEN": "Quando l'incidente nasce da un fornitore, per il cliente possono partire più orologi insieme: NIS2, GDPR, DORA. Ma le informazioni per rispettarli viaggiano con l'orologio del fornitore. Ecco chi...",
+    "excerptIT": "[Sicurezza] Quando l'incidente nasce da un fornitore, per il cliente possono partire più orologi insieme: NIS2, GDPR, DORA. Ma le informazioni per rispettarli viaggiano con l'orologio del...",
+    "icon": "🔐",
+    "link": "https://www.cybersecurity360.it/legal/il-fornitore-ha-un-incidente-quando-partono-le-24-ore-della-nis2/"
+  },
+  {
+    "id": "news-9e0817fe",
+    "date": "2026-12-02",
+    "dateLabel": "Dec 02, 2026",
+    "category": "Security",
+    "titleEN": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access",
+    "titleIT": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access",
+    "excerptEN": "Hewlett Packard Enterprise (HPE) has shipped security updates for two maximum-severity security flaws in Networking Central On-Premises (COP) that, if successfully exploited, could allow an attacker...",
+    "excerptIT": "[Sicurezza] Hewlett Packard Enterprise (HPE) has shipped security updates for two maximum-severity security flaws in Networking Central On-Premises (COP) that, if successfully exploited,...",
+    "icon": "🔐",
+    "link": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html"
+  },
+  {
+    "id": "news-1b02f66d",
+    "date": "2026-12-02",
+    "dateLabel": "Dec 02, 2026",
+    "category": "Security",
+    "titleEN": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
+    "titleIT": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
+    "excerptEN": "The maintainers of Django have released versions 6.1.4, 6.0.11, and 5.2.20 to address seven security vulnerabilities, including a critical security flaw that could potentially enable remote code...",
+    "excerptIT": "[Sicurezza] The maintainers of Django have released versions 6.1.4, 6.0.11, and 5.2.20 to address seven security vulnerabilities, including a critical security flaw that could potentially...",
+    "icon": "🔐",
+    "link": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html"
+  },
+  {
+    "id": "news-fa258842",
+    "date": "2026-12-02",
+    "dateLabel": "Dec 02, 2026",
+    "category": "Security",
+    "titleEN": "Artex Flaw Turns Websites into Platforms for Attacker Commands",
+    "titleIT": "Artex Flaw Turns Websites into Platforms for Attacker Commands",
+    "excerptEN": "A prompt-injection vulnerability in the AI penetration testing tool enables the execution of shell commands through malicious instructions on a website.",
+    "excerptIT": "[Sicurezza] A prompt-injection vulnerability in the AI penetration testing tool enables the execution of shell commands through malicious instructions on a website.",
+    "icon": "🔐",
+    "link": "https://www.darkreading.com/vulnerabilities-threats/artex-flaw-turns-websites-platforms-attacker-commands"
+  },
+  {
+    "id": "news-85f656c0",
+    "date": "2026-12-02",
+    "dateLabel": "Dec 02, 2026",
+    "category": "Security",
+    "titleEN": "API Security Weaknesses Trigger Massive Welfare Fraud in South Africa",
+    "titleIT": "API Security Weaknesses Trigger Massive Welfare Fraud in South Africa",
+    "excerptEN": "Fraudsters used an insecure application process to claim nearly half of all accounts for young adults on one Social Security program.",
+    "excerptIT": "[Sicurezza] Fraudsters used an insecure application process to claim nearly half of all accounts for young adults on one Social Security program.",
+    "icon": "🔐",
+    "link": "https://www.darkreading.com/cyberattacks-data-breaches/api-security-weaknesses-massive-welfare-fraud-south-africa"
+  },
+  {
+    "id": "news-f7a045ec",
+    "date": "2026-12-02",
+    "dateLabel": "Dec 02, 2026",
+    "category": "Security",
+    "titleEN": "Lawmakers Probe Data Security at ID Verification Firms",
+    "titleIT": "Lawmakers Probe Data Security at ID Verification Firms",
+    "excerptEN": "Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the recent data breach at IDScan.net that exposed digital...",
+    "excerptIT": "[Sicurezza] Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the recent data breach at IDScan.net...",
+    "icon": "🔐",
+    "link": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/"
+  },
+  {
+    "id": "news-8f13653e",
+    "date": "2026-12-02",
+    "dateLabel": "Dec 02, 2026",
+    "category": "Security",
+    "titleEN": "Cyber Resilience Act: la sicurezza informatica nei prodotti",
+    "titleIT": "Cyber Resilience Act: la sicurezza informatica nei prodotti",
+    "excerptEN": "Il nuovo provvedimento europeo in materia di cyber security sposta il contesto di applicazione dalle organizzazioni ai prodotti commerciali con elementi digitali. I soggetti coinvolti dovranno...",
+    "excerptIT": "[Sicurezza] Il nuovo provvedimento europeo in materia di cyber security sposta il contesto di applicazione dalle organizzazioni ai prodotti commerciali con elementi digitali. I soggetti...",
+    "icon": "🔐",
+    "link": "https://www.cybersecurity360.it/legal/cyber-resilience-act-la-sicurezza-informatica-nei-prodotti/"
+  },
+  {
+    "id": "news-4300e983",
+    "date": "2026-12-02",
+    "dateLabel": "Dec 02, 2026",
+    "category": "Security",
+    "titleEN": "SilentAir, intercettati gli Sms con autenticazione 2FA: le raccomandazioni degli operatori mobili",
+    "titleIT": "SilentAir, intercettati gli Sms con autenticazione 2FA: le raccomandazioni degli operatori mobili",
+    "excerptEN": "Dall'indagine della società svedese Enea emerge che un attore di livello statale finora sconosciuto ha preso il controllo di nodi di rete di operatori mobili in almeno sei Paesi asiatici, per deviare...",
+    "excerptIT": "[Sicurezza] Dall'indagine della società svedese Enea emerge che un attore di livello statale finora sconosciuto ha preso il controllo di nodi di rete di operatori mobili in almeno sei Paesi...",
+    "icon": "🔐",
+    "link": "https://www.cybersecurity360.it/nuove-minacce/silentair-lintercettazione-dellautenticazione-2fa-via-sms-i-protocolli-di-segnalazione-rientrano-nella-sicurezza-nazionale/"
+  },
+  {
+    "id": "news-aaf5c7ad",
+    "date": "2026-12-02",
+    "dateLabel": "Dec 02, 2026",
+    "category": "Tech",
+    "titleEN": "L’intelligenza artificiale cambia reti e servizi. La sfida è far crescere i margini",
+    "titleIT": "L’intelligenza artificiale cambia reti e servizi. La sfida è far crescere i margini",
+    "excerptEN": "Dalla trasformazione delle operations allo sviluppo di nuove competenze al servizio di una generazione di lavoratori prossimi all'inverno demografico, senza dimenticare il tema della sicurezza,...",
+    "excerptIT": "[Tecnologia] Dalla trasformazione delle operations allo sviluppo di nuove competenze al servizio di una generazione di lavoratori prossimi all'inverno demografico, senza dimenticare il tema...",
+    "icon": "📡",
+    "link": "https://www.corrierecomunicazioni.it/telco/lintelligenza-artificiale-cambia-reti-e-servizi-la-sfida-e-far-crescere-i-margini/"
+  },
+  {
+    "id": "news-f8a03b57",
+    "date": "2026-12-02",
+    "dateLabel": "Dec 02, 2026",
+    "category": "Tech",
+    "titleEN": "Da Telco a TechCo, cybersecurity, quantum e AI le nuove frontiere del business",
+    "titleIT": "Da Telco a TechCo, cybersecurity, quantum e AI le nuove frontiere del business",
+    "excerptEN": "La filiera deve ripensare i suoi modelli valorizzando la capacità di fornire servizi ICT e collaborare. Per le telco fondamentale specializzarsi in una TechCo definita e monetizzare l'offerta con...",
+    "excerptIT": "[Tecnologia] La filiera deve ripensare i suoi modelli valorizzando la capacità di fornire servizi ICT e collaborare. Per le telco fondamentale specializzarsi in una TechCo definita e...",
+    "icon": "📡",
+    "link": "https://www.corrierecomunicazioni.it/telco/da-telco-a-techco-cybersecurity-quantum-e-ai-le-nuove-frontiere-del-business/"
+  },
   {
     "id": "news-0f903d85",
     "date": "2026-12-01",
@@ -16,66 +196,6 @@ const NEWS = [
     "excerptIT": "[ISACA] ISACA’s Certified Cybersecurity Specialist™️ (CCS) is a credential designed for early-career cybersecurity professionals and IT staff transitioning into the growing cybersecurity...",
     "icon": "🏛️",
     "link": "https://www.isaca.org/resources/news-and-trends/isaca-now-blog/2026/understanding-the-certified-cybersecurity-specialist-ccs-answers-to-frequently-asked-questions"
-  },
-  {
-    "id": "news-e7a7cac3",
-    "date": "2026-12-01",
-    "dateLabel": "Dec 01, 2026",
-    "category": "Security",
-    "titleEN": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
-    "titleIT": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
-    "excerptEN": "Meta-owned WhatsApp on Monday urged Apple iOS users to update their devices to the latest version following the discovery of malware being used to infect vulnerable iPhones running older versions of...",
-    "excerptIT": "[Sicurezza] Meta-owned WhatsApp on Monday urged Apple iOS users to update their devices to the latest version following the discovery of malware being used to infect vulnerable iPhones...",
-    "icon": "🔐",
-    "link": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html"
-  },
-  {
-    "id": "news-280126b3",
-    "date": "2026-12-01",
-    "dateLabel": "Dec 01, 2026",
-    "category": "Security",
-    "titleEN": "3 Winning Moves to Grow MSSP Profits and Keep SOC Costs Under Control",
-    "titleIT": "3 Winning Moves to Grow MSSP Profits and Keep SOC Costs Under Control",
-    "excerptEN": "Growth is a double-edged sword in the MSSP business. Every new customer brings recurring revenue but also more alerts, investigations, reporting obligations, and operational expenses. Security...",
-    "excerptIT": "[Sicurezza] Growth is a double-edged sword in the MSSP business. Every new customer brings recurring revenue but also more alerts, investigations, reporting obligations, and operational...",
-    "icon": "🔐",
-    "link": "https://thehackernews.com/2026/12/3-winning-moves-to-grow-mssp-profits.html"
-  },
-  {
-    "id": "news-cafeb656",
-    "date": "2026-12-01",
-    "dateLabel": "Dec 01, 2026",
-    "category": "Security",
-    "titleEN": "ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets",
-    "titleIT": "ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets",
-    "excerptEN": "ARTEX, the autonomous AI penetration-testing tool that criminals have used this year to break into banks and other organizations worldwide, can be compromised by the systems it is sent to attack. In...",
-    "excerptIT": "[Sicurezza] ARTEX, the autonomous AI penetration-testing tool that criminals have used this year to break into banks and other organizations worldwide, can be compromised by the systems it is...",
-    "icon": "🔐",
-    "link": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html"
-  },
-  {
-    "id": "news-b43d5d6b",
-    "date": "2026-12-01",
-    "dateLabel": "Dec 01, 2026",
-    "category": "Security",
-    "titleEN": "New Protopterus Windows Spyware Found Targeting Families of Azerbaijani Political Prisoners",
-    "titleIT": "New Protopterus Windows Spyware Found Targeting Families of Azerbaijani Political Prisoners",
-    "excerptEN": "Members of Azerbaijani civil society have been the target of a campaign designed to deliver a previously undocumented Windows malware family called Protopterus. According to a joint investigation by...",
-    "excerptIT": "[Sicurezza] Members of Azerbaijani civil society have been the target of a campaign designed to deliver a previously undocumented Windows malware family called Protopterus. According to a...",
-    "icon": "🔐",
-    "link": "https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html"
-  },
-  {
-    "id": "news-31d6d431",
-    "date": "2026-12-01",
-    "dateLabel": "Dec 01, 2026",
-    "category": "Security",
-    "titleEN": "Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack",
-    "titleIT": "Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack",
-    "excerptEN": "A breach of Canada's online system for military and strategic export permits was uncovered last Wednesday, during weeks of unauthorized activity on federal networks that the government suspects...",
-    "excerptIT": "[Sicurezza] A breach of Canada's online system for military and strategic export permits was uncovered last Wednesday, during weeks of unauthorized activity on federal networks that the...",
-    "icon": "🔐",
-    "link": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html"
   },
   {
     "id": "news-5305e43d",
@@ -102,54 +222,6 @@ const NEWS = [
     "link": "https://www.schneier.com/blog/archives/2026/12/a-three-point-plan-for-ai-regulation.html"
   },
   {
-    "id": "news-7397eb24",
-    "date": "2026-12-01",
-    "dateLabel": "Dec 01, 2026",
-    "category": "Security",
-    "titleEN": "Cloud e AI, l’Europa sarà competitiva solo con regole comuni e verificabili",
-    "titleIT": "Cloud e AI, l’Europa sarà competitiva solo con regole comuni e verificabili",
-    "excerptEN": "La risposta al rischio di frammentazione è un unico quadro europeo di sovranità, che valuti i servizi su criteri espliciti e misurabili: dove risiedono i dati, chi può accedervi, come è protetta la...",
-    "excerptIT": "[Sicurezza] La risposta al rischio di frammentazione è un unico quadro europeo di sovranità, che valuti i servizi su criteri espliciti e misurabili: dove risiedono i dati, chi può accedervi,...",
-    "icon": "🔐",
-    "link": "https://www.cybersecurity360.it/legal/cloud-e-ai-leuropa-sara-competitiva-solo-con-regole-comuni-e-verificabili/"
-  },
-  {
-    "id": "news-0fd6e7ca",
-    "date": "2026-12-01",
-    "dateLabel": "Dec 01, 2026",
-    "category": "Security",
-    "titleEN": "Endpoint security: come proteggere i perimetri aziendali nell’era dell’AI",
-    "titleIT": "Endpoint security: come proteggere i perimetri aziendali nell’era dell’AI",
-    "excerptEN": "Dalle credenziali compromesse agli infostealer, fino al ransomware e alle campagne di social engineering potenziate dall'intelligenza artificiale: come evolvono le minacce agli endpoint aziendali e...",
-    "excerptIT": "[Sicurezza] Dalle credenziali compromesse agli infostealer, fino al ransomware e alle campagne di social engineering potenziate dall'intelligenza artificiale: come evolvono le minacce agli...",
-    "icon": "🔐",
-    "link": "https://www.cybersecurity360.it/soluzioni-aziendali/endpoint-security-come-proteggere-i-perimetri-aziendali-nellera-dellai/"
-  },
-  {
-    "id": "news-eddf7b5a",
-    "date": "2026-12-01",
-    "dateLabel": "Dec 01, 2026",
-    "category": "Security",
-    "titleEN": "Cyber Monday NordVPN: sconto del 78% da 2,99 euro al mese, 3 mesi extra e garanzia di rimborso di 30 giorni",
-    "titleIT": "Cyber Monday NordVPN: sconto del 78% da 2,99 euro al mese, 3 mesi extra e garanzia di rimborso di 30 giorni",
-    "excerptEN": "Il Cyber Monday NordVPN propone uno sconto del 78%, con abbonamento da 2,99 euro al mese e tre mesi aggiuntivi. L'offerta comprende funzionalità avanzate per la privacy, la protezione dai malware e...",
-    "excerptIT": "[Sicurezza] Il Cyber Monday NordVPN propone uno sconto del 78%, con abbonamento da 2,99 euro al mese e tre mesi aggiuntivi. L'offerta comprende funzionalità avanzate per la privacy, la...",
-    "icon": "🔐",
-    "link": "https://www.cybersecurity360.it/cultura-cyber/cyber-monday-nordvpn-continua-sconto-78-per-cento-3-mesi-extra/"
-  },
-  {
-    "id": "news-d0cf4f8f",
-    "date": "2026-12-01",
-    "dateLabel": "Dec 01, 2026",
-    "category": "Security",
-    "titleEN": "DPIA: come costruire la valutazione d’impatto tra GDPR e AI Act",
-    "titleIT": "DPIA: come costruire la valutazione d’impatto tra GDPR e AI Act",
-    "excerptEN": "Un modulo compilato una volta per tutte non è una DPIA. La valutazione d'impatto richiede metodo, verifiche e aggiornamenti. Il raccordo con LIA e FRIA consente di costruire un sistema di valutazioni...",
-    "excerptIT": "[Sicurezza] Un modulo compilato una volta per tutte non è una DPIA. La valutazione d'impatto richiede metodo, verifiche e aggiornamenti. Il raccordo con LIA e FRIA consente di costruire un...",
-    "icon": "🔐",
-    "link": "https://www.cybersecurity360.it/legal/privacy-dati-personali/dpia-come-costruire-la-valutazione-dimpatto-tra-gdpr-e-ai-act/"
-  },
-  {
     "id": "news-efeca1c4",
     "date": "2026-12-01",
     "dateLabel": "Dec 01, 2026",
@@ -160,42 +232,6 @@ const NEWS = [
     "excerptIT": "[Tecnologia] Il Tribunale di Colonia chiama in causa le norme sugli aiuti di Stato. Cherubini (Luiss): \"La pronuncia ci darà un orientamento\". Di Labio (Kpmg): \"Il rischio è un rinnovo...",
     "icon": "📡",
     "link": "https://www.corrierecomunicazioni.it/telco/frequenze/frequenze-tlc-il-caso-tedesco-alla-corte-ue-quali-implicazioni-per-il-rinnovo-in-italia/"
-  },
-  {
-    "id": "news-e223e15a",
-    "date": "2026-12-01",
-    "dateLabel": "Dec 01, 2026",
-    "category": "Tech",
-    "titleEN": "Neocloud, il boom dell’AI alla prova dei conti: debiti record e rischi per la filiera",
-    "titleIT": "Neocloud, il boom dell’AI alla prova dei conti: debiti record e rischi per la filiera",
-    "excerptEN": "GlobalData evidenzia la crescente esposizione finanziaria dei fornitori specializzati in capacità computazionale. I bilanci di CoreWeave e Nebius, le analisi di Fmi e Bce sui finanziamenti incrociati...",
-    "excerptIT": "[Tecnologia] GlobalData evidenzia la crescente esposizione finanziaria dei fornitori specializzati in capacità computazionale. I bilanci di CoreWeave e Nebius, le analisi di Fmi e Bce sui...",
-    "icon": "📡",
-    "link": "https://www.corrierecomunicazioni.it/digital-economy/neocloud-il-boom-dellai-alla-prova-dei-conti-debiti-record-e-rischi-per-la-filiera/"
-  },
-  {
-    "id": "news-eb4d1316",
-    "date": "2026-12-01",
-    "dateLabel": "Dec 01, 2026",
-    "category": "Tech",
-    "titleEN": "Intelligenza artificiale nella PA: la sfida è passare dalla sperimentazione al governo",
-    "titleIT": "Intelligenza artificiale nella PA: la sfida è passare dalla sperimentazione al governo",
-    "excerptEN": "Le linee guida AgID ridisegnano il modello organizzativo degli enti pubblici: strategie integrate nel PIAO, responsabilità definite, misurazione dei risultati e formazione del personale. Centrali la...",
-    "excerptIT": "[Tecnologia] Le linee guida AgID ridisegnano il modello organizzativo degli enti pubblici: strategie integrate nel PIAO, responsabilità definite, misurazione dei risultati e formazione del...",
-    "icon": "📡",
-    "link": "https://www.corrierecomunicazioni.it/pa-digitale/intelligenza-artificiale-nella-pa-la-sfida-e-passare-dalla-sperimentazione-al-governo/"
-  },
-  {
-    "id": "news-bcd7d623",
-    "date": "2026-12-01",
-    "dateLabel": "Dec 01, 2026",
-    "category": "Tech",
-    "titleEN": "Industrial AI, l’Europa punta alla leadership: le tre mosse della strategia di Bruxelles",
-    "titleIT": "Industrial AI, l’Europa punta alla leadership: le tre mosse della strategia di Bruxelles",
-    "excerptEN": "L’Industrial AI è il terreno sul quale l’Europa può conquistare la leadership globale. La presidente Von der Leyen delinea 3 priorità: tra queste il rafforzamento lungo l’intero AI tech stack , dai...",
-    "excerptIT": "[Tecnologia] L’Industrial AI è il terreno sul quale l’Europa può conquistare la leadership globale. La presidente Von der Leyen delinea 3 priorità: tra queste il rafforzamento lungo l’intero...",
-    "icon": "📡",
-    "link": "https://www.corrierecomunicazioni.it/telco/industrial-ai-leuropa-punta-alla-leadership-le-tre-mosse-della-strategia-di-bruxelles/"
   },
   {
     "id": "news-444c42f2",
@@ -234,30 +270,6 @@ const NEWS = [
     "link": "https://www.schneier.com/blog/archives/2026/11/will-ai-break-cryptography-this-week.html"
   },
   {
-    "id": "news-c8e41d7f",
-    "date": "2026-11-30",
-    "dateLabel": "Nov 30, 2026",
-    "category": "Security",
-    "titleEN": "Cyber sicurezza nazionale, la sfida non è attribuire nuove competenze ma fare sistema",
-    "titleIT": "Cyber sicurezza nazionale, la sfida non è attribuire nuove competenze ma fare sistema",
-    "excerptEN": "La cyber sicurezza italiana non ha un unico titolare istituzionale, ma si fonda sulla complementarità delle competenze. Il protocollo DORA con la Guardia di Finanza offre l'occasione per riflettere...",
-    "excerptIT": "[Sicurezza] La cyber sicurezza italiana non ha un unico titolare istituzionale, ma si fonda sulla complementarità delle competenze. Il protocollo DORA con la Guardia di Finanza offre...",
-    "icon": "🔐",
-    "link": "https://www.cybersecurity360.it/legal/cyber-sicurezza-nazionale-la-sfida-non-e-attribuire-nuove-competenze-ma-fare-sistema/"
-  },
-  {
-    "id": "news-e4902450",
-    "date": "2026-11-27",
-    "dateLabel": "Nov 27, 2026",
-    "category": "Security",
-    "titleEN": "Matters.AI Lands India's Largest Cybersecurity Pre-Series A Round to Fight AI Data Risks",
-    "titleIT": "Matters.AI Lands India's Largest Cybersecurity Pre-Series A Round to Fight AI Data Risks",
-    "excerptEN": "The security startup consolidates four legacy security tools into an autonomous platform that uses context-aware AI to trace sensitive data lineage, analyze user intent, and automatically remediate...",
-    "excerptIT": "[Sicurezza] The security startup consolidates four legacy security tools into an autonomous platform that uses context-aware AI to trace sensitive data lineage, analyze user intent, and...",
-    "icon": "🔐",
-    "link": "https://www.darkreading.com/cyber-risk/matters-india-cybersecurity-pre-series-ai-data-risks"
-  },
-  {
     "id": "news-c1341c05",
     "date": "2026-11-27",
     "dateLabel": "Nov 27, 2026",
@@ -268,18 +280,6 @@ const NEWS = [
     "excerptIT": "[Sicurezza] This essay originally appeared in The Guardian . It’s an expanded version of the one I posted as “ We Get the Infrastructure We Pay For .” It’s been a bad week for our...",
     "icon": "🔐",
     "link": "https://www.schneier.com/blog/archives/2026/11/recent-outages-have-economic-causes.html"
-  },
-  {
-    "id": "news-9a4c4720",
-    "date": "2026-11-26",
-    "dateLabel": "Nov 26, 2026",
-    "category": "Security",
-    "titleEN": "Cyprus Becomes Espionage Target for Iranian Hackers",
-    "titleIT": "Cyprus Becomes Espionage Target for Iranian Hackers",
-    "excerptEN": "A previously undocumented Iranian threat group called \"Volant Manticore\" is targeting Cypriot organizations as part of an intelligence-gathering effort for Tehran.",
-    "excerptIT": "[Sicurezza] A previously undocumented Iranian threat group called \"Volant Manticore\" is targeting Cypriot organizations as part of an intelligence-gathering effort for Tehran.",
-    "icon": "🔐",
-    "link": "https://www.darkreading.com/cyberattacks-data-breaches/cyprus-espionage-target-iranian-hackers"
   },
   {
     "id": "news-f4a20bcc",
