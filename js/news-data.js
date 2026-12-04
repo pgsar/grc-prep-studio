@@ -1,113 +1,233 @@
 // ============================================================
 //  news-data.js — GRC Prep Studio
-//  Aggiornato automaticamente il 2026-12-03 08:50 UTC
+//  Aggiornato automaticamente il 2026-12-04 15:46 UTC
 //  Script: update_news.py | GitHub Actions
 // ============================================================
 
 const NEWS = [
   {
-    "id": "news-1c9adcf7",
+    "id": "news-5aa4d870",
+    "date": "2026-12-04",
+    "dateLabel": "Dec 04, 2026",
+    "category": "Security",
+    "titleEN": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
+    "titleIT": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
+    "excerptEN": "On October 8, 2026, the developer behind ARTEX pulled the project from GitHub and said it would go closed source. By then, security vendors had already tied the LLM-driven penetration testing...",
+    "excerptIT": "[Sicurezza] On October 8, 2026, the developer behind ARTEX pulled the project from GitHub and said it would go closed source. By then, security vendors had already tied the LLM-driven...",
+    "icon": "🔐",
+    "link": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html"
+  },
+  {
+    "id": "news-9bc47998",
+    "date": "2026-12-04",
+    "dateLabel": "Dec 04, 2026",
+    "category": "Security",
+    "titleEN": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
+    "titleIT": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
+    "excerptEN": "An attacker who takes over a mailbox in Zimbra Collaboration Suite, a self-hosted email and calendar platform, can quietly retain access after the owner changes their password, cybersecurity company...",
+    "excerptIT": "[Sicurezza] An attacker who takes over a mailbox in Zimbra Collaboration Suite, a self-hosted email and calendar platform, can quietly retain access after the owner changes their password,...",
+    "icon": "🔐",
+    "link": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html"
+  },
+  {
+    "id": "news-8e885b4a",
+    "date": "2026-12-04",
+    "dateLabel": "Dec 04, 2026",
+    "category": "Security",
+    "titleEN": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
+    "titleIT": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
+    "excerptEN": "The U.K. government has announced plans to bar public sector entities and critical national infrastructure (CNI) providers from paying ransomware gangs in an attempt to tackle cybercrime and cut the...",
+    "excerptIT": "[Sicurezza] The U.K. government has announced plans to bar public sector entities and critical national infrastructure (CNI) providers from paying ransomware gangs in an attempt to tackle...",
+    "icon": "🔐",
+    "link": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html"
+  },
+  {
+    "id": "news-05f95952",
+    "date": "2026-12-04",
+    "dateLabel": "Dec 04, 2026",
+    "category": "Security",
+    "titleEN": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
+    "titleIT": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
+    "excerptEN": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Thursday added a high-severity security flaw impacting the Acronis Backup plugin for cPanel and WebHost Manager (WHM) and the...",
+    "excerptIT": "[Sicurezza] The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Thursday added a high-severity security flaw impacting the Acronis Backup plugin for cPanel and WebHost Manager...",
+    "icon": "🔐",
+    "link": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html"
+  },
+  {
+    "id": "news-6e9db859",
+    "date": "2026-12-04",
+    "dateLabel": "Dec 04, 2026",
+    "category": "Security",
+    "titleEN": "Master in cyber security, breve guida per una scelta a misura di obiettivi",
+    "titleIT": "Master in cyber security, breve guida per una scelta a misura di obiettivi",
+    "excerptEN": "I percorsi universitari italiani in sicurezza informatica con iscrizioni aperte fra dicembre e i primi del 2027 riuniti in una guida per scegliere il master in base al profilo professionale che si...",
+    "excerptIT": "[Sicurezza] I percorsi universitari italiani in sicurezza informatica con iscrizioni aperte fra dicembre e i primi del 2027 riuniti in una guida per scegliere il master in base al profilo...",
+    "icon": "🔐",
+    "link": "https://www.cybersecurity360.it/outlook/master-in-cyber-security-breve-guida-per-una-scelta-a-misura-di-obiettivi/"
+  },
+  {
+    "id": "news-910fbdb2",
+    "date": "2026-12-04",
+    "dateLabel": "Dec 04, 2026",
+    "category": "Security",
+    "titleEN": "Digital Omnibus e GDPR: dove finisce la semplificazione e dove inizia la deregolazione",
+    "titleIT": "Digital Omnibus e GDPR: dove finisce la semplificazione e dove inizia la deregolazione",
+    "excerptEN": "Semplificare il GDPR è necessario, ridurre le garanzie degli interessati non lo è. Il Digital Omnibus del Consiglio UE contiene entrambe le dinamiche: dalle notifiche dei data breach al legittimo...",
+    "excerptIT": "[Sicurezza] Semplificare il GDPR è necessario, ridurre le garanzie degli interessati non lo è. Il Digital Omnibus del Consiglio UE contiene entrambe le dinamiche: dalle notifiche dei data...",
+    "icon": "🔐",
+    "link": "https://www.cybersecurity360.it/legal/privacy-dati-personali/digital-omnibus-e-gdpr-dove-finisce-la-semplificazione-e-dove-inizia-la-deregolazione/"
+  },
+  {
+    "id": "news-6a4fd3cc",
+    "date": "2026-12-04",
+    "dateLabel": "Dec 04, 2026",
+    "category": "Security",
+    "titleEN": "Cloudflare, post-quantum entro il 2027: cosa cambia per i clienti italiani",
+    "titleIT": "Cloudflare, post-quantum entro il 2027: cosa cambia per i clienti italiani",
+    "excerptEN": "Cloudflare anticipa dal 2029 al 2027 la migrazione alla crittografia post-quantistica. I clienti italiani beneficeranno degli aggiornamenti della rete, ma devono verificare server, certificati, VPN e...",
+    "excerptIT": "[Sicurezza] Cloudflare anticipa dal 2029 al 2027 la migrazione alla crittografia post-quantistica. I clienti italiani beneficeranno degli aggiornamenti della rete, ma devono verificare...",
+    "icon": "🔐",
+    "link": "https://www.cybersecurity360.it/soluzioni-aziendali/cloudflare-post-quantum-entro-il-2027-cosa-cambia-per-i-clienti-italiani/"
+  },
+  {
+    "id": "news-e3b9e537",
+    "date": "2026-12-04",
+    "dateLabel": "Dec 04, 2026",
+    "category": "Tech",
+    "titleEN": "Spazio, accordo in Consiglio Ue sulla riforma dell’Euspa",
+    "titleIT": "Spazio, accordo in Consiglio Ue sulla riforma dell’Euspa",
+    "excerptEN": "Il regolamento ridefinisce i compiti dell’agenzia di Praga per la sicurezza dei sistemi satellitari e lo sviluppo di applicazioni commerciali. Previsti un presidio operativo 24 ore su 24 e una...",
+    "excerptIT": "[Tecnologia] Il regolamento ridefinisce i compiti dell’agenzia di Praga per la sicurezza dei sistemi satellitari e lo sviluppo di applicazioni commerciali. Previsti un presidio operativo 24...",
+    "icon": "📡",
+    "link": "https://www.corrierecomunicazioni.it/spaceconomy/spazio-accordo-in-consiglio-ue-sulla-riforma-delleuspa/"
+  },
+  {
+    "id": "news-11aaa3c5",
+    "date": "2026-12-04",
+    "dateLabel": "Dec 04, 2026",
+    "category": "Tech",
+    "titleEN": "Cybersecurity, AI e Sovranità Digitale: le nuove opportunità per le Telco",
+    "titleIT": "Cybersecurity, AI e Sovranità Digitale: le nuove opportunità per le Telco",
+    "excerptEN": "Dalla protezione delle infrastrutture alla creazione di nuovi servizi a valore aggiunto: la sicurezza diventa un abilitatore strategico per la crescita, l’innovazione e la competitività degli...",
+    "excerptIT": "[Tecnologia] Dalla protezione delle infrastrutture alla creazione di nuovi servizi a valore aggiunto: la sicurezza diventa un abilitatore strategico per la crescita, l’innovazione e la...",
+    "icon": "📡",
+    "link": "https://www.corrierecomunicazioni.it/telco/cybersecurity-ai-e-sovranita-digitale-le-nuove-opportunita-per-le-telco/"
+  },
+  {
+    "id": "news-60f72478",
+    "date": "2026-12-04",
+    "dateLabel": "Dec 04, 2026",
+    "category": "Tech",
+    "titleEN": "Telco-Techco: dalla tecnologia al risultato",
+    "titleIT": "Telco-Techco: dalla tecnologia al risultato",
+    "excerptEN": "Gli operatori possono crescere oltre la connettività integrando reti, cloud, sicurezza e intelligenza artificiale nei processi delle imprese. La Physical AI mostra cosa serve quando robot e...",
+    "excerptIT": "[Tecnologia] Gli operatori possono crescere oltre la connettività integrando reti, cloud, sicurezza e intelligenza artificiale nei processi delle imprese. La Physical AI mostra cosa serve...",
+    "icon": "📡",
+    "link": "https://www.corrierecomunicazioni.it/telco/telco-techco-dalla-tecnologia-al-risultato/"
+  },
+  {
+    "id": "news-8dc54175",
+    "date": "2026-12-04",
+    "dateLabel": "Dec 04, 2026",
+    "category": "Tech",
+    "titleEN": "Cybersecurity, l’ecosistema nazionale dipende ancora troppo dalle tecnologie straniere",
+    "titleIT": "Cybersecurity, l’ecosistema nazionale dipende ancora troppo dalle tecnologie straniere",
+    "excerptEN": "Lo studio di Acn e Politecnico di Milano mappa 1.537 imprese della filiera. Il 42% delle grandi organizzazioni destina oltre metà del budget per la sicurezza a soluzioni di fornitori fuori...",
+    "excerptIT": "[Tecnologia] Lo studio di Acn e Politecnico di Milano mappa 1.537 imprese della filiera. Il 42% delle grandi organizzazioni destina oltre metà del budget per la sicurezza a soluzioni di...",
+    "icon": "📡",
+    "link": "https://www.corrierecomunicazioni.it/cyber-security/cybersecurity-lecosistema-nazionale-dipende-ancora-troppo-dalle-tecnologie-straniere/"
+  },
+  {
+    "id": "news-78e25591",
+    "date": "2026-12-04",
+    "dateLabel": "Dec 04, 2026",
+    "category": "Tech",
+    "titleEN": "Crittografia post-quantistica, le big tech chiedono di accelerare",
+    "titleIT": "Crittografia post-quantistica, le big tech chiedono di accelerare",
+    "excerptEN": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI e Oracle sostengono l’appello Usa per adottare gli standard del Nist. A spingere Washington a rivedere i tempi sono anche i progressi...",
+    "excerptIT": "[Tecnologia] Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI e Oracle sostengono l’appello Usa per adottare gli standard del Nist. A spingere Washington a rivedere i tempi sono...",
+    "icon": "📡",
+    "link": "https://www.corrierecomunicazioni.it/digital-economy/crittografia-post-quantistica-le-big-tech-chiedono-di-accelerare/"
+  },
+  {
+    "id": "news-ce969f89",
     "date": "2026-12-03",
     "dateLabel": "Dec 03, 2026",
     "category": "Security",
-    "titleEN": "NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries",
-    "titleIT": "NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries",
-    "excerptEN": "The U.S. National Security Agency yesterday told the owners, operators, and vendors of National Security Systems (NSS) to accelerate their transition to post-quantum cryptography immediately....",
-    "excerptIT": "[Sicurezza] The U.S. National Security Agency yesterday told the owners, operators, and vendors of National Security Systems (NSS) to accelerate their transition to post-quantum cryptography...",
+    "titleEN": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories",
+    "titleIT": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories",
+    "excerptEN": "It takes months to build trust with a business. It takes a few minutes for a bot to find a vulnerable server. Criminals are making money at both speeds, and this week's stories show just how...",
+    "excerptIT": "[Sicurezza] It takes months to build trust with a business. It takes a few minutes for a bot to find a vulnerable server. Criminals are making money at both speeds, and this week's stories...",
     "icon": "🔐",
-    "link": "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html"
+    "link": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html"
   },
   {
-    "id": "news-2029f729",
+    "id": "news-c9c4d27c",
     "date": "2026-12-03",
     "dateLabel": "Dec 03, 2026",
     "category": "Security",
-    "titleEN": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication",
-    "titleIT": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication",
-    "excerptEN": "JetBrains on Wednesday disclosed a critical security flaw impacting on-premises versions of TeamCity that could be exploited to bypass authentication and take over authorized build agents. The...",
-    "excerptIT": "[Sicurezza] JetBrains on Wednesday disclosed a critical security flaw impacting on-premises versions of TeamCity that could be exploited to bypass authentication and take over authorized...",
+    "titleEN": "UK to Ban Ransom Payments & Mandate Incident Reporting",
+    "titleIT": "UK to Ban Ransom Payments & Mandate Incident Reporting",
+    "excerptEN": "Long heralded as a good idea in theory, Britain will be the first to test whether banning ransom payments actually works.",
+    "excerptIT": "[Sicurezza] Long heralded as a good idea in theory, Britain will be the first to test whether banning ransom payments actually works.",
     "icon": "🔐",
-    "link": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html"
+    "link": "https://www.darkreading.com/cybersecurity-operations/uk-ban-ransom-payments-mandate-incident-reporting"
   },
   {
-    "id": "news-b7bc6637",
+    "id": "news-bed2bd8b",
     "date": "2026-12-03",
     "dateLabel": "Dec 03, 2026",
     "category": "Security",
-    "titleEN": "Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems",
-    "titleIT": "Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems",
-    "excerptEN": "A pro-Iranian group has been linked to a \"sustained campaign\" targeting internet-exposed industrial control systems (ICS) spanning water, wastewater, and energy organizations in the U.S. and the U.K....",
-    "excerptIT": "[Sicurezza] A pro-Iranian group has been linked to a \"sustained campaign\" targeting internet-exposed industrial control systems (ICS) spanning water, wastewater, and energy organizations in...",
+    "titleEN": "What We Missed: 1Password Breached Via GitHub Account",
+    "titleIT": "What We Missed: 1Password Breached Via GitHub Account",
+    "excerptEN": "In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, including a series of high-profile breaches against US government networks.",
+    "excerptIT": "[Sicurezza] In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, including a series of high-profile breaches against US government networks.",
     "icon": "🔐",
-    "link": "https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html"
+    "link": "https://www.darkreading.com/cyberattacks-data-breaches/what-we-missed-1password-breached-via-github-account"
   },
   {
-    "id": "news-c543e06d",
+    "id": "news-c2b110d1",
     "date": "2026-12-03",
     "dateLabel": "Dec 03, 2026",
     "category": "Security",
-    "titleEN": "AI-native networking: quando è la rete a diventare intelligente",
-    "titleIT": "AI-native networking: quando è la rete a diventare intelligente",
-    "excerptEN": "La rete è stato progettata per garantire connettività, disponibilità e prestazioni, ma l’evoluzione delle architetture cloud, la diffusione dell’edge computing e dell’intelligenza artificiale sta...",
-    "excerptIT": "[Sicurezza] La rete è stato progettata per garantire connettività, disponibilità e prestazioni, ma l’evoluzione delle architetture cloud, la diffusione dell’edge computing e dell’intelligenza...",
+    "titleEN": "NSA Urging Rapid Transition to Post-Quantum Cryptography",
+    "titleIT": "NSA Urging Rapid Transition to Post-Quantum Cryptography",
+    "excerptEN": "The NSA just published a press release —”NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems”: Frontier SI companies have engaged with the U.S....",
+    "excerptIT": "[Sicurezza] The NSA just published a press release —”NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems”: Frontier SI companies have engaged...",
     "icon": "🔐",
-    "link": "https://www.cybersecurity360.it/cultura-cyber/ai-native-networking-quando-e-la-rete-a-diventare-intelligente/"
+    "link": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html"
   },
   {
-    "id": "news-626bd6c2",
+    "id": "news-7265cdb2",
     "date": "2026-12-03",
     "dateLabel": "Dec 03, 2026",
     "category": "Security",
-    "titleEN": "Crittografia post-quantum, il rischio AI spinge USA e Big Tech ad accelerare",
-    "titleIT": "Crittografia post-quantum, il rischio AI spinge USA e Big Tech ad accelerare",
-    "excerptEN": "OpenAI, Anthropic e altre sei Big Tech sostengono l'appello USA ad accelerare la migrazione alla crittografia post-quantistica. Le ricerche AI mettono alla prova le basi matematiche degli algoritmi,...",
-    "excerptIT": "[Sicurezza] OpenAI, Anthropic e altre sei Big Tech sostengono l'appello USA ad accelerare la migrazione alla crittografia post-quantistica. Le ricerche AI mettono alla prova le basi...",
+    "titleEN": "Cybersecurity in Italia, perché troppo budget va all’estero",
+    "titleIT": "Cybersecurity in Italia, perché troppo budget va all’estero",
+    "excerptEN": "Il rapporto ACN-Politecnico di Milano fotografa la cybersecurity in Italia: il 42% delle grandi organizzazioni spende oltre metà del budget in soluzioni extraeuropee. Una filiera forte...",
+    "excerptIT": "[Sicurezza] Il rapporto ACN-Politecnico di Milano fotografa la cybersecurity in Italia: il 42% delle grandi organizzazioni spende oltre metà del budget in soluzioni extraeuropee. Una filiera...",
     "icon": "🔐",
-    "link": "https://www.cybersecurity360.it/quantum-computing/crittografia-post-quantum-il-rischio-ai-spinge-usa-e-big-tech-ad-accelerare/"
+    "link": "https://www.cybersecurity360.it/cybersecurity-nazionale/cybersecurity-in-italia-il-42-spende-oltre-meta-del-budget-fuori-europa/"
   },
   {
-    "id": "news-ecb74157",
+    "id": "news-cd320f44",
     "date": "2026-12-03",
     "dateLabel": "Dec 03, 2026",
     "category": "Security",
-    "titleEN": "Il fornitore ha un incidente: quando partono le 24 ore della NIS2",
-    "titleIT": "Il fornitore ha un incidente: quando partono le 24 ore della NIS2",
-    "excerptEN": "Quando l'incidente nasce da un fornitore, per il cliente possono partire più orologi insieme: NIS2, GDPR, DORA. Ma le informazioni per rispettarli viaggiano con l'orologio del fornitore. Ecco chi...",
-    "excerptIT": "[Sicurezza] Quando l'incidente nasce da un fornitore, per il cliente possono partire più orologi insieme: NIS2, GDPR, DORA. Ma le informazioni per rispettarli viaggiano con l'orologio del...",
+    "titleEN": "Carte rubate con l’AI: molte ancora attive, 18mila italiane esposte",
+    "titleIT": "Carte rubate con l’AI: molte ancora attive, 18mila italiane esposte",
+    "excerptEN": "Il furto di carte di pagamento con agenti AI ha esposto i dati di 18.313 carte attribuite a emittenti italiani. Secondo SOCRadar, diversi emittenti confermano che molte carte del campione mondiale...",
+    "excerptIT": "[Sicurezza] Il furto di carte di pagamento con agenti AI ha esposto i dati di 18.313 carte attribuite a emittenti italiani. Secondo SOCRadar, diversi emittenti confermano che molte carte del...",
     "icon": "🔐",
-    "link": "https://www.cybersecurity360.it/legal/il-fornitore-ha-un-incidente-quando-partono-le-24-ore-della-nis2/"
+    "link": "https://www.cybersecurity360.it/nuove-minacce/carte-rubate-con-lai-molte-ancora-attive-18mila-italiane-esposte/"
   },
   {
-    "id": "news-9e0817fe",
+    "id": "news-00e454da",
     "date": "2026-12-02",
     "dateLabel": "Dec 02, 2026",
     "category": "Security",
-    "titleEN": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access",
-    "titleIT": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access",
-    "excerptEN": "Hewlett Packard Enterprise (HPE) has shipped security updates for two maximum-severity security flaws in Networking Central On-Premises (COP) that, if successfully exploited, could allow an attacker...",
-    "excerptIT": "[Sicurezza] Hewlett Packard Enterprise (HPE) has shipped security updates for two maximum-severity security flaws in Networking Central On-Premises (COP) that, if successfully exploited,...",
-    "icon": "🔐",
-    "link": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html"
-  },
-  {
-    "id": "news-1b02f66d",
-    "date": "2026-12-02",
-    "dateLabel": "Dec 02, 2026",
-    "category": "Security",
-    "titleEN": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
-    "titleIT": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
-    "excerptEN": "The maintainers of Django have released versions 6.1.4, 6.0.11, and 5.2.20 to address seven security vulnerabilities, including a critical security flaw that could potentially enable remote code...",
-    "excerptIT": "[Sicurezza] The maintainers of Django have released versions 6.1.4, 6.0.11, and 5.2.20 to address seven security vulnerabilities, including a critical security flaw that could potentially...",
-    "icon": "🔐",
-    "link": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html"
-  },
-  {
-    "id": "news-fa258842",
-    "date": "2026-12-02",
-    "dateLabel": "Dec 02, 2026",
-    "category": "Security",
-    "titleEN": "Artex Flaw Turns Websites into Platforms for Attacker Commands",
-    "titleIT": "Artex Flaw Turns Websites into Platforms for Attacker Commands",
+    "titleEN": "Artex Flaw Turns Websites Into Platforms for Attacker Commands",
+    "titleIT": "Artex Flaw Turns Websites Into Platforms for Attacker Commands",
     "excerptEN": "A prompt-injection vulnerability in the AI penetration testing tool enables the execution of shell commands through malicious instructions on a website.",
     "excerptIT": "[Sicurezza] A prompt-injection vulnerability in the AI penetration testing tool enables the execution of shell commands through malicious instructions on a website.",
     "icon": "🔐",
@@ -136,54 +256,6 @@ const NEWS = [
     "excerptIT": "[Sicurezza] Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the recent data breach at IDScan.net...",
     "icon": "🔐",
     "link": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/"
-  },
-  {
-    "id": "news-8f13653e",
-    "date": "2026-12-02",
-    "dateLabel": "Dec 02, 2026",
-    "category": "Security",
-    "titleEN": "Cyber Resilience Act: la sicurezza informatica nei prodotti",
-    "titleIT": "Cyber Resilience Act: la sicurezza informatica nei prodotti",
-    "excerptEN": "Il nuovo provvedimento europeo in materia di cyber security sposta il contesto di applicazione dalle organizzazioni ai prodotti commerciali con elementi digitali. I soggetti coinvolti dovranno...",
-    "excerptIT": "[Sicurezza] Il nuovo provvedimento europeo in materia di cyber security sposta il contesto di applicazione dalle organizzazioni ai prodotti commerciali con elementi digitali. I soggetti...",
-    "icon": "🔐",
-    "link": "https://www.cybersecurity360.it/legal/cyber-resilience-act-la-sicurezza-informatica-nei-prodotti/"
-  },
-  {
-    "id": "news-4300e983",
-    "date": "2026-12-02",
-    "dateLabel": "Dec 02, 2026",
-    "category": "Security",
-    "titleEN": "SilentAir, intercettati gli Sms con autenticazione 2FA: le raccomandazioni degli operatori mobili",
-    "titleIT": "SilentAir, intercettati gli Sms con autenticazione 2FA: le raccomandazioni degli operatori mobili",
-    "excerptEN": "Dall'indagine della società svedese Enea emerge che un attore di livello statale finora sconosciuto ha preso il controllo di nodi di rete di operatori mobili in almeno sei Paesi asiatici, per deviare...",
-    "excerptIT": "[Sicurezza] Dall'indagine della società svedese Enea emerge che un attore di livello statale finora sconosciuto ha preso il controllo di nodi di rete di operatori mobili in almeno sei Paesi...",
-    "icon": "🔐",
-    "link": "https://www.cybersecurity360.it/nuove-minacce/silentair-lintercettazione-dellautenticazione-2fa-via-sms-i-protocolli-di-segnalazione-rientrano-nella-sicurezza-nazionale/"
-  },
-  {
-    "id": "news-aaf5c7ad",
-    "date": "2026-12-02",
-    "dateLabel": "Dec 02, 2026",
-    "category": "Tech",
-    "titleEN": "L’intelligenza artificiale cambia reti e servizi. La sfida è far crescere i margini",
-    "titleIT": "L’intelligenza artificiale cambia reti e servizi. La sfida è far crescere i margini",
-    "excerptEN": "Dalla trasformazione delle operations allo sviluppo di nuove competenze al servizio di una generazione di lavoratori prossimi all'inverno demografico, senza dimenticare il tema della sicurezza,...",
-    "excerptIT": "[Tecnologia] Dalla trasformazione delle operations allo sviluppo di nuove competenze al servizio di una generazione di lavoratori prossimi all'inverno demografico, senza dimenticare il tema...",
-    "icon": "📡",
-    "link": "https://www.corrierecomunicazioni.it/telco/lintelligenza-artificiale-cambia-reti-e-servizi-la-sfida-e-far-crescere-i-margini/"
-  },
-  {
-    "id": "news-f8a03b57",
-    "date": "2026-12-02",
-    "dateLabel": "Dec 02, 2026",
-    "category": "Tech",
-    "titleEN": "Da Telco a TechCo, cybersecurity, quantum e AI le nuove frontiere del business",
-    "titleIT": "Da Telco a TechCo, cybersecurity, quantum e AI le nuove frontiere del business",
-    "excerptEN": "La filiera deve ripensare i suoi modelli valorizzando la capacità di fornire servizi ICT e collaborare. Per le telco fondamentale specializzarsi in una TechCo definita e monetizzare l'offerta con...",
-    "excerptIT": "[Tecnologia] La filiera deve ripensare i suoi modelli valorizzando la capacità di fornire servizi ICT e collaborare. Per le telco fondamentale specializzarsi in una TechCo definita e...",
-    "icon": "📡",
-    "link": "https://www.corrierecomunicazioni.it/telco/da-telco-a-techco-cybersecurity-quantum-e-ai-le-nuove-frontiere-del-business/"
   },
   {
     "id": "news-0f903d85",
@@ -220,42 +292,6 @@ const NEWS = [
     "excerptIT": "[Sicurezza] This essay was written with Nathan E. Sanders, and originally appeared in The Guardian . This month’s elections demonstrated the American public’s urgent demand for change. But...",
     "icon": "🔐",
     "link": "https://www.schneier.com/blog/archives/2026/12/a-three-point-plan-for-ai-regulation.html"
-  },
-  {
-    "id": "news-efeca1c4",
-    "date": "2026-12-01",
-    "dateLabel": "Dec 01, 2026",
-    "category": "Tech",
-    "titleEN": "Frequenze Tlc, il caso tedesco alla Corte Ue: implicazioni per il rinnovo in Italia?",
-    "titleIT": "Frequenze Tlc, il caso tedesco alla Corte Ue: implicazioni per il rinnovo in Italia?",
-    "excerptEN": "Il Tribunale di Colonia chiama in causa le norme sugli aiuti di Stato. Cherubini (Luiss): \"La pronuncia ci darà un orientamento\". Di Labio (Kpmg): \"Il rischio è un rinnovo italiano che finisce in...",
-    "excerptIT": "[Tecnologia] Il Tribunale di Colonia chiama in causa le norme sugli aiuti di Stato. Cherubini (Luiss): \"La pronuncia ci darà un orientamento\". Di Labio (Kpmg): \"Il rischio è un rinnovo...",
-    "icon": "📡",
-    "link": "https://www.corrierecomunicazioni.it/telco/frequenze/frequenze-tlc-il-caso-tedesco-alla-corte-ue-quali-implicazioni-per-il-rinnovo-in-italia/"
-  },
-  {
-    "id": "news-444c42f2",
-    "date": "2026-11-30",
-    "dateLabel": "Nov 30, 2026",
-    "category": "Security",
-    "titleEN": "The CISO's Evolving Role: From Risk to Resilience",
-    "titleIT": "The CISO's Evolving Role: From Risk to Resilience",
-    "excerptEN": "In this video, Renee Guttmann, longtime former CISO, reflects on more than three decades in cybersecurity, sharing lessons on building security programs at major global companies and how being a...",
-    "excerptIT": "[Sicurezza] In this video, Renee Guttmann, longtime former CISO, reflects on more than three decades in cybersecurity, sharing lessons on building security programs at major global companies...",
-    "icon": "🔐",
-    "link": "https://www.darkreading.com/cybersecurity-operations/ciso-evolving-role-risk-resilience"
-  },
-  {
-    "id": "news-f76de5b3",
-    "date": "2026-11-30",
-    "dateLabel": "Nov 30, 2026",
-    "category": "Security",
-    "titleEN": "'TrojanPony' Targets AI Coding Tools, Sends Malware Galloping Across 400+ Repos",
-    "titleIT": "'TrojanPony' Targets AI Coding Tools, Sends Malware Galloping Across 400+ Repos",
-    "excerptEN": "Attackers are threatening the software supply chain via poisoned coding-agent skills and plug-ins, and MopsStealer infections are still spreading.",
-    "excerptIT": "[Sicurezza] Attackers are threatening the software supply chain via poisoned coding-agent skills and plug-ins, and MopsStealer infections are still spreading.",
-    "icon": "🔐",
-    "link": "https://www.darkreading.com/application-security/trojanpony-ai-coding-tools-malware-400-repos"
   },
   {
     "id": "news-45621b4f",
@@ -306,18 +342,6 @@ const NEWS = [
     "link": "https://www.schneier.com/blog/archives/2026/11/tracking-incidents-of-hacking-using-ai-tools.html"
   },
   {
-    "id": "news-e1a23055",
-    "date": "2026-11-24",
-    "dateLabel": "Nov 24, 2026",
-    "category": "Security",
-    "titleEN": "We Get the Infrastructure We Pay For",
-    "titleIT": "We Get the Infrastructure We Pay For",
-    "excerptEN": "This essay originally appeared as part of a round table in The Free Press entitled “Is America’s Infrastructure Under Attack?” Microsoft, the FAA, banks, United Airlines, the NSA—it’s been a really...",
-    "excerptIT": "[Sicurezza] This essay originally appeared as part of a round table in The Free Press entitled “Is America’s Infrastructure Under Attack?” Microsoft, the FAA, banks, United Airlines, the...",
-    "icon": "🔐",
-    "link": "https://www.schneier.com/blog/archives/2026/11/we-get-the-infrastructure-we-pay-for.html"
-  },
-  {
     "id": "news-9da028b4",
     "date": "2026-11-23",
     "dateLabel": "Nov 23, 2026",
@@ -340,29 +364,5 @@ const NEWS = [
     "excerptIT": "[Sicurezza] The chief technology officer and co-founder of ransomwarehelp.com, a six year old Florida business that claimed to use \"advanced cryptographic tools\" to restore data locked by...",
     "icon": "🔐",
     "link": "https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/"
-  },
-  {
-    "id": "news-9eec6556",
-    "date": "2026-11-19",
-    "dateLabel": "Nov 19, 2026",
-    "category": "ISACA",
-    "titleEN": "Exploring ISACA’s COBIT 7: How the Refreshed Framework Continues to Evolve",
-    "titleIT": "Exploring ISACA’s COBIT 7: How the Refreshed Framework Continues to Evolve",
-    "excerptEN": "ISACA's refreshed COBIT framework, COBIT 7, provides updates to the globally respected framework to make it more comprehensive, accessible and practical.",
-    "excerptIT": "[ISACA] ISACA's refreshed COBIT framework, COBIT 7, provides updates to the globally respected framework to make it more comprehensive, accessible and practical.",
-    "icon": "🏛️",
-    "link": "https://www.isaca.org/resources/news-and-trends/isaca-now-blog/2026/how-the-refreshed-framework-continues-to-evolve"
-  },
-  {
-    "id": "news-f9f5bec9",
-    "date": "2026-11-18",
-    "dateLabel": "Nov 18, 2026",
-    "category": "Security",
-    "titleEN": "Attackers Used Optimizely to A/B Test Malware on Top Websites",
-    "titleIT": "Attackers Used Optimizely to A/B Test Malware on Top Websites",
-    "excerptEN": "At least 178 top web destinations unwittingly served a variety of malware exploits against visitors over the past 24 hours thanks to a security vulnerability involving Optimizely, a company that...",
-    "excerptIT": "[Sicurezza] At least 178 top web destinations unwittingly served a variety of malware exploits against visitors over the past 24 hours thanks to a security vulnerability involving Optimizely,...",
-    "icon": "🔐",
-    "link": "https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/"
   }
 ];
