@@ -1,10 +1,58 @@
 // ============================================================
 //  news-data.js — GRC Prep Studio
-//  Aggiornato automaticamente il 2026-12-04 15:46 UTC
+//  Aggiornato automaticamente il 2026-12-05 16:14 UTC
 //  Script: update_news.py | GitHub Actions
 // ============================================================
 
 const NEWS = [
+  {
+    "id": "news-ac481b55",
+    "date": "2026-12-05",
+    "dateLabel": "Dec 05, 2026",
+    "category": "Security",
+    "titleEN": "The State of Cybersecurity in the Age of AI",
+    "titleIT": "The State of Cybersecurity in the Age of AI",
+    "excerptEN": "Insights and innovations from the companies shaping what comes next Featuring: Cybersecurity is entering a period of rapid change. Cloud environments, interconnected applications, digital assets, and...",
+    "excerptIT": "[Sicurezza] Insights and innovations from the companies shaping what comes next Featuring: Cybersecurity is entering a period of rapid change. Cloud environments, interconnected applications,...",
+    "icon": "🔐",
+    "link": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html"
+  },
+  {
+    "id": "news-eb779cb1",
+    "date": "2026-12-05",
+    "dateLabel": "Dec 05, 2026",
+    "category": "Security",
+    "titleEN": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+    "titleIT": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+    "excerptEN": "The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild. The vulnerabilities,...",
+    "excerptIT": "[Sicurezza] The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild. The...",
+    "icon": "🔐",
+    "link": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html"
+  },
+  {
+    "id": "news-ee527f1d",
+    "date": "2026-12-05",
+    "dateLabel": "Dec 05, 2026",
+    "category": "Security",
+    "titleEN": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+    "titleIT": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+    "excerptEN": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API...",
+    "excerptIT": "[Sicurezza] The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft...",
+    "icon": "🔐",
+    "link": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html"
+  },
+  {
+    "id": "news-fb99b213",
+    "date": "2026-12-04",
+    "dateLabel": "Dec 04, 2026",
+    "category": "Security",
+    "titleEN": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
+    "titleIT": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
+    "excerptEN": "Cybersecurity researchers have discovered a previously undocumented plugin associated with a backdoor called EAGERBEE that has been put to use in attacks targeting Russian and Belarusian entities...",
+    "excerptIT": "[Sicurezza] Cybersecurity researchers have discovered a previously undocumented plugin associated with a backdoor called EAGERBEE that has been put to use in attacks targeting Russian and...",
+    "icon": "🔐",
+    "link": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html"
+  },
   {
     "id": "news-5aa4d870",
     "date": "2026-12-04",
@@ -18,40 +66,16 @@ const NEWS = [
     "link": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html"
   },
   {
-    "id": "news-9bc47998",
+    "id": "news-b64ec9d6",
     "date": "2026-12-04",
     "dateLabel": "Dec 04, 2026",
     "category": "Security",
-    "titleEN": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
-    "titleIT": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
-    "excerptEN": "An attacker who takes over a mailbox in Zimbra Collaboration Suite, a self-hosted email and calendar platform, can quietly retain access after the owner changes their password, cybersecurity company...",
-    "excerptIT": "[Sicurezza] An attacker who takes over a mailbox in Zimbra Collaboration Suite, a self-hosted email and calendar platform, can quietly retain access after the owner changes their password,...",
+    "titleEN": "Pressure Mounts for PQC Migration as AI Finds Cracks in Cryptographic Armor",
+    "titleIT": "Pressure Mounts for PQC Migration as AI Finds Cracks in Cryptographic Armor",
+    "excerptEN": "US government agencies, tech companies, and cybersecurity experts warn of new weaknesses in widespread encryption standards, though the details remain unclear.",
+    "excerptIT": "[Sicurezza] US government agencies, tech companies, and cybersecurity experts warn of new weaknesses in widespread encryption standards, though the details remain unclear.",
     "icon": "🔐",
-    "link": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html"
-  },
-  {
-    "id": "news-8e885b4a",
-    "date": "2026-12-04",
-    "dateLabel": "Dec 04, 2026",
-    "category": "Security",
-    "titleEN": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
-    "titleIT": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
-    "excerptEN": "The U.K. government has announced plans to bar public sector entities and critical national infrastructure (CNI) providers from paying ransomware gangs in an attempt to tackle cybercrime and cut the...",
-    "excerptIT": "[Sicurezza] The U.K. government has announced plans to bar public sector entities and critical national infrastructure (CNI) providers from paying ransomware gangs in an attempt to tackle...",
-    "icon": "🔐",
-    "link": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html"
-  },
-  {
-    "id": "news-05f95952",
-    "date": "2026-12-04",
-    "dateLabel": "Dec 04, 2026",
-    "category": "Security",
-    "titleEN": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
-    "titleIT": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
-    "excerptEN": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Thursday added a high-severity security flaw impacting the Acronis Backup plugin for cPanel and WebHost Manager (WHM) and the...",
-    "excerptIT": "[Sicurezza] The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Thursday added a high-severity security flaw impacting the Acronis Backup plugin for cPanel and WebHost Manager...",
-    "icon": "🔐",
-    "link": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html"
+    "link": "https://www.darkreading.com/cybersecurity-operations/us-post-quantum-encryption-warning-ai-cracks-armor"
   },
   {
     "id": "news-6e9db859",
@@ -76,18 +100,6 @@ const NEWS = [
     "excerptIT": "[Sicurezza] Semplificare il GDPR è necessario, ridurre le garanzie degli interessati non lo è. Il Digital Omnibus del Consiglio UE contiene entrambe le dinamiche: dalle notifiche dei data...",
     "icon": "🔐",
     "link": "https://www.cybersecurity360.it/legal/privacy-dati-personali/digital-omnibus-e-gdpr-dove-finisce-la-semplificazione-e-dove-inizia-la-deregolazione/"
-  },
-  {
-    "id": "news-6a4fd3cc",
-    "date": "2026-12-04",
-    "dateLabel": "Dec 04, 2026",
-    "category": "Security",
-    "titleEN": "Cloudflare, post-quantum entro il 2027: cosa cambia per i clienti italiani",
-    "titleIT": "Cloudflare, post-quantum entro il 2027: cosa cambia per i clienti italiani",
-    "excerptEN": "Cloudflare anticipa dal 2029 al 2027 la migrazione alla crittografia post-quantistica. I clienti italiani beneficeranno degli aggiornamenti della rete, ma devono verificare server, certificati, VPN e...",
-    "excerptIT": "[Sicurezza] Cloudflare anticipa dal 2029 al 2027 la migrazione alla crittografia post-quantistica. I clienti italiani beneficeranno degli aggiornamenti della rete, ma devono verificare...",
-    "icon": "🔐",
-    "link": "https://www.cybersecurity360.it/soluzioni-aziendali/cloudflare-post-quantum-entro-il-2027-cosa-cambia-per-i-clienti-italiani/"
   },
   {
     "id": "news-e3b9e537",
@@ -150,18 +162,6 @@ const NEWS = [
     "link": "https://www.corrierecomunicazioni.it/digital-economy/crittografia-post-quantistica-le-big-tech-chiedono-di-accelerare/"
   },
   {
-    "id": "news-ce969f89",
-    "date": "2026-12-03",
-    "dateLabel": "Dec 03, 2026",
-    "category": "Security",
-    "titleEN": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories",
-    "titleIT": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories",
-    "excerptEN": "It takes months to build trust with a business. It takes a few minutes for a bot to find a vulnerable server. Criminals are making money at both speeds, and this week's stories show just how...",
-    "excerptIT": "[Sicurezza] It takes months to build trust with a business. It takes a few minutes for a bot to find a vulnerable server. Criminals are making money at both speeds, and this week's stories...",
-    "icon": "🔐",
-    "link": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html"
-  },
-  {
     "id": "news-c9c4d27c",
     "date": "2026-12-03",
     "dateLabel": "Dec 03, 2026",
@@ -196,30 +196,6 @@ const NEWS = [
     "excerptIT": "[Sicurezza] The NSA just published a press release —”NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems”: Frontier SI companies have engaged...",
     "icon": "🔐",
     "link": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html"
-  },
-  {
-    "id": "news-7265cdb2",
-    "date": "2026-12-03",
-    "dateLabel": "Dec 03, 2026",
-    "category": "Security",
-    "titleEN": "Cybersecurity in Italia, perché troppo budget va all’estero",
-    "titleIT": "Cybersecurity in Italia, perché troppo budget va all’estero",
-    "excerptEN": "Il rapporto ACN-Politecnico di Milano fotografa la cybersecurity in Italia: il 42% delle grandi organizzazioni spende oltre metà del budget in soluzioni extraeuropee. Una filiera forte...",
-    "excerptIT": "[Sicurezza] Il rapporto ACN-Politecnico di Milano fotografa la cybersecurity in Italia: il 42% delle grandi organizzazioni spende oltre metà del budget in soluzioni extraeuropee. Una filiera...",
-    "icon": "🔐",
-    "link": "https://www.cybersecurity360.it/cybersecurity-nazionale/cybersecurity-in-italia-il-42-spende-oltre-meta-del-budget-fuori-europa/"
-  },
-  {
-    "id": "news-cd320f44",
-    "date": "2026-12-03",
-    "dateLabel": "Dec 03, 2026",
-    "category": "Security",
-    "titleEN": "Carte rubate con l’AI: molte ancora attive, 18mila italiane esposte",
-    "titleIT": "Carte rubate con l’AI: molte ancora attive, 18mila italiane esposte",
-    "excerptEN": "Il furto di carte di pagamento con agenti AI ha esposto i dati di 18.313 carte attribuite a emittenti italiani. Secondo SOCRadar, diversi emittenti confermano che molte carte del campione mondiale...",
-    "excerptIT": "[Sicurezza] Il furto di carte di pagamento con agenti AI ha esposto i dati di 18.313 carte attribuite a emittenti italiani. Secondo SOCRadar, diversi emittenti confermano che molte carte del...",
-    "icon": "🔐",
-    "link": "https://www.cybersecurity360.it/nuove-minacce/carte-rubate-con-lai-molte-ancora-attive-18mila-italiane-esposte/"
   },
   {
     "id": "news-00e454da",
@@ -270,18 +246,6 @@ const NEWS = [
     "link": "https://www.isaca.org/resources/news-and-trends/isaca-now-blog/2026/understanding-the-certified-cybersecurity-specialist-ccs-answers-to-frequently-asked-questions"
   },
   {
-    "id": "news-5305e43d",
-    "date": "2026-12-01",
-    "dateLabel": "Dec 01, 2026",
-    "category": "Security",
-    "titleEN": "Canada Spots AI Threats to Government Networks",
-    "titleIT": "Canada Spots AI Threats to Government Networks",
-    "excerptEN": "Officials plan precautionary website shutdowns as AI-enabled attacks targeting government systems surface in Canada and other countries.",
-    "excerptIT": "[Sicurezza] Officials plan precautionary website shutdowns as AI-enabled attacks targeting government systems surface in Canada and other countries.",
-    "icon": "🔐",
-    "link": "https://www.darkreading.com/cyber-risk/canada-ai-threats-government-networks"
-  },
-  {
     "id": "news-7331e679",
     "date": "2026-12-01",
     "dateLabel": "Dec 01, 2026",
@@ -330,18 +294,6 @@ const NEWS = [
     "link": "https://www.isaca.org/resources/news-and-trends/isaca-now-blog/2026/how-to-close-the-decision-accountability-gap-in-it-governance"
   },
   {
-    "id": "news-ef4961bb",
-    "date": "2026-11-25",
-    "dateLabel": "Nov 25, 2026",
-    "category": "Security",
-    "titleEN": "Tracking Incidents of Hacking Using AI Tools",
-    "titleIT": "Tracking Incidents of Hacking Using AI Tools",
-    "excerptEN": "Daniel Meissler is tracking incidents of AI-enhanced hacking, and the offensive harnesses the hackers are using.",
-    "excerptIT": "[Sicurezza] Daniel Meissler is tracking incidents of AI-enhanced hacking, and the offensive harnesses the hackers are using.",
-    "icon": "🔐",
-    "link": "https://www.schneier.com/blog/archives/2026/11/tracking-incidents-of-hacking-using-ai-tools.html"
-  },
-  {
     "id": "news-9da028b4",
     "date": "2026-11-23",
     "dateLabel": "Nov 23, 2026",
@@ -364,5 +316,53 @@ const NEWS = [
     "excerptIT": "[Sicurezza] The chief technology officer and co-founder of ransomwarehelp.com, a six year old Florida business that claimed to use \"advanced cryptographic tools\" to restore data locked by...",
     "icon": "🔐",
     "link": "https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/"
+  },
+  {
+    "id": "news-9eec6556",
+    "date": "2026-11-19",
+    "dateLabel": "Nov 19, 2026",
+    "category": "ISACA",
+    "titleEN": "Exploring ISACA’s COBIT 7: How the Refreshed Framework Continues to Evolve",
+    "titleIT": "Exploring ISACA’s COBIT 7: How the Refreshed Framework Continues to Evolve",
+    "excerptEN": "ISACA's refreshed COBIT framework, COBIT 7, provides updates to the globally respected framework to make it more comprehensive, accessible and practical.",
+    "excerptIT": "[ISACA] ISACA's refreshed COBIT framework, COBIT 7, provides updates to the globally respected framework to make it more comprehensive, accessible and practical.",
+    "icon": "🏛️",
+    "link": "https://www.isaca.org/resources/news-and-trends/isaca-now-blog/2026/how-the-refreshed-framework-continues-to-evolve"
+  },
+  {
+    "id": "news-f9f5bec9",
+    "date": "2026-11-18",
+    "dateLabel": "Nov 18, 2026",
+    "category": "Security",
+    "titleEN": "Attackers Used Optimizely to A/B Test Malware on Top Websites",
+    "titleIT": "Attackers Used Optimizely to A/B Test Malware on Top Websites",
+    "excerptEN": "At least 178 top web destinations unwittingly served a variety of malware exploits against visitors over the past 24 hours thanks to a security vulnerability involving Optimizely, a company that...",
+    "excerptIT": "[Sicurezza] At least 178 top web destinations unwittingly served a variety of malware exploits against visitors over the past 24 hours thanks to a security vulnerability involving Optimizely,...",
+    "icon": "🔐",
+    "link": "https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/"
+  },
+  {
+    "id": "news-96cfb8f7",
+    "date": "2026-11-11",
+    "dateLabel": "Nov 11, 2026",
+    "category": "ISACA",
+    "titleEN": "Five Proven Strategies to Build Continuous, AI-Enabled Line 2 Assurance",
+    "titleIT": "Five Proven Strategies to Build Continuous, AI-Enabled Line 2 Assurance",
+    "excerptEN": "Explore five proven strategies for continuous, AI-enabled Line 2 assurance, from control monitoring and AI governance to regulatory and third-party risk management.",
+    "excerptIT": "[ISACA] Explore five proven strategies for continuous, AI-enabled Line 2 assurance, from control monitoring and AI governance to regulatory and third-party risk management.",
+    "icon": "🏛️",
+    "link": "https://www.isaca.org/resources/news-and-trends/isaca-now-blog/2026/five-proven-strategies-to-build-continuous-ai-enabled-line-2-assurance"
+  },
+  {
+    "id": "news-79b526a9",
+    "date": "2026-11-11",
+    "dateLabel": "Nov 11, 2026",
+    "category": "Security",
+    "titleEN": "Who Runs the Ransomware Group Qilin?",
+    "titleIT": "Who Runs the Ransomware Group Qilin?",
+    "excerptEN": "The cybercrime group Qilin has emerged as the world's most active ransomware affiliate program, claiming at least 365 victim organizations in the past three months alone. But even top Russian hackers...",
+    "excerptIT": "[Sicurezza] The cybercrime group Qilin has emerged as the world's most active ransomware affiliate program, claiming at least 365 victim organizations in the past three months alone. But even...",
+    "icon": "🔐",
+    "link": "https://krebsonsecurity.com/2026/11/who-runs-the-ransomware-group-qilin/"
   }
 ];
