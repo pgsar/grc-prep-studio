@@ -1,10 +1,22 @@
 // ============================================================
 //  news-data.js — GRC Prep Studio
-//  Aggiornato automaticamente il 2026-12-05 16:14 UTC
+//  Aggiornato automaticamente il 2026-12-06 16:14 UTC
 //  Script: update_news.py | GitHub Actions
 // ============================================================
 
 const NEWS = [
+  {
+    "id": "news-2c2bb120",
+    "date": "2026-12-05",
+    "dateLabel": "Dec 05, 2026",
+    "category": "Security",
+    "titleEN": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+    "titleIT": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+    "excerptEN": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of...",
+    "excerptIT": "[Sicurezza] Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S....",
+    "icon": "🔐",
+    "link": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html"
+  },
   {
     "id": "news-ac481b55",
     "date": "2026-12-05",
@@ -42,6 +54,18 @@ const NEWS = [
     "link": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html"
   },
   {
+    "id": "news-eeca5ca8",
+    "date": "2026-12-05",
+    "dateLabel": "Dec 05, 2026",
+    "category": "Security",
+    "titleEN": "Mooney conferma l’attacco informatico e il furto di dati: cosa sappiamo",
+    "titleIT": "Mooney conferma l’attacco informatico e il furto di dati: cosa sappiamo",
+    "excerptEN": "Mooney conferma un attacco informatico con esfiltrazione di dati e dichiara di aver bloccato l’intrusione, effettuato le notifiche previste e respinto le richieste di riscatto. Resta da accertare...",
+    "excerptIT": "[Sicurezza] Mooney conferma un attacco informatico con esfiltrazione di dati e dichiara di aver bloccato l’intrusione, effettuato le notifiche previste e respinto le richieste di riscatto....",
+    "icon": "🔐",
+    "link": "https://www.cybersecurity360.it/nuove-minacce/mooney-conferma-lattacco-informatico-e-il-furto-di-dati-cosa-sappiamo/"
+  },
+  {
     "id": "news-fb99b213",
     "date": "2026-12-04",
     "dateLabel": "Dec 04, 2026",
@@ -54,16 +78,16 @@ const NEWS = [
     "link": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html"
   },
   {
-    "id": "news-5aa4d870",
+    "id": "news-8f8a4f24",
     "date": "2026-12-04",
     "dateLabel": "Dec 04, 2026",
     "category": "Security",
-    "titleEN": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
-    "titleIT": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
-    "excerptEN": "On October 8, 2026, the developer behind ARTEX pulled the project from GitHub and said it would go closed source. By then, security vendors had already tied the LLM-driven penetration testing...",
-    "excerptIT": "[Sicurezza] On October 8, 2026, the developer behind ARTEX pulled the project from GitHub and said it would go closed source. By then, security vendors had already tied the LLM-driven...",
+    "titleEN": "How Frontier Models Change Everything & Nothing About Cybersecurity",
+    "titleIT": "How Frontier Models Change Everything & Nothing About Cybersecurity",
+    "excerptEN": "Exploring the paradoxes of how artificial intelligence advancement will change the face of cybersecurity. Amid all the changes, the fundamentals still stay the same.",
+    "excerptIT": "[Sicurezza] Exploring the paradoxes of how artificial intelligence advancement will change the face of cybersecurity. Amid all the changes, the fundamentals still stay the same.",
     "icon": "🔐",
-    "link": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html"
+    "link": "https://www.darkreading.com/cyber-risk/how-frontier-models-change-everything-nothing-about-cybersecurity"
   },
   {
     "id": "news-b64ec9d6",
@@ -210,18 +234,6 @@ const NEWS = [
     "link": "https://www.darkreading.com/vulnerabilities-threats/artex-flaw-turns-websites-platforms-attacker-commands"
   },
   {
-    "id": "news-85f656c0",
-    "date": "2026-12-02",
-    "dateLabel": "Dec 02, 2026",
-    "category": "Security",
-    "titleEN": "API Security Weaknesses Trigger Massive Welfare Fraud in South Africa",
-    "titleIT": "API Security Weaknesses Trigger Massive Welfare Fraud in South Africa",
-    "excerptEN": "Fraudsters used an insecure application process to claim nearly half of all accounts for young adults on one Social Security program.",
-    "excerptIT": "[Sicurezza] Fraudsters used an insecure application process to claim nearly half of all accounts for young adults on one Social Security program.",
-    "icon": "🔐",
-    "link": "https://www.darkreading.com/cyberattacks-data-breaches/api-security-weaknesses-massive-welfare-fraud-south-africa"
-  },
-  {
     "id": "news-f7a045ec",
     "date": "2026-12-02",
     "dateLabel": "Dec 02, 2026",
@@ -352,17 +364,5 @@ const NEWS = [
     "excerptIT": "[ISACA] Explore five proven strategies for continuous, AI-enabled Line 2 assurance, from control monitoring and AI governance to regulatory and third-party risk management.",
     "icon": "🏛️",
     "link": "https://www.isaca.org/resources/news-and-trends/isaca-now-blog/2026/five-proven-strategies-to-build-continuous-ai-enabled-line-2-assurance"
-  },
-  {
-    "id": "news-79b526a9",
-    "date": "2026-11-11",
-    "dateLabel": "Nov 11, 2026",
-    "category": "Security",
-    "titleEN": "Who Runs the Ransomware Group Qilin?",
-    "titleIT": "Who Runs the Ransomware Group Qilin?",
-    "excerptEN": "The cybercrime group Qilin has emerged as the world's most active ransomware affiliate program, claiming at least 365 victim organizations in the past three months alone. But even top Russian hackers...",
-    "excerptIT": "[Sicurezza] The cybercrime group Qilin has emerged as the world's most active ransomware affiliate program, claiming at least 365 victim organizations in the past three months alone. But even...",
-    "icon": "🔐",
-    "link": "https://krebsonsecurity.com/2026/11/who-runs-the-ransomware-group-qilin/"
   }
 ];
