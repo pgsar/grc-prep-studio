@@ -1,57 +1,189 @@
 // ============================================================
 //  news-data.js — GRC Prep Studio
-//  Aggiornato automaticamente il 2026-12-06 16:14 UTC
+//  Aggiornato automaticamente il 2026-12-07 20:39 UTC
 //  Script: update_news.py | GitHub Actions
 // ============================================================
 
 const NEWS = [
   {
-    "id": "news-2c2bb120",
-    "date": "2026-12-05",
-    "dateLabel": "Dec 05, 2026",
-    "category": "Security",
-    "titleEN": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
-    "titleIT": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
-    "excerptEN": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of...",
-    "excerptIT": "[Sicurezza] Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S....",
-    "icon": "🔐",
-    "link": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html"
+    "id": "news-34587108",
+    "date": "2026-12-07",
+    "dateLabel": "Dec 07, 2026",
+    "category": "ISACA",
+    "titleEN": "Data Lineage: A Deceptively Simple Pillar of AI Governance",
+    "titleIT": "Data Lineage: A Deceptively Simple Pillar of AI Governance",
+    "excerptEN": "At a time when AI governance is a critical area of focus for organizations, data lineage needs to become an enterprise capability centered on the data that matters most and resourced for long-term...",
+    "excerptIT": "[ISACA] At a time when AI governance is a critical area of focus for organizations, data lineage needs to become an enterprise capability centered on the data that matters most and...",
+    "icon": "🏛️",
+    "link": "https://www.isaca.org/resources/news-and-trends/isaca-now-blog/2026/data-lineage-a-deceptively-simple-pillar-of-ai-governance"
   },
   {
-    "id": "news-ac481b55",
-    "date": "2026-12-05",
-    "dateLabel": "Dec 05, 2026",
+    "id": "news-c57679b1",
+    "date": "2026-12-07",
+    "dateLabel": "Dec 07, 2026",
     "category": "Security",
-    "titleEN": "The State of Cybersecurity in the Age of AI",
-    "titleIT": "The State of Cybersecurity in the Age of AI",
-    "excerptEN": "Insights and innovations from the companies shaping what comes next Featuring: Cybersecurity is entering a period of rapid change. Cloud environments, interconnected applications, digital assets, and...",
-    "excerptIT": "[Sicurezza] Insights and innovations from the companies shaping what comes next Featuring: Cybersecurity is entering a period of rapid change. Cloud environments, interconnected applications,...",
+    "titleEN": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
+    "titleIT": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
+    "excerptEN": "An unknown threat actor has been observed leveraging a large language model (LLM)-assisted workflow to target three different entities, with each attack \"faster and more technically complex than the...",
+    "excerptIT": "[Sicurezza] An unknown threat actor has been observed leveraging a large language model (LLM)-assisted workflow to target three different entities, with each attack \"faster and more...",
     "icon": "🔐",
-    "link": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html"
+    "link": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html"
   },
   {
-    "id": "news-eb779cb1",
-    "date": "2026-12-05",
-    "dateLabel": "Dec 05, 2026",
+    "id": "news-8c4e3cae",
+    "date": "2026-12-07",
+    "dateLabel": "Dec 07, 2026",
     "category": "Security",
-    "titleEN": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
-    "titleIT": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
-    "excerptEN": "The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild. The vulnerabilities,...",
-    "excerptIT": "[Sicurezza] The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild. The...",
+    "titleEN": "The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It",
+    "titleIT": "The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It",
+    "excerptEN": "Attackers using AI only have to change one thing to beat a single-stage detection. An AI SOC is only as effective as the detections that feed it. When those detections focus on isolated indicators,...",
+    "excerptIT": "[Sicurezza] Attackers using AI only have to change one thing to beat a single-stage detection. An AI SOC is only as effective as the detections that feed it. When those detections focus on...",
     "icon": "🔐",
-    "link": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html"
+    "link": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html"
   },
   {
-    "id": "news-ee527f1d",
-    "date": "2026-12-05",
-    "dateLabel": "Dec 05, 2026",
+    "id": "news-11e6c520",
+    "date": "2026-12-07",
+    "dateLabel": "Dec 07, 2026",
     "category": "Security",
-    "titleEN": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
-    "titleIT": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
-    "excerptEN": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API...",
-    "excerptIT": "[Sicurezza] The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft...",
+    "titleEN": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
+    "titleIT": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
+    "excerptEN": "TeamViewer on Monday released security updates for all supported platforms, including a fix for a critical vulnerability chain that could allow an attacker to execute code over a network. The...",
+    "excerptIT": "[Sicurezza] TeamViewer on Monday released security updates for all supported platforms, including a fix for a critical vulnerability chain that could allow an attacker to execute code over a...",
     "icon": "🔐",
-    "link": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html"
+    "link": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html"
+  },
+  {
+    "id": "news-1b725e94",
+    "date": "2026-12-07",
+    "dateLabel": "Dec 07, 2026",
+    "category": "Security",
+    "titleEN": "Poland’s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware",
+    "titleIT": "Poland’s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware",
+    "excerptEN": "Polish Prime Minister Donald Tusk last week disclosed that NSO Group, the Israeli company behind the Pegasus spyware, had complete access to private data the former governing party of the country...",
+    "excerptIT": "[Sicurezza] Polish Prime Minister Donald Tusk last week disclosed that NSO Group, the Israeli company behind the Pegasus spyware, had complete access to private data the former governing...",
+    "icon": "🔐",
+    "link": "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html"
+  },
+  {
+    "id": "news-074b22f4",
+    "date": "2026-12-07",
+    "dateLabel": "Dec 07, 2026",
+    "category": "Security",
+    "titleEN": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
+    "titleIT": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
+    "excerptEN": "Cybersecurity researchers have disclosed multiple cyber espionage campaigns orchestrated by an India-nexus threat actor dubbed Patchwork (aka Chinastrats, Dropping Elephant, Louse, Operation...",
+    "excerptIT": "[Sicurezza] Cybersecurity researchers have disclosed multiple cyber espionage campaigns orchestrated by an India-nexus threat actor dubbed Patchwork (aka Chinastrats, Dropping Elephant,...",
+    "icon": "🔐",
+    "link": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html"
+  },
+  {
+    "id": "news-790f657b",
+    "date": "2026-12-07",
+    "dateLabel": "Dec 07, 2026",
+    "category": "Security",
+    "titleEN": "Access Reviews Are Compliance Theater; Here's What Actually Reduces Risk",
+    "titleIT": "Access Reviews Are Compliance Theater; Here's What Actually Reduces Risk",
+    "excerptEN": "Most of today's access reviews focus on compliance rather than effectiveness. This is what you should do instead.",
+    "excerptIT": "[Sicurezza] Most of today's access reviews focus on compliance rather than effectiveness. This is what you should do instead.",
+    "icon": "🔐",
+    "link": "https://www.darkreading.com/cybersecurity-operations/access-reviews-are-compliance-theater-what-reduces-risk"
+  },
+  {
+    "id": "news-51597880",
+    "date": "2026-12-07",
+    "dateLabel": "Dec 07, 2026",
+    "category": "Security",
+    "titleEN": "Attackers Exploit Critical Microsoft Exchange Zero-Day Flaw",
+    "titleIT": "Attackers Exploit Critical Microsoft Exchange Zero-Day Flaw",
+    "excerptEN": "An unpatched vulnerability in on-premises versions of Exchange Server SE allows unauthenticated attackers to hijack users' Outlook Web Access sessions.",
+    "excerptIT": "[Sicurezza] An unpatched vulnerability in on-premises versions of Exchange Server SE allows unauthenticated attackers to hijack users' Outlook Web Access sessions.",
+    "icon": "🔐",
+    "link": "https://www.darkreading.com/vulnerabilities-threats/attackers-critical-microsoft-exchange-zero-day"
+  },
+  {
+    "id": "news-e1b984f0",
+    "date": "2026-12-07",
+    "dateLabel": "Dec 07, 2026",
+    "category": "Security",
+    "titleEN": "Privacy Violations in LLMs",
+    "titleIT": "Privacy Violations in LLMs",
+    "excerptEN": "Turns out LLMs regularly violate privacy : We sent nearly two million AI prompts containing unique, trackable secrets to AI providers, then watched where those secrets surfaced. What we found...",
+    "excerptIT": "[Sicurezza] Turns out LLMs regularly violate privacy : We sent nearly two million AI prompts containing unique, trackable secrets to AI providers, then watched where those secrets surfaced....",
+    "icon": "🔐",
+    "link": "https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html"
+  },
+  {
+    "id": "news-58eaf1aa",
+    "date": "2026-12-07",
+    "dateLabel": "Dec 07, 2026",
+    "category": "Security",
+    "titleEN": "Crittografia e AI: distinguere l’urgenza dall’emergenza",
+    "titleIT": "Crittografia e AI: distinguere l’urgenza dall’emergenza",
+    "excerptEN": "Le dichiarazioni di OpenAI e Anthropic sulle debolezze della crittografia offrono l’occasione per riflettere sulla comunicazione del rischio tecnologico, sulla distribuzione delle responsabilità e...",
+    "excerptIT": "[Sicurezza] Le dichiarazioni di OpenAI e Anthropic sulle debolezze della crittografia offrono l’occasione per riflettere sulla comunicazione del rischio tecnologico, sulla distribuzione delle...",
+    "icon": "🔐",
+    "link": "https://www.cybersecurity360.it/quantum-computing/crittografia-e-ai-distinguere-lurgenza-dallemergenza/"
+  },
+  {
+    "id": "news-536f9c2b",
+    "date": "2026-12-07",
+    "dateLabel": "Dec 07, 2026",
+    "category": "Security",
+    "titleEN": "Antivirus aziendale per PMI Kaspersky Small Office Security: suite completa con VPN, gestore password, Security Awareness Training e buono Amazon",
+    "titleIT": "Antivirus aziendale per PMI Kaspersky Small Office Security: suite completa con VPN, gestore password, Security Awareness Training e buono Amazon",
+    "excerptEN": "Kaspersky Small Office Security Premium propone una suite di sicurezza informatica per cinque utenti, con antivirus, VPN, password manager e formazione. Il piano triennale costa 575 euro in...",
+    "excerptIT": "[Sicurezza] Kaspersky Small Office Security Premium propone una suite di sicurezza informatica per cinque utenti, con antivirus, VPN, password manager e formazione. Il piano triennale costa...",
+    "icon": "🔐",
+    "link": "https://www.cybersecurity360.it/cultura-cyber/antivirus-aziendale-pmi-kaspersky-small-office-security-vpn/"
+  },
+  {
+    "id": "news-1c2c4c80",
+    "date": "2026-12-07",
+    "dateLabel": "Dec 07, 2026",
+    "category": "Security",
+    "titleEN": "Compliance aliena",
+    "titleIT": "Compliance aliena",
+    "excerptEN": "La percezione di una compliance digitale europea come \"aliena\" è un tema pari al noto elefante nella stanza, dal momento che gli obiettivi pur condivisibili delle norme spesso vengono accompagnati da...",
+    "excerptIT": "[Sicurezza] La percezione di una compliance digitale europea come \"aliena\" è un tema pari al noto elefante nella stanza, dal momento che gli obiettivi pur condivisibili delle norme spesso...",
+    "icon": "🔐",
+    "link": "https://www.cybersecurity360.it/cultura-cyber/compliance-aliena/"
+  },
+  {
+    "id": "news-c083e295",
+    "date": "2026-12-07",
+    "dateLabel": "Dec 07, 2026",
+    "category": "Tech",
+    "titleEN": "Armi spaziali, la Cina alza la posta: il debito di resilienza dell’Europa",
+    "titleIT": "Armi spaziali, la Cina alza la posta: il debito di resilienza dell’Europa",
+    "excerptEN": "Il test orbitale riconosciuto dal Pentagono e la partita europea sulle frequenze satellitari a 2 GHz raccontano la stessa vulnerabilità: l’economia digitale dipende sempre più dallo spazio. Per...",
+    "excerptIT": "[Tecnologia] Il test orbitale riconosciuto dal Pentagono e la partita europea sulle frequenze satellitari a 2 GHz raccontano la stessa vulnerabilità: l’economia digitale dipende sempre più...",
+    "icon": "📡",
+    "link": "https://www.corrierecomunicazioni.it/spaceconomy/armi-spaziali-la-cina-alza-la-posta-il-debito-di-resilienza-delleuropa/"
+  },
+  {
+    "id": "news-06289de9",
+    "date": "2026-12-07",
+    "dateLabel": "Dec 07, 2026",
+    "category": "Tech",
+    "titleEN": "AI agentica, governance debole: servizi IT critici a rischio nel 40% delle organizzazioni",
+    "titleIT": "AI agentica, governance debole: servizi IT critici a rischio nel 40% delle organizzazioni",
+    "excerptEN": "L’allarme di Gartner: il 95% delle organizzazioni ha già registrato almeno un incidente legato agli agenti AI e il 55% dei responsabili delle infrastrutture IT ritiene obsoleti gli strumenti di...",
+    "excerptIT": "[Tecnologia] L’allarme di Gartner: il 95% delle organizzazioni ha già registrato almeno un incidente legato agli agenti AI e il 55% dei responsabili delle infrastrutture IT ritiene obsoleti...",
+    "icon": "📡",
+    "link": "https://www.corrierecomunicazioni.it/digital-economy/ai-agentica-governance-debole-servizi-it-critici-a-rischio-nel-40-delle-organizzazioni/"
+  },
+  {
+    "id": "news-619bb560",
+    "date": "2026-12-07",
+    "dateLabel": "Dec 07, 2026",
+    "category": "Tech",
+    "titleEN": "Itu, svolta ai vertici: leadership femminile e asse Usa-Ue per il futuro di Internet",
+    "titleIT": "Itu, svolta ai vertici: leadership femminile e asse Usa-Ue per il futuro di Internet",
+    "excerptEN": "La riconferma di Doreen Bogdan-Martin alla guida dell’Unione internazionale delle telecomunicazioni e l’elezione dell’estone Nele Leosk rafforzano il fronte occidentale. Governance di Internet, fair...",
+    "excerptIT": "[Tecnologia] La riconferma di Doreen Bogdan-Martin alla guida dell’Unione internazionale delle telecomunicazioni e l’elezione dell’estone Nele Leosk rafforzano il fronte occidentale....",
+    "icon": "📡",
+    "link": "https://www.corrierecomunicazioni.it/digital-economy/itu-svolta-ai-vertici-leadership-femminile-e-asse-usa-ue-per-il-futuro-di-internet/"
   },
   {
     "id": "news-eeca5ca8",
@@ -66,18 +198,6 @@ const NEWS = [
     "link": "https://www.cybersecurity360.it/nuove-minacce/mooney-conferma-lattacco-informatico-e-il-furto-di-dati-cosa-sappiamo/"
   },
   {
-    "id": "news-fb99b213",
-    "date": "2026-12-04",
-    "dateLabel": "Dec 04, 2026",
-    "category": "Security",
-    "titleEN": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
-    "titleIT": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
-    "excerptEN": "Cybersecurity researchers have discovered a previously undocumented plugin associated with a backdoor called EAGERBEE that has been put to use in attacks targeting Russian and Belarusian entities...",
-    "excerptIT": "[Sicurezza] Cybersecurity researchers have discovered a previously undocumented plugin associated with a backdoor called EAGERBEE that has been put to use in attacks targeting Russian and...",
-    "icon": "🔐",
-    "link": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html"
-  },
-  {
     "id": "news-8f8a4f24",
     "date": "2026-12-04",
     "dateLabel": "Dec 04, 2026",
@@ -90,42 +210,6 @@ const NEWS = [
     "link": "https://www.darkreading.com/cyber-risk/how-frontier-models-change-everything-nothing-about-cybersecurity"
   },
   {
-    "id": "news-b64ec9d6",
-    "date": "2026-12-04",
-    "dateLabel": "Dec 04, 2026",
-    "category": "Security",
-    "titleEN": "Pressure Mounts for PQC Migration as AI Finds Cracks in Cryptographic Armor",
-    "titleIT": "Pressure Mounts for PQC Migration as AI Finds Cracks in Cryptographic Armor",
-    "excerptEN": "US government agencies, tech companies, and cybersecurity experts warn of new weaknesses in widespread encryption standards, though the details remain unclear.",
-    "excerptIT": "[Sicurezza] US government agencies, tech companies, and cybersecurity experts warn of new weaknesses in widespread encryption standards, though the details remain unclear.",
-    "icon": "🔐",
-    "link": "https://www.darkreading.com/cybersecurity-operations/us-post-quantum-encryption-warning-ai-cracks-armor"
-  },
-  {
-    "id": "news-6e9db859",
-    "date": "2026-12-04",
-    "dateLabel": "Dec 04, 2026",
-    "category": "Security",
-    "titleEN": "Master in cyber security, breve guida per una scelta a misura di obiettivi",
-    "titleIT": "Master in cyber security, breve guida per una scelta a misura di obiettivi",
-    "excerptEN": "I percorsi universitari italiani in sicurezza informatica con iscrizioni aperte fra dicembre e i primi del 2027 riuniti in una guida per scegliere il master in base al profilo professionale che si...",
-    "excerptIT": "[Sicurezza] I percorsi universitari italiani in sicurezza informatica con iscrizioni aperte fra dicembre e i primi del 2027 riuniti in una guida per scegliere il master in base al profilo...",
-    "icon": "🔐",
-    "link": "https://www.cybersecurity360.it/outlook/master-in-cyber-security-breve-guida-per-una-scelta-a-misura-di-obiettivi/"
-  },
-  {
-    "id": "news-910fbdb2",
-    "date": "2026-12-04",
-    "dateLabel": "Dec 04, 2026",
-    "category": "Security",
-    "titleEN": "Digital Omnibus e GDPR: dove finisce la semplificazione e dove inizia la deregolazione",
-    "titleIT": "Digital Omnibus e GDPR: dove finisce la semplificazione e dove inizia la deregolazione",
-    "excerptEN": "Semplificare il GDPR è necessario, ridurre le garanzie degli interessati non lo è. Il Digital Omnibus del Consiglio UE contiene entrambe le dinamiche: dalle notifiche dei data breach al legittimo...",
-    "excerptIT": "[Sicurezza] Semplificare il GDPR è necessario, ridurre le garanzie degli interessati non lo è. Il Digital Omnibus del Consiglio UE contiene entrambe le dinamiche: dalle notifiche dei data...",
-    "icon": "🔐",
-    "link": "https://www.cybersecurity360.it/legal/privacy-dati-personali/digital-omnibus-e-gdpr-dove-finisce-la-semplificazione-e-dove-inizia-la-deregolazione/"
-  },
-  {
     "id": "news-e3b9e537",
     "date": "2026-12-04",
     "dateLabel": "Dec 04, 2026",
@@ -136,54 +220,6 @@ const NEWS = [
     "excerptIT": "[Tecnologia] Il regolamento ridefinisce i compiti dell’agenzia di Praga per la sicurezza dei sistemi satellitari e lo sviluppo di applicazioni commerciali. Previsti un presidio operativo 24...",
     "icon": "📡",
     "link": "https://www.corrierecomunicazioni.it/spaceconomy/spazio-accordo-in-consiglio-ue-sulla-riforma-delleuspa/"
-  },
-  {
-    "id": "news-11aaa3c5",
-    "date": "2026-12-04",
-    "dateLabel": "Dec 04, 2026",
-    "category": "Tech",
-    "titleEN": "Cybersecurity, AI e Sovranità Digitale: le nuove opportunità per le Telco",
-    "titleIT": "Cybersecurity, AI e Sovranità Digitale: le nuove opportunità per le Telco",
-    "excerptEN": "Dalla protezione delle infrastrutture alla creazione di nuovi servizi a valore aggiunto: la sicurezza diventa un abilitatore strategico per la crescita, l’innovazione e la competitività degli...",
-    "excerptIT": "[Tecnologia] Dalla protezione delle infrastrutture alla creazione di nuovi servizi a valore aggiunto: la sicurezza diventa un abilitatore strategico per la crescita, l’innovazione e la...",
-    "icon": "📡",
-    "link": "https://www.corrierecomunicazioni.it/telco/cybersecurity-ai-e-sovranita-digitale-le-nuove-opportunita-per-le-telco/"
-  },
-  {
-    "id": "news-60f72478",
-    "date": "2026-12-04",
-    "dateLabel": "Dec 04, 2026",
-    "category": "Tech",
-    "titleEN": "Telco-Techco: dalla tecnologia al risultato",
-    "titleIT": "Telco-Techco: dalla tecnologia al risultato",
-    "excerptEN": "Gli operatori possono crescere oltre la connettività integrando reti, cloud, sicurezza e intelligenza artificiale nei processi delle imprese. La Physical AI mostra cosa serve quando robot e...",
-    "excerptIT": "[Tecnologia] Gli operatori possono crescere oltre la connettività integrando reti, cloud, sicurezza e intelligenza artificiale nei processi delle imprese. La Physical AI mostra cosa serve...",
-    "icon": "📡",
-    "link": "https://www.corrierecomunicazioni.it/telco/telco-techco-dalla-tecnologia-al-risultato/"
-  },
-  {
-    "id": "news-8dc54175",
-    "date": "2026-12-04",
-    "dateLabel": "Dec 04, 2026",
-    "category": "Tech",
-    "titleEN": "Cybersecurity, l’ecosistema nazionale dipende ancora troppo dalle tecnologie straniere",
-    "titleIT": "Cybersecurity, l’ecosistema nazionale dipende ancora troppo dalle tecnologie straniere",
-    "excerptEN": "Lo studio di Acn e Politecnico di Milano mappa 1.537 imprese della filiera. Il 42% delle grandi organizzazioni destina oltre metà del budget per la sicurezza a soluzioni di fornitori fuori...",
-    "excerptIT": "[Tecnologia] Lo studio di Acn e Politecnico di Milano mappa 1.537 imprese della filiera. Il 42% delle grandi organizzazioni destina oltre metà del budget per la sicurezza a soluzioni di...",
-    "icon": "📡",
-    "link": "https://www.corrierecomunicazioni.it/cyber-security/cybersecurity-lecosistema-nazionale-dipende-ancora-troppo-dalle-tecnologie-straniere/"
-  },
-  {
-    "id": "news-78e25591",
-    "date": "2026-12-04",
-    "dateLabel": "Dec 04, 2026",
-    "category": "Tech",
-    "titleEN": "Crittografia post-quantistica, le big tech chiedono di accelerare",
-    "titleIT": "Crittografia post-quantistica, le big tech chiedono di accelerare",
-    "excerptEN": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI e Oracle sostengono l’appello Usa per adottare gli standard del Nist. A spingere Washington a rivedere i tempi sono anche i progressi...",
-    "excerptIT": "[Tecnologia] Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI e Oracle sostengono l’appello Usa per adottare gli standard del Nist. A spingere Washington a rivedere i tempi sono...",
-    "icon": "📡",
-    "link": "https://www.corrierecomunicazioni.it/digital-economy/crittografia-post-quantistica-le-big-tech-chiedono-di-accelerare/"
   },
   {
     "id": "news-c9c4d27c",
@@ -220,18 +256,6 @@ const NEWS = [
     "excerptIT": "[Sicurezza] The NSA just published a press release —”NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems”: Frontier SI companies have engaged...",
     "icon": "🔐",
     "link": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html"
-  },
-  {
-    "id": "news-00e454da",
-    "date": "2026-12-02",
-    "dateLabel": "Dec 02, 2026",
-    "category": "Security",
-    "titleEN": "Artex Flaw Turns Websites Into Platforms for Attacker Commands",
-    "titleIT": "Artex Flaw Turns Websites Into Platforms for Attacker Commands",
-    "excerptEN": "A prompt-injection vulnerability in the AI penetration testing tool enables the execution of shell commands through malicious instructions on a website.",
-    "excerptIT": "[Sicurezza] A prompt-injection vulnerability in the AI penetration testing tool enables the execution of shell commands through malicious instructions on a website.",
-    "icon": "🔐",
-    "link": "https://www.darkreading.com/vulnerabilities-threats/artex-flaw-turns-websites-platforms-attacker-commands"
   },
   {
     "id": "news-f7a045ec",
@@ -280,18 +304,6 @@ const NEWS = [
     "excerptIT": "[Sicurezza] Rumors are swirling about some cryptanalytic breakthrough from one of the AI frontier models. Meanwhile, the newly formed Cryptography Incident Review Group (CIRG) will review any...",
     "icon": "🔐",
     "link": "https://www.schneier.com/blog/archives/2026/11/will-ai-break-cryptography-this-week.html"
-  },
-  {
-    "id": "news-c1341c05",
-    "date": "2026-11-27",
-    "dateLabel": "Nov 27, 2026",
-    "category": "Security",
-    "titleEN": "Recent Outages Have Economic Causes",
-    "titleIT": "Recent Outages Have Economic Causes",
-    "excerptEN": "This essay originally appeared in The Guardian . It’s an expanded version of the one I posted as “ We Get the Infrastructure We Pay For .” It’s been a bad week for our computerized infrastructure....",
-    "excerptIT": "[Sicurezza] This essay originally appeared in The Guardian . It’s an expanded version of the one I posted as “ We Get the Infrastructure We Pay For .” It’s been a bad week for our...",
-    "icon": "🔐",
-    "link": "https://www.schneier.com/blog/archives/2026/11/recent-outages-have-economic-causes.html"
   },
   {
     "id": "news-f4a20bcc",
@@ -352,17 +364,5 @@ const NEWS = [
     "excerptIT": "[Sicurezza] At least 178 top web destinations unwittingly served a variety of malware exploits against visitors over the past 24 hours thanks to a security vulnerability involving Optimizely,...",
     "icon": "🔐",
     "link": "https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/"
-  },
-  {
-    "id": "news-96cfb8f7",
-    "date": "2026-11-11",
-    "dateLabel": "Nov 11, 2026",
-    "category": "ISACA",
-    "titleEN": "Five Proven Strategies to Build Continuous, AI-Enabled Line 2 Assurance",
-    "titleIT": "Five Proven Strategies to Build Continuous, AI-Enabled Line 2 Assurance",
-    "excerptEN": "Explore five proven strategies for continuous, AI-enabled Line 2 assurance, from control monitoring and AI governance to regulatory and third-party risk management.",
-    "excerptIT": "[ISACA] Explore five proven strategies for continuous, AI-enabled Line 2 assurance, from control monitoring and AI governance to regulatory and third-party risk management.",
-    "icon": "🏛️",
-    "link": "https://www.isaca.org/resources/news-and-trends/isaca-now-blog/2026/five-proven-strategies-to-build-continuous-ai-enabled-line-2-assurance"
   }
 ];
