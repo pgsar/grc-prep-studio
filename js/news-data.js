@@ -1,10 +1,94 @@
 // ============================================================
 //  news-data.js — GRC Prep Studio
-//  Aggiornato automaticamente il 2026-12-07 20:39 UTC
+//  Aggiornato automaticamente il 2026-12-08 19:24 UTC
 //  Script: update_news.py | GitHub Actions
 // ============================================================
 
 const NEWS = [
+  {
+    "id": "news-c98e216e",
+    "date": "2026-12-08",
+    "dateLabel": "Dec 08, 2026",
+    "category": "Security",
+    "titleEN": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
+    "titleIT": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
+    "excerptEN": "Cybersecurity researchers have disclosed details of an indirect prompt injection (IDPI) campaign spanning 531 domains that transmits Git repository data from a developer machine to a third-party...",
+    "excerptIT": "[Sicurezza] Cybersecurity researchers have disclosed details of an indirect prompt injection (IDPI) campaign spanning 531 domains that transmits Git repository data from a developer machine...",
+    "icon": "🔐",
+    "link": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html"
+  },
+  {
+    "id": "news-656c2d30",
+    "date": "2026-12-08",
+    "dateLabel": "Dec 08, 2026",
+    "category": "Security",
+    "titleEN": "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack",
+    "titleIT": "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack",
+    "excerptEN": "Fortra has taken the step of revoking all current Cobalt Strike license keys following what it described as an artificial intelligence (AI)-driven \"cybersecurity event.\" Although an investigation...",
+    "excerptIT": "[Sicurezza] Fortra has taken the step of revoking all current Cobalt Strike license keys following what it described as an artificial intelligence (AI)-driven \"cybersecurity event.\" Although...",
+    "icon": "🔐",
+    "link": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html"
+  },
+  {
+    "id": "news-8a6cf5c1",
+    "date": "2026-12-08",
+    "dateLabel": "Dec 08, 2026",
+    "category": "Security",
+    "titleEN": "Cloud Infra Provider Latitude Shuts Down VMs, Urges Credential Rotation After Security Incident",
+    "titleIT": "Cloud Infra Provider Latitude Shuts Down VMs, Urges Credential Rotation After Security Incident",
+    "excerptEN": "Cloud infrastructure provider Latitude.sh has suspended customer access to its virtual machines and taken its management services offline while it investigates a security incident. The company has...",
+    "excerptIT": "[Sicurezza] Cloud infrastructure provider Latitude.sh has suspended customer access to its virtual machines and taken its management services offline while it investigates a security...",
+    "icon": "🔐",
+    "link": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html"
+  },
+  {
+    "id": "news-17cc4d86",
+    "date": "2026-12-08",
+    "dateLabel": "Dec 08, 2026",
+    "category": "Security",
+    "titleEN": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
+    "titleIT": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
+    "excerptEN": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added a critical security flaw impacting Microsoft Exchange to its Known Exploited Vulnerabilities (KEV) catalog, citing...",
+    "excerptIT": "[Sicurezza] The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added a critical security flaw impacting Microsoft Exchange to its Known Exploited Vulnerabilities (KEV)...",
+    "icon": "🔐",
+    "link": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html"
+  },
+  {
+    "id": "news-ccb245b0",
+    "date": "2026-12-08",
+    "dateLabel": "Dec 08, 2026",
+    "category": "Security",
+    "titleEN": "Ready, Set, Remediate! Lessons From the Outlook Outage & Beyond",
+    "titleIT": "Ready, Set, Remediate! Lessons From the Outlook Outage & Beyond",
+    "excerptEN": "Amid mounting outages and increased downtime, cybersecurity professionals weigh in on how security operations teams can keep pace with the velocity of this new normal.",
+    "excerptIT": "[Sicurezza] Amid mounting outages and increased downtime, cybersecurity professionals weigh in on how security operations teams can keep pace with the velocity of this new normal.",
+    "icon": "🔐",
+    "link": "https://www.darkreading.com/cybersecurity-operations/lessons-outlook-outage-remediate-fast"
+  },
+  {
+    "id": "news-06652ea0",
+    "date": "2026-12-08",
+    "dateLabel": "Dec 08, 2026",
+    "category": "Security",
+    "titleEN": "Mirai's IoT/OT Threat Dominance Exposes Persistent Security Gaps",
+    "titleIT": "Mirai's IoT/OT Threat Dominance Exposes Persistent Security Gaps",
+    "excerptEN": "The decade-old botnet accounted for 92.9% of unique payloads against edge devices in a recent 12-month period, demonstrating fundamental weaknesses in the ecosystem.",
+    "excerptIT": "[Sicurezza] The decade-old botnet accounted for 92.9% of unique payloads against edge devices in a recent 12-month period, demonstrating fundamental weaknesses in the ecosystem.",
+    "icon": "🔐",
+    "link": "https://www.darkreading.com/ics-ot-security/mirais-iot-ot-threat-dominance-security-gaps"
+  },
+  {
+    "id": "news-7c9b168a",
+    "date": "2026-12-08",
+    "dateLabel": "Dec 08, 2026",
+    "category": "Security",
+    "titleEN": "What Apple Knows About Its Users",
+    "titleIT": "What Apple Knows About Its Users",
+    "excerptEN": "Interesting : What if we told you that every Mac ships a pair of daemons whose only purpose in life is to build a graph about you and the people around you: who you are, whom you know, how those...",
+    "excerptIT": "[Sicurezza] Interesting : What if we told you that every Mac ships a pair of daemons whose only purpose in life is to build a graph about you and the people around you: who you are, whom you...",
+    "icon": "🔐",
+    "link": "https://www.schneier.com/blog/archives/2026/12/what-apple-knows-about-its-users.html"
+  },
   {
     "id": "news-34587108",
     "date": "2026-12-07",
@@ -30,52 +114,16 @@ const NEWS = [
     "link": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html"
   },
   {
-    "id": "news-8c4e3cae",
+    "id": "news-abf19ff1",
     "date": "2026-12-07",
     "dateLabel": "Dec 07, 2026",
     "category": "Security",
-    "titleEN": "The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It",
-    "titleIT": "The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It",
-    "excerptEN": "Attackers using AI only have to change one thing to beat a single-stage detection. An AI SOC is only as effective as the detections that feed it. When those detections focus on isolated indicators,...",
-    "excerptIT": "[Sicurezza] Attackers using AI only have to change one thing to beat a single-stage detection. An AI SOC is only as effective as the detections that feed it. When those detections focus on...",
+    "titleEN": "CISA Adds Critical Azure API Flaw to KEV Catalog",
+    "titleIT": "CISA Adds Critical Azure API Flaw to KEV Catalog",
+    "excerptEN": "Microsoft already had issued a platform-side fix for the vulnerability in November, but key details remain unavailable.",
+    "excerptIT": "[Sicurezza] Microsoft already had issued a platform-side fix for the vulnerability in November, but key details remain unavailable.",
     "icon": "🔐",
-    "link": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html"
-  },
-  {
-    "id": "news-11e6c520",
-    "date": "2026-12-07",
-    "dateLabel": "Dec 07, 2026",
-    "category": "Security",
-    "titleEN": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
-    "titleIT": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
-    "excerptEN": "TeamViewer on Monday released security updates for all supported platforms, including a fix for a critical vulnerability chain that could allow an attacker to execute code over a network. The...",
-    "excerptIT": "[Sicurezza] TeamViewer on Monday released security updates for all supported platforms, including a fix for a critical vulnerability chain that could allow an attacker to execute code over a...",
-    "icon": "🔐",
-    "link": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html"
-  },
-  {
-    "id": "news-1b725e94",
-    "date": "2026-12-07",
-    "dateLabel": "Dec 07, 2026",
-    "category": "Security",
-    "titleEN": "Poland’s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware",
-    "titleIT": "Poland’s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware",
-    "excerptEN": "Polish Prime Minister Donald Tusk last week disclosed that NSO Group, the Israeli company behind the Pegasus spyware, had complete access to private data the former governing party of the country...",
-    "excerptIT": "[Sicurezza] Polish Prime Minister Donald Tusk last week disclosed that NSO Group, the Israeli company behind the Pegasus spyware, had complete access to private data the former governing...",
-    "icon": "🔐",
-    "link": "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html"
-  },
-  {
-    "id": "news-074b22f4",
-    "date": "2026-12-07",
-    "dateLabel": "Dec 07, 2026",
-    "category": "Security",
-    "titleEN": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
-    "titleIT": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
-    "excerptEN": "Cybersecurity researchers have disclosed multiple cyber espionage campaigns orchestrated by an India-nexus threat actor dubbed Patchwork (aka Chinastrats, Dropping Elephant, Louse, Operation...",
-    "excerptIT": "[Sicurezza] Cybersecurity researchers have disclosed multiple cyber espionage campaigns orchestrated by an India-nexus threat actor dubbed Patchwork (aka Chinastrats, Dropping Elephant,...",
-    "icon": "🔐",
-    "link": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html"
+    "link": "https://www.darkreading.com/vulnerabilities-threats/cisa-adds-critical-azure-api-flaw-kev-catalog"
   },
   {
     "id": "news-790f657b",
@@ -150,6 +198,18 @@ const NEWS = [
     "link": "https://www.cybersecurity360.it/cultura-cyber/compliance-aliena/"
   },
   {
+    "id": "news-d5bdfaab",
+    "date": "2026-12-07",
+    "dateLabel": "Dec 07, 2026",
+    "category": "Tech",
+    "titleEN": "Cybersecurity, il post-quantum mette alla prova le reti telco",
+    "titleIT": "Cybersecurity, il post-quantum mette alla prova le reti telco",
+    "excerptEN": "La migrazione richiede agli operatori un inventario degli apparati e il coordinamento con fornitori e partner. L’AI agentica apre intanto un mercato nei servizi di autenticazione e controllo degli...",
+    "excerptIT": "[Tecnologia] La migrazione richiede agli operatori un inventario degli apparati e il coordinamento con fornitori e partner. L’AI agentica apre intanto un mercato nei servizi di autenticazione...",
+    "icon": "📡",
+    "link": "https://www.corrierecomunicazioni.it/telco/cybersecurity-il-post-quantum-mette-alla-prova-le-reti-telco/"
+  },
+  {
     "id": "news-c083e295",
     "date": "2026-12-07",
     "dateLabel": "Dec 07, 2026",
@@ -198,18 +258,6 @@ const NEWS = [
     "link": "https://www.cybersecurity360.it/nuove-minacce/mooney-conferma-lattacco-informatico-e-il-furto-di-dati-cosa-sappiamo/"
   },
   {
-    "id": "news-8f8a4f24",
-    "date": "2026-12-04",
-    "dateLabel": "Dec 04, 2026",
-    "category": "Security",
-    "titleEN": "How Frontier Models Change Everything & Nothing About Cybersecurity",
-    "titleIT": "How Frontier Models Change Everything & Nothing About Cybersecurity",
-    "excerptEN": "Exploring the paradoxes of how artificial intelligence advancement will change the face of cybersecurity. Amid all the changes, the fundamentals still stay the same.",
-    "excerptIT": "[Sicurezza] Exploring the paradoxes of how artificial intelligence advancement will change the face of cybersecurity. Amid all the changes, the fundamentals still stay the same.",
-    "icon": "🔐",
-    "link": "https://www.darkreading.com/cyber-risk/how-frontier-models-change-everything-nothing-about-cybersecurity"
-  },
-  {
     "id": "news-e3b9e537",
     "date": "2026-12-04",
     "dateLabel": "Dec 04, 2026",
@@ -220,30 +268,6 @@ const NEWS = [
     "excerptIT": "[Tecnologia] Il regolamento ridefinisce i compiti dell’agenzia di Praga per la sicurezza dei sistemi satellitari e lo sviluppo di applicazioni commerciali. Previsti un presidio operativo 24...",
     "icon": "📡",
     "link": "https://www.corrierecomunicazioni.it/spaceconomy/spazio-accordo-in-consiglio-ue-sulla-riforma-delleuspa/"
-  },
-  {
-    "id": "news-c9c4d27c",
-    "date": "2026-12-03",
-    "dateLabel": "Dec 03, 2026",
-    "category": "Security",
-    "titleEN": "UK to Ban Ransom Payments & Mandate Incident Reporting",
-    "titleIT": "UK to Ban Ransom Payments & Mandate Incident Reporting",
-    "excerptEN": "Long heralded as a good idea in theory, Britain will be the first to test whether banning ransom payments actually works.",
-    "excerptIT": "[Sicurezza] Long heralded as a good idea in theory, Britain will be the first to test whether banning ransom payments actually works.",
-    "icon": "🔐",
-    "link": "https://www.darkreading.com/cybersecurity-operations/uk-ban-ransom-payments-mandate-incident-reporting"
-  },
-  {
-    "id": "news-bed2bd8b",
-    "date": "2026-12-03",
-    "dateLabel": "Dec 03, 2026",
-    "category": "Security",
-    "titleEN": "What We Missed: 1Password Breached Via GitHub Account",
-    "titleIT": "What We Missed: 1Password Breached Via GitHub Account",
-    "excerptEN": "In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, including a series of high-profile breaches against US government networks.",
-    "excerptIT": "[Sicurezza] In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, including a series of high-profile breaches against US government networks.",
-    "icon": "🔐",
-    "link": "https://www.darkreading.com/cyberattacks-data-breaches/what-we-missed-1password-breached-via-github-account"
   },
   {
     "id": "news-c2b110d1",
@@ -340,29 +364,5 @@ const NEWS = [
     "excerptIT": "[Sicurezza] The chief technology officer and co-founder of ransomwarehelp.com, a six year old Florida business that claimed to use \"advanced cryptographic tools\" to restore data locked by...",
     "icon": "🔐",
     "link": "https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/"
-  },
-  {
-    "id": "news-9eec6556",
-    "date": "2026-11-19",
-    "dateLabel": "Nov 19, 2026",
-    "category": "ISACA",
-    "titleEN": "Exploring ISACA’s COBIT 7: How the Refreshed Framework Continues to Evolve",
-    "titleIT": "Exploring ISACA’s COBIT 7: How the Refreshed Framework Continues to Evolve",
-    "excerptEN": "ISACA's refreshed COBIT framework, COBIT 7, provides updates to the globally respected framework to make it more comprehensive, accessible and practical.",
-    "excerptIT": "[ISACA] ISACA's refreshed COBIT framework, COBIT 7, provides updates to the globally respected framework to make it more comprehensive, accessible and practical.",
-    "icon": "🏛️",
-    "link": "https://www.isaca.org/resources/news-and-trends/isaca-now-blog/2026/how-the-refreshed-framework-continues-to-evolve"
-  },
-  {
-    "id": "news-f9f5bec9",
-    "date": "2026-11-18",
-    "dateLabel": "Nov 18, 2026",
-    "category": "Security",
-    "titleEN": "Attackers Used Optimizely to A/B Test Malware on Top Websites",
-    "titleIT": "Attackers Used Optimizely to A/B Test Malware on Top Websites",
-    "excerptEN": "At least 178 top web destinations unwittingly served a variety of malware exploits against visitors over the past 24 hours thanks to a security vulnerability involving Optimizely, a company that...",
-    "excerptIT": "[Sicurezza] At least 178 top web destinations unwittingly served a variety of malware exploits against visitors over the past 24 hours thanks to a security vulnerability involving Optimizely,...",
-    "icon": "🔐",
-    "link": "https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/"
   }
 ];
