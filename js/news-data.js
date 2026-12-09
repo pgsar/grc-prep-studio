@@ -1,57 +1,201 @@
 // ============================================================
 //  news-data.js — GRC Prep Studio
-//  Aggiornato automaticamente il 2026-12-08 19:24 UTC
+//  Aggiornato automaticamente il 2026-12-09 22:13 UTC
 //  Script: update_news.py | GitHub Actions
 // ============================================================
 
 const NEWS = [
   {
-    "id": "news-c98e216e",
-    "date": "2026-12-08",
-    "dateLabel": "Dec 08, 2026",
+    "id": "news-5cdf066d",
+    "date": "2026-12-09",
+    "dateLabel": "Dec 09, 2026",
     "category": "Security",
-    "titleEN": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
-    "titleIT": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
-    "excerptEN": "Cybersecurity researchers have disclosed details of an indirect prompt injection (IDPI) campaign spanning 531 domains that transmits Git repository data from a developer machine to a third-party...",
-    "excerptIT": "[Sicurezza] Cybersecurity researchers have disclosed details of an indirect prompt injection (IDPI) campaign spanning 531 domains that transmits Git repository data from a developer machine...",
+    "titleEN": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
+    "titleIT": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
+    "excerptEN": "Cybersecurity researchers have disclosed details of a cyber espionage campaign targeting energy, defense, government, and aviation organizations across Central Asia and the Caucasus. The activity,...",
+    "excerptIT": "[Sicurezza] Cybersecurity researchers have disclosed details of a cyber espionage campaign targeting energy, defense, government, and aviation organizations across Central Asia and the...",
     "icon": "🔐",
-    "link": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html"
+    "link": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html"
   },
   {
-    "id": "news-656c2d30",
-    "date": "2026-12-08",
-    "dateLabel": "Dec 08, 2026",
+    "id": "news-c0c9467d",
+    "date": "2026-12-09",
+    "dateLabel": "Dec 09, 2026",
     "category": "Security",
-    "titleEN": "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack",
-    "titleIT": "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack",
-    "excerptEN": "Fortra has taken the step of revoking all current Cobalt Strike license keys following what it described as an artificial intelligence (AI)-driven \"cybersecurity event.\" Although an investigation...",
-    "excerptIT": "[Sicurezza] Fortra has taken the step of revoking all current Cobalt Strike license keys following what it described as an artificial intelligence (AI)-driven \"cybersecurity event.\" Although...",
+    "titleEN": "New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs",
+    "titleIT": "New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs",
+    "excerptEN": "Cybersecurity researchers have disclosed details of the tenth Industrial Control Systems (ICS)-focused malware that has been used to target internet-exposed Rockwell Automation programmable logic...",
+    "excerptIT": "[Sicurezza] Cybersecurity researchers have disclosed details of the tenth Industrial Control Systems (ICS)-focused malware that has been used to target internet-exposed Rockwell Automation...",
     "icon": "🔐",
-    "link": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html"
+    "link": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html"
   },
   {
-    "id": "news-8a6cf5c1",
-    "date": "2026-12-08",
-    "dateLabel": "Dec 08, 2026",
+    "id": "news-441cd14e",
+    "date": "2026-12-09",
+    "dateLabel": "Dec 09, 2026",
     "category": "Security",
-    "titleEN": "Cloud Infra Provider Latitude Shuts Down VMs, Urges Credential Rotation After Security Incident",
-    "titleIT": "Cloud Infra Provider Latitude Shuts Down VMs, Urges Credential Rotation After Security Incident",
-    "excerptEN": "Cloud infrastructure provider Latitude.sh has suspended customer access to its virtual machines and taken its management services offline while it investigates a security incident. The company has...",
-    "excerptIT": "[Sicurezza] Cloud infrastructure provider Latitude.sh has suspended customer access to its virtual machines and taken its management services offline while it investigates a security...",
+    "titleEN": "Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root",
+    "titleIT": "Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root",
+    "excerptEN": "Four vulnerabilities in gVisor, the open-source sandbox created by Google to run untrusted code, let a malicious container image break out and run code as root on the host machine, researchers at the...",
+    "excerptIT": "[Sicurezza] Four vulnerabilities in gVisor, the open-source sandbox created by Google to run untrusted code, let a malicious container image break out and run code as root on the host...",
     "icon": "🔐",
-    "link": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html"
+    "link": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html"
   },
   {
-    "id": "news-17cc4d86",
+    "id": "news-01931e0d",
+    "date": "2026-12-09",
+    "dateLabel": "Dec 09, 2026",
+    "category": "Security",
+    "titleEN": "The Top 5 Predictions for AI Penetration Testing in 2027",
+    "titleIT": "The Top 5 Predictions for AI Penetration Testing in 2027",
+    "excerptEN": "For most of the past decade, enterprises could treat penetration testing as an annual checkpoint because their infrastructure changed slowly enough for a once-a-year snapshot to stay roughly...",
+    "excerptIT": "[Sicurezza] For most of the past decade, enterprises could treat penetration testing as an annual checkpoint because their infrastructure changed slowly enough for a once-a-year snapshot to...",
+    "icon": "🔐",
+    "link": "https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html"
+  },
+  {
+    "id": "news-be51f48e",
+    "date": "2026-12-09",
+    "dateLabel": "Dec 09, 2026",
+    "category": "Security",
+    "titleEN": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
+    "titleIT": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
+    "excerptEN": "A newly patched critical security flaw impacting classic ASP.NET is already witnessing active exploitation efforts in the wild, less than 24 hours of public disclosure. The vulnerability in question...",
+    "excerptIT": "[Sicurezza] A newly patched critical security flaw impacting classic ASP.NET is already witnessing active exploitation efforts in the wild, less than 24 hours of public disclosure. The...",
+    "icon": "🔐",
+    "link": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html"
+  },
+  {
+    "id": "news-7cf692ad",
+    "date": "2026-12-09",
+    "dateLabel": "Dec 09, 2026",
+    "category": "Security",
+    "titleEN": "Fortra Confirms Cobalt Strike Disruption Was a Cyberattack",
+    "titleIT": "Fortra Confirms Cobalt Strike Disruption Was a Cyberattack",
+    "excerptEN": "The company said an unspecified incident where it revoked all Cobalt Strike licenses and took its download server offline was a cyberattack with an AI-assisted component.",
+    "excerptIT": "[Sicurezza] The company said an unspecified incident where it revoked all Cobalt Strike licenses and took its download server offline was a cyberattack with an AI-assisted component.",
+    "icon": "🔐",
+    "link": "https://www.darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack"
+  },
+  {
+    "id": "news-26673ed0",
+    "date": "2026-12-09",
+    "dateLabel": "Dec 09, 2026",
+    "category": "Security",
+    "titleEN": "'Dolos' AI Attack Hides Malicious Instructions Inside Images",
+    "titleIT": "'Dolos' AI Attack Hides Malicious Instructions Inside Images",
+    "excerptEN": "The steganographic threat vector represents the next, obfuscated phase of prompt-injection-style attacks that can derail AI agents.",
+    "excerptIT": "[Sicurezza] The steganographic threat vector represents the next, obfuscated phase of prompt-injection-style attacks that can derail AI agents.",
+    "icon": "🔐",
+    "link": "https://www.darkreading.com/cyberattacks-data-breaches/dolos-ai-attack-malicious-instructions-images"
+  },
+  {
+    "id": "news-b2f1bef2",
+    "date": "2026-12-09",
+    "dateLabel": "Dec 09, 2026",
+    "category": "Security",
+    "titleEN": "South Korea, Singapore, Hong Kong Scramble Following Financial Breaches",
+    "titleIT": "South Korea, Singapore, Hong Kong Scramble Following Financial Breaches",
+    "excerptEN": "Threat actors hit three Asian financial centers within days, prompting regulators to urge banks and consumers to shore up security.",
+    "excerptIT": "[Sicurezza] Threat actors hit three Asian financial centers within days, prompting regulators to urge banks and consumers to shore up security.",
+    "icon": "🔐",
+    "link": "https://www.darkreading.com/cyberattacks-data-breaches/south-korea-singapore-hong-kong-scramble-financial-breaches"
+  },
+  {
+    "id": "news-f044f1d7",
+    "date": "2026-12-09",
+    "dateLabel": "Dec 09, 2026",
+    "category": "Security",
+    "titleEN": "Space economy, il punto cieco della difesa europea è la cyber security",
+    "titleIT": "Space economy, il punto cieco della difesa europea è la cyber security",
+    "excerptEN": "L'Europa investe nella difesa spaziale e nella sovranità delle comunicazioni satellitari, ma la cyber security fatica a conquistare un ruolo centrale nel dibattito strategico. Il rischio è costruire...",
+    "excerptIT": "[Sicurezza] L'Europa investe nella difesa spaziale e nella sovranità delle comunicazioni satellitari, ma la cyber security fatica a conquistare un ruolo centrale nel dibattito strategico. Il...",
+    "icon": "🔐",
+    "link": "https://www.cybersecurity360.it/nuove-minacce/space-economy-il-punto-cieco-della-difesa-europea-e-la-cyber-security/"
+  },
+  {
+    "id": "news-0f81e0c6",
+    "date": "2026-12-09",
+    "dateLabel": "Dec 09, 2026",
+    "category": "Security",
+    "titleEN": "AI e Pubblica Amministrazione: cosa cambia e come proteggersi",
+    "titleIT": "AI e Pubblica Amministrazione: cosa cambia e come proteggersi",
+    "excerptEN": "Come accompagnare la PA da una sicurezza guidata dalla compliance a un piano di cyber resilience efficace e continuo: la risposta per governare la complessità poggia su tecnologia, metodo e...",
+    "excerptIT": "[Sicurezza] Come accompagnare la PA da una sicurezza guidata dalla compliance a un piano di cyber resilience efficace e continuo: la risposta per governare la complessità poggia su...",
+    "icon": "🔐",
+    "link": "https://www.cybersecurity360.it/soluzioni-aziendali/ai-e-pubblica-amministrazione-cosa-cambia-e-come-proteggersi/"
+  },
+  {
+    "id": "news-bce04c8c",
+    "date": "2026-12-09",
+    "dateLabel": "Dec 09, 2026",
+    "category": "Security",
+    "titleEN": "NemesIIS, dalla divulgazione ai primi attacchi in meno di sei ore: è corsa alle patch",
+    "titleIT": "NemesIIS, dalla divulgazione ai primi attacchi in meno di sei ore: è corsa alle patch",
+    "excerptEN": "Meno di sei ore dalla divulgazione ai primi tentativi di sfruttamento: NemesIIS, la vulnerabilità critica di Microsoft .NET Framework, riduce drasticamente i tempi di reazione dei difensori. L'ACN...",
+    "excerptIT": "[Sicurezza] Meno di sei ore dalla divulgazione ai primi tentativi di sfruttamento: NemesIIS, la vulnerabilità critica di Microsoft .NET Framework, riduce drasticamente i tempi di reazione dei...",
+    "icon": "🔐",
+    "link": "https://www.cybersecurity360.it/nuove-minacce/nemesiis-dalla-divulgazione-ai-primi-attacchi-in-meno-di-sei-ore-e-corsa-alle-patch/"
+  },
+  {
+    "id": "news-fde89372",
+    "date": "2026-12-09",
+    "dateLabel": "Dec 09, 2026",
+    "category": "Security",
+    "titleEN": "Microsoft, Patch Tuesday da record: quattro zero-day e server aziendali a rischio",
+    "titleIT": "Microsoft, Patch Tuesday da record: quattro zero-day e server aziendali a rischio",
+    "excerptEN": "Il Patch Tuesday di dicembre 2026 corregge oltre 1.300 vulnerabilità secondo le prime stime, tra cui quattro zero-day. Sotto osservazione Azure, Exchange Server e la falla NemesIIS, scoperta con il...",
+    "excerptIT": "[Sicurezza] Il Patch Tuesday di dicembre 2026 corregge oltre 1.300 vulnerabilità secondo le prime stime, tra cui quattro zero-day. Sotto osservazione Azure, Exchange Server e la falla...",
+    "icon": "🔐",
+    "link": "https://www.cybersecurity360.it/nuove-minacce/microsoft-patch-tuesday-da-record-quattro-zero-day-e-server-aziendali-a-rischio/"
+  },
+  {
+    "id": "news-15ba92a5",
+    "date": "2026-12-09",
+    "dateLabel": "Dec 09, 2026",
+    "category": "Tech",
+    "titleEN": "Cloud, Amazon e Microsoft diventano gatekeeper: scatta il Digital Markets Act",
+    "titleIT": "Cloud, Amazon e Microsoft diventano gatekeeper: scatta il Digital Markets Act",
+    "excerptEN": "Agli hyperscaler sei mesi per adeguarsi agli obblighi comunitari. Nel mirino le barriere tecnologiche che ostacolano il cambio di fornitore. La commissaria Ribera: \"Servono prezzi più equi e più...",
+    "excerptIT": "[Tecnologia] Agli hyperscaler sei mesi per adeguarsi agli obblighi comunitari. Nel mirino le barriere tecnologiche che ostacolano il cambio di fornitore. La commissaria Ribera: \"Servono prezzi...",
+    "icon": "📡",
+    "link": "https://www.corrierecomunicazioni.it/digital-economy/cloud/cloud-amazon-e-microsoft-diventano-gatekeeper-scatta-il-digital-markets-act/"
+  },
+  {
+    "id": "news-b897c5c0",
+    "date": "2026-12-09",
+    "dateLabel": "Dec 09, 2026",
+    "category": "Tech",
+    "titleEN": "Intelligenza Artificiale per i bandi della PA: come funziona la sperimentazione di Finpiemonte",
+    "titleIT": "Intelligenza Artificiale per i bandi della PA: come funziona la sperimentazione di Finpiemonte",
+    "excerptEN": "Primi risultati positivi per i test sulle rendicontazioni di spesa avviati da Finpiemonte S.p.A. con il Consorzio Reply Public Sector e il consorzio CHEDIH, e co-finanziata da UE e MIMIT tramite i...",
+    "excerptIT": "[Tecnologia] Primi risultati positivi per i test sulle rendicontazioni di spesa avviati da Finpiemonte S.p.A. con il Consorzio Reply Public Sector e il consorzio CHEDIH, e co-finanziata da UE...",
+    "icon": "📡",
+    "link": "https://www.corrierecomunicazioni.it/digital-economy/intelligenza-artificiale-per-i-bandi-della-pa-come-funziona-la-sperimentazione-di-finpiemonte/"
+  },
+  {
+    "id": "news-bcc5d567",
+    "date": "2026-12-09",
+    "dateLabel": "Dec 09, 2026",
+    "category": "Tech",
+    "titleEN": "Sovranità digitale, Morabito: “Serve presidiare l’intera filiera tecnologica”",
+    "titleIT": "Sovranità digitale, Morabito: “Serve presidiare l’intera filiera tecnologica”",
+    "excerptEN": "L'Head of Enterprise Business Development & Marketing illustra la strategia per l’autonomia tecnologica del Paese: dal presidio dell’intera filiera agli investimenti in intelligenza artificiale, open...",
+    "excerptIT": "[Tecnologia] L'Head of Enterprise Business Development & Marketing illustra la strategia per l’autonomia tecnologica del Paese: dal presidio dell’intera filiera agli investimenti in...",
+    "icon": "📡",
+    "link": "https://www.corrierecomunicazioni.it/telco/sovranita-digitale-morabito-serve-presidiare-lintera-filiera-tecnologica/"
+  },
+  {
+    "id": "news-805f540f",
     "date": "2026-12-08",
     "dateLabel": "Dec 08, 2026",
     "category": "Security",
-    "titleEN": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
-    "titleIT": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
-    "excerptEN": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added a critical security flaw impacting Microsoft Exchange to its Known Exploited Vulnerabilities (KEV) catalog, citing...",
-    "excerptIT": "[Sicurezza] The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added a critical security flaw impacting Microsoft Exchange to its Known Exploited Vulnerabilities (KEV)...",
+    "titleEN": "Insecure, Vibe-Coded MCP Servers Are Jeopardizing the AI Ecosystem",
+    "titleIT": "Insecure, Vibe-Coded MCP Servers Are Jeopardizing the AI Ecosystem",
+    "excerptEN": "Researchers found more than 100 vulnerabilities in widely used MCP servers, which can give threat actors the ability to manipulate AI systems and infiltrate corporate networks.",
+    "excerptIT": "[Sicurezza] Researchers found more than 100 vulnerabilities in widely used MCP servers, which can give threat actors the ability to manipulate AI systems and infiltrate corporate networks.",
     "icon": "🔐",
-    "link": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html"
+    "link": "https://www.darkreading.com/vulnerabilities-threats/insecure-vibe-coded-mcp-servers-jeopardizing-ai-ecosystem"
   },
   {
     "id": "news-ccb245b0",
@@ -64,18 +208,6 @@ const NEWS = [
     "excerptIT": "[Sicurezza] Amid mounting outages and increased downtime, cybersecurity professionals weigh in on how security operations teams can keep pace with the velocity of this new normal.",
     "icon": "🔐",
     "link": "https://www.darkreading.com/cybersecurity-operations/lessons-outlook-outage-remediate-fast"
-  },
-  {
-    "id": "news-06652ea0",
-    "date": "2026-12-08",
-    "dateLabel": "Dec 08, 2026",
-    "category": "Security",
-    "titleEN": "Mirai's IoT/OT Threat Dominance Exposes Persistent Security Gaps",
-    "titleIT": "Mirai's IoT/OT Threat Dominance Exposes Persistent Security Gaps",
-    "excerptEN": "The decade-old botnet accounted for 92.9% of unique payloads against edge devices in a recent 12-month period, demonstrating fundamental weaknesses in the ecosystem.",
-    "excerptIT": "[Sicurezza] The decade-old botnet accounted for 92.9% of unique payloads against edge devices in a recent 12-month period, demonstrating fundamental weaknesses in the ecosystem.",
-    "icon": "🔐",
-    "link": "https://www.darkreading.com/ics-ot-security/mirais-iot-ot-threat-dominance-security-gaps"
   },
   {
     "id": "news-7c9b168a",
@@ -102,54 +234,6 @@ const NEWS = [
     "link": "https://www.isaca.org/resources/news-and-trends/isaca-now-blog/2026/data-lineage-a-deceptively-simple-pillar-of-ai-governance"
   },
   {
-    "id": "news-c57679b1",
-    "date": "2026-12-07",
-    "dateLabel": "Dec 07, 2026",
-    "category": "Security",
-    "titleEN": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
-    "titleIT": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
-    "excerptEN": "An unknown threat actor has been observed leveraging a large language model (LLM)-assisted workflow to target three different entities, with each attack \"faster and more technically complex than the...",
-    "excerptIT": "[Sicurezza] An unknown threat actor has been observed leveraging a large language model (LLM)-assisted workflow to target three different entities, with each attack \"faster and more...",
-    "icon": "🔐",
-    "link": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html"
-  },
-  {
-    "id": "news-abf19ff1",
-    "date": "2026-12-07",
-    "dateLabel": "Dec 07, 2026",
-    "category": "Security",
-    "titleEN": "CISA Adds Critical Azure API Flaw to KEV Catalog",
-    "titleIT": "CISA Adds Critical Azure API Flaw to KEV Catalog",
-    "excerptEN": "Microsoft already had issued a platform-side fix for the vulnerability in November, but key details remain unavailable.",
-    "excerptIT": "[Sicurezza] Microsoft already had issued a platform-side fix for the vulnerability in November, but key details remain unavailable.",
-    "icon": "🔐",
-    "link": "https://www.darkreading.com/vulnerabilities-threats/cisa-adds-critical-azure-api-flaw-kev-catalog"
-  },
-  {
-    "id": "news-790f657b",
-    "date": "2026-12-07",
-    "dateLabel": "Dec 07, 2026",
-    "category": "Security",
-    "titleEN": "Access Reviews Are Compliance Theater; Here's What Actually Reduces Risk",
-    "titleIT": "Access Reviews Are Compliance Theater; Here's What Actually Reduces Risk",
-    "excerptEN": "Most of today's access reviews focus on compliance rather than effectiveness. This is what you should do instead.",
-    "excerptIT": "[Sicurezza] Most of today's access reviews focus on compliance rather than effectiveness. This is what you should do instead.",
-    "icon": "🔐",
-    "link": "https://www.darkreading.com/cybersecurity-operations/access-reviews-are-compliance-theater-what-reduces-risk"
-  },
-  {
-    "id": "news-51597880",
-    "date": "2026-12-07",
-    "dateLabel": "Dec 07, 2026",
-    "category": "Security",
-    "titleEN": "Attackers Exploit Critical Microsoft Exchange Zero-Day Flaw",
-    "titleIT": "Attackers Exploit Critical Microsoft Exchange Zero-Day Flaw",
-    "excerptEN": "An unpatched vulnerability in on-premises versions of Exchange Server SE allows unauthenticated attackers to hijack users' Outlook Web Access sessions.",
-    "excerptIT": "[Sicurezza] An unpatched vulnerability in on-premises versions of Exchange Server SE allows unauthenticated attackers to hijack users' Outlook Web Access sessions.",
-    "icon": "🔐",
-    "link": "https://www.darkreading.com/vulnerabilities-threats/attackers-critical-microsoft-exchange-zero-day"
-  },
-  {
     "id": "news-e1b984f0",
     "date": "2026-12-07",
     "dateLabel": "Dec 07, 2026",
@@ -172,102 +256,6 @@ const NEWS = [
     "excerptIT": "[Sicurezza] Le dichiarazioni di OpenAI e Anthropic sulle debolezze della crittografia offrono l’occasione per riflettere sulla comunicazione del rischio tecnologico, sulla distribuzione delle...",
     "icon": "🔐",
     "link": "https://www.cybersecurity360.it/quantum-computing/crittografia-e-ai-distinguere-lurgenza-dallemergenza/"
-  },
-  {
-    "id": "news-536f9c2b",
-    "date": "2026-12-07",
-    "dateLabel": "Dec 07, 2026",
-    "category": "Security",
-    "titleEN": "Antivirus aziendale per PMI Kaspersky Small Office Security: suite completa con VPN, gestore password, Security Awareness Training e buono Amazon",
-    "titleIT": "Antivirus aziendale per PMI Kaspersky Small Office Security: suite completa con VPN, gestore password, Security Awareness Training e buono Amazon",
-    "excerptEN": "Kaspersky Small Office Security Premium propone una suite di sicurezza informatica per cinque utenti, con antivirus, VPN, password manager e formazione. Il piano triennale costa 575 euro in...",
-    "excerptIT": "[Sicurezza] Kaspersky Small Office Security Premium propone una suite di sicurezza informatica per cinque utenti, con antivirus, VPN, password manager e formazione. Il piano triennale costa...",
-    "icon": "🔐",
-    "link": "https://www.cybersecurity360.it/cultura-cyber/antivirus-aziendale-pmi-kaspersky-small-office-security-vpn/"
-  },
-  {
-    "id": "news-1c2c4c80",
-    "date": "2026-12-07",
-    "dateLabel": "Dec 07, 2026",
-    "category": "Security",
-    "titleEN": "Compliance aliena",
-    "titleIT": "Compliance aliena",
-    "excerptEN": "La percezione di una compliance digitale europea come \"aliena\" è un tema pari al noto elefante nella stanza, dal momento che gli obiettivi pur condivisibili delle norme spesso vengono accompagnati da...",
-    "excerptIT": "[Sicurezza] La percezione di una compliance digitale europea come \"aliena\" è un tema pari al noto elefante nella stanza, dal momento che gli obiettivi pur condivisibili delle norme spesso...",
-    "icon": "🔐",
-    "link": "https://www.cybersecurity360.it/cultura-cyber/compliance-aliena/"
-  },
-  {
-    "id": "news-d5bdfaab",
-    "date": "2026-12-07",
-    "dateLabel": "Dec 07, 2026",
-    "category": "Tech",
-    "titleEN": "Cybersecurity, il post-quantum mette alla prova le reti telco",
-    "titleIT": "Cybersecurity, il post-quantum mette alla prova le reti telco",
-    "excerptEN": "La migrazione richiede agli operatori un inventario degli apparati e il coordinamento con fornitori e partner. L’AI agentica apre intanto un mercato nei servizi di autenticazione e controllo degli...",
-    "excerptIT": "[Tecnologia] La migrazione richiede agli operatori un inventario degli apparati e il coordinamento con fornitori e partner. L’AI agentica apre intanto un mercato nei servizi di autenticazione...",
-    "icon": "📡",
-    "link": "https://www.corrierecomunicazioni.it/telco/cybersecurity-il-post-quantum-mette-alla-prova-le-reti-telco/"
-  },
-  {
-    "id": "news-c083e295",
-    "date": "2026-12-07",
-    "dateLabel": "Dec 07, 2026",
-    "category": "Tech",
-    "titleEN": "Armi spaziali, la Cina alza la posta: il debito di resilienza dell’Europa",
-    "titleIT": "Armi spaziali, la Cina alza la posta: il debito di resilienza dell’Europa",
-    "excerptEN": "Il test orbitale riconosciuto dal Pentagono e la partita europea sulle frequenze satellitari a 2 GHz raccontano la stessa vulnerabilità: l’economia digitale dipende sempre più dallo spazio. Per...",
-    "excerptIT": "[Tecnologia] Il test orbitale riconosciuto dal Pentagono e la partita europea sulle frequenze satellitari a 2 GHz raccontano la stessa vulnerabilità: l’economia digitale dipende sempre più...",
-    "icon": "📡",
-    "link": "https://www.corrierecomunicazioni.it/spaceconomy/armi-spaziali-la-cina-alza-la-posta-il-debito-di-resilienza-delleuropa/"
-  },
-  {
-    "id": "news-06289de9",
-    "date": "2026-12-07",
-    "dateLabel": "Dec 07, 2026",
-    "category": "Tech",
-    "titleEN": "AI agentica, governance debole: servizi IT critici a rischio nel 40% delle organizzazioni",
-    "titleIT": "AI agentica, governance debole: servizi IT critici a rischio nel 40% delle organizzazioni",
-    "excerptEN": "L’allarme di Gartner: il 95% delle organizzazioni ha già registrato almeno un incidente legato agli agenti AI e il 55% dei responsabili delle infrastrutture IT ritiene obsoleti gli strumenti di...",
-    "excerptIT": "[Tecnologia] L’allarme di Gartner: il 95% delle organizzazioni ha già registrato almeno un incidente legato agli agenti AI e il 55% dei responsabili delle infrastrutture IT ritiene obsoleti...",
-    "icon": "📡",
-    "link": "https://www.corrierecomunicazioni.it/digital-economy/ai-agentica-governance-debole-servizi-it-critici-a-rischio-nel-40-delle-organizzazioni/"
-  },
-  {
-    "id": "news-619bb560",
-    "date": "2026-12-07",
-    "dateLabel": "Dec 07, 2026",
-    "category": "Tech",
-    "titleEN": "Itu, svolta ai vertici: leadership femminile e asse Usa-Ue per il futuro di Internet",
-    "titleIT": "Itu, svolta ai vertici: leadership femminile e asse Usa-Ue per il futuro di Internet",
-    "excerptEN": "La riconferma di Doreen Bogdan-Martin alla guida dell’Unione internazionale delle telecomunicazioni e l’elezione dell’estone Nele Leosk rafforzano il fronte occidentale. Governance di Internet, fair...",
-    "excerptIT": "[Tecnologia] La riconferma di Doreen Bogdan-Martin alla guida dell’Unione internazionale delle telecomunicazioni e l’elezione dell’estone Nele Leosk rafforzano il fronte occidentale....",
-    "icon": "📡",
-    "link": "https://www.corrierecomunicazioni.it/digital-economy/itu-svolta-ai-vertici-leadership-femminile-e-asse-usa-ue-per-il-futuro-di-internet/"
-  },
-  {
-    "id": "news-eeca5ca8",
-    "date": "2026-12-05",
-    "dateLabel": "Dec 05, 2026",
-    "category": "Security",
-    "titleEN": "Mooney conferma l’attacco informatico e il furto di dati: cosa sappiamo",
-    "titleIT": "Mooney conferma l’attacco informatico e il furto di dati: cosa sappiamo",
-    "excerptEN": "Mooney conferma un attacco informatico con esfiltrazione di dati e dichiara di aver bloccato l’intrusione, effettuato le notifiche previste e respinto le richieste di riscatto. Resta da accertare...",
-    "excerptIT": "[Sicurezza] Mooney conferma un attacco informatico con esfiltrazione di dati e dichiara di aver bloccato l’intrusione, effettuato le notifiche previste e respinto le richieste di riscatto....",
-    "icon": "🔐",
-    "link": "https://www.cybersecurity360.it/nuove-minacce/mooney-conferma-lattacco-informatico-e-il-furto-di-dati-cosa-sappiamo/"
-  },
-  {
-    "id": "news-e3b9e537",
-    "date": "2026-12-04",
-    "dateLabel": "Dec 04, 2026",
-    "category": "Tech",
-    "titleEN": "Spazio, accordo in Consiglio Ue sulla riforma dell’Euspa",
-    "titleIT": "Spazio, accordo in Consiglio Ue sulla riforma dell’Euspa",
-    "excerptEN": "Il regolamento ridefinisce i compiti dell’agenzia di Praga per la sicurezza dei sistemi satellitari e lo sviluppo di applicazioni commerciali. Previsti un presidio operativo 24 ore su 24 e una...",
-    "excerptIT": "[Tecnologia] Il regolamento ridefinisce i compiti dell’agenzia di Praga per la sicurezza dei sistemi satellitari e lo sviluppo di applicazioni commerciali. Previsti un presidio operativo 24...",
-    "icon": "📡",
-    "link": "https://www.corrierecomunicazioni.it/spaceconomy/spazio-accordo-in-consiglio-ue-sulla-riforma-delleuspa/"
   },
   {
     "id": "news-c2b110d1",
@@ -364,5 +352,17 @@ const NEWS = [
     "excerptIT": "[Sicurezza] The chief technology officer and co-founder of ransomwarehelp.com, a six year old Florida business that claimed to use \"advanced cryptographic tools\" to restore data locked by...",
     "icon": "🔐",
     "link": "https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/"
+  },
+  {
+    "id": "news-9eec6556",
+    "date": "2026-11-19",
+    "dateLabel": "Nov 19, 2026",
+    "category": "ISACA",
+    "titleEN": "Exploring ISACA’s COBIT 7: How the Refreshed Framework Continues to Evolve",
+    "titleIT": "Exploring ISACA’s COBIT 7: How the Refreshed Framework Continues to Evolve",
+    "excerptEN": "ISACA's refreshed COBIT framework, COBIT 7, provides updates to the globally respected framework to make it more comprehensive, accessible and practical.",
+    "excerptIT": "[ISACA] ISACA's refreshed COBIT framework, COBIT 7, provides updates to the globally respected framework to make it more comprehensive, accessible and practical.",
+    "icon": "🏛️",
+    "link": "https://www.isaca.org/resources/news-and-trends/isaca-now-blog/2026/how-the-refreshed-framework-continues-to-evolve"
   }
 ];
