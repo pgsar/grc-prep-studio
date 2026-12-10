@@ -1,69 +1,153 @@
 // ============================================================
 //  news-data.js — GRC Prep Studio
-//  Aggiornato automaticamente il 2026-12-09 22:13 UTC
+//  Aggiornato automaticamente il 2026-12-10 23:54 UTC
 //  Script: update_news.py | GitHub Actions
 // ============================================================
 
 const NEWS = [
   {
-    "id": "news-5cdf066d",
-    "date": "2026-12-09",
-    "dateLabel": "Dec 09, 2026",
+    "id": "news-f265fd14",
+    "date": "2026-12-10",
+    "dateLabel": "Dec 10, 2026",
     "category": "Security",
-    "titleEN": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
-    "titleIT": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
-    "excerptEN": "Cybersecurity researchers have disclosed details of a cyber espionage campaign targeting energy, defense, government, and aviation organizations across Central Asia and the Caucasus. The activity,...",
-    "excerptIT": "[Sicurezza] Cybersecurity researchers have disclosed details of a cyber espionage campaign targeting energy, defense, government, and aviation organizations across Central Asia and the...",
+    "titleEN": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
+    "titleIT": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
+    "excerptEN": "A critical vulnerability impacting Fortinet FortiManager and FortiAnalyzer has come under active exploitation in the wild, the company has disclosed. Tracked as CVE-2026-147577 (CVSS score: 9.6), the...",
+    "excerptIT": "[Sicurezza] A critical vulnerability impacting Fortinet FortiManager and FortiAnalyzer has come under active exploitation in the wild, the company has disclosed. Tracked as CVE-2026-147577...",
     "icon": "🔐",
-    "link": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html"
+    "link": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html"
   },
   {
-    "id": "news-c0c9467d",
-    "date": "2026-12-09",
-    "dateLabel": "Dec 09, 2026",
+    "id": "news-02497cc8",
+    "date": "2026-12-10",
+    "dateLabel": "Dec 10, 2026",
     "category": "Security",
-    "titleEN": "New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs",
-    "titleIT": "New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs",
-    "excerptEN": "Cybersecurity researchers have disclosed details of the tenth Industrial Control Systems (ICS)-focused malware that has been used to target internet-exposed Rockwell Automation programmable logic...",
-    "excerptIT": "[Sicurezza] Cybersecurity researchers have disclosed details of the tenth Industrial Control Systems (ICS)-focused malware that has been used to target internet-exposed Rockwell Automation...",
+    "titleEN": "Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls",
+    "titleIT": "Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls",
+    "excerptEN": "Palo Alto Networks has disclosed details of a critical security flaw in PAN-OS software that has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-0342 (CVSS score:...",
+    "excerptIT": "[Sicurezza] Palo Alto Networks has disclosed details of a critical security flaw in PAN-OS software that has come under active exploitation in the wild. The vulnerability, tracked as...",
     "icon": "🔐",
-    "link": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html"
+    "link": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html"
   },
   {
-    "id": "news-441cd14e",
-    "date": "2026-12-09",
-    "dateLabel": "Dec 09, 2026",
+    "id": "news-af854855",
+    "date": "2026-12-10",
+    "dateLabel": "Dec 10, 2026",
     "category": "Security",
-    "titleEN": "Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root",
-    "titleIT": "Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root",
-    "excerptEN": "Four vulnerabilities in gVisor, the open-source sandbox created by Google to run untrusted code, let a malicious container image break out and run code as root on the host machine, researchers at the...",
-    "excerptIT": "[Sicurezza] Four vulnerabilities in gVisor, the open-source sandbox created by Google to run untrusted code, let a malicious container image break out and run code as root on the host...",
+    "titleEN": "ThreatsDay: NVIDIA Zero-Click RCE, Linux Backdoor Returns, Antivirus-Killing Driver + 18 More Stories",
+    "titleIT": "ThreatsDay: NVIDIA Zero-Click RCE, Linux Backdoor Returns, Antivirus-Killing Driver + 18 More Stories",
+    "excerptEN": "How much of a cyber attack can happen without anything looking out of place? Quite a bit, judging by this week's stories. Even a genuine website, a routine software update, or a tool meant to stop...",
+    "excerptIT": "[Sicurezza] How much of a cyber attack can happen without anything looking out of place? Quite a bit, judging by this week's stories. Even a genuine website, a routine software update, or a...",
     "icon": "🔐",
-    "link": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html"
+    "link": "https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html"
   },
   {
-    "id": "news-01931e0d",
-    "date": "2026-12-09",
-    "dateLabel": "Dec 09, 2026",
+    "id": "news-874c92b0",
+    "date": "2026-12-10",
+    "dateLabel": "Dec 10, 2026",
     "category": "Security",
-    "titleEN": "The Top 5 Predictions for AI Penetration Testing in 2027",
-    "titleIT": "The Top 5 Predictions for AI Penetration Testing in 2027",
-    "excerptEN": "For most of the past decade, enterprises could treat penetration testing as an annual checkpoint because their infrastructure changed slowly enough for a once-a-year snapshot to stay roughly...",
-    "excerptIT": "[Sicurezza] For most of the past decade, enterprises could treat penetration testing as an annual checkpoint because their infrastructure changed slowly enough for a once-a-year snapshot to...",
+    "titleEN": "Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts",
+    "titleIT": "Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts",
+    "excerptEN": "A newly patched critical ASP.NET vulnerability codenamed NemesIIS is proving to be quite the cyber nemesis as it comes under widespread exploitation following public disclosure. The vulnerability,...",
+    "excerptIT": "[Sicurezza] A newly patched critical ASP.NET vulnerability codenamed NemesIIS is proving to be quite the cyber nemesis as it comes under widespread exploitation following public disclosure....",
     "icon": "🔐",
-    "link": "https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html"
+    "link": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html"
   },
   {
-    "id": "news-be51f48e",
-    "date": "2026-12-09",
-    "dateLabel": "Dec 09, 2026",
+    "id": "news-5b74db47",
+    "date": "2026-12-10",
+    "dateLabel": "Dec 10, 2026",
     "category": "Security",
-    "titleEN": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
-    "titleIT": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
-    "excerptEN": "A newly patched critical security flaw impacting classic ASP.NET is already witnessing active exploitation efforts in the wild, less than 24 hours of public disclosure. The vulnerability in question...",
-    "excerptIT": "[Sicurezza] A newly patched critical security flaw impacting classic ASP.NET is already witnessing active exploitation efforts in the wild, less than 24 hours of public disclosure. The...",
+    "titleEN": "The Hacker's Toolkit Is Already on Your Endpoints — This Webinar Shows How to Spot It",
+    "titleIT": "The Hacker's Toolkit Is Already on Your Endpoints — This Webinar Shows How to Spot It",
+    "excerptEN": "Your security team sees PowerShell running on an endpoint. It's a legitimate Windows utility, used every day by IT administrators. But this time, it could be an attacker. How would your team tell the...",
+    "excerptIT": "[Sicurezza] Your security team sees PowerShell running on an endpoint. It's a legitimate Windows utility, used every day by IT administrators. But this time, it could be an attacker. How...",
     "icon": "🔐",
-    "link": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html"
+    "link": "https://thehackernews.com/2026/12/the-hackers-toolkit-is-already-on-your.html"
+  },
+  {
+    "id": "news-6947a791",
+    "date": "2026-12-10",
+    "dateLabel": "Dec 10, 2026",
+    "category": "Security",
+    "titleEN": "Emperador Ransomware Attack Spills From One Company to Another",
+    "titleIT": "Emperador Ransomware Attack Spills From One Company to Another",
+    "excerptEN": "The Imperialis threat group used credentials obtained from one intrusion to target a sister company in a coordinated attack.",
+    "excerptIT": "[Sicurezza] The Imperialis threat group used credentials obtained from one intrusion to target a sister company in a coordinated attack.",
+    "icon": "🔐",
+    "link": "https://www.darkreading.com/cyberattacks-data-breaches/emperador-ransomware-attack-one-company-another"
+  },
+  {
+    "id": "news-165e9289",
+    "date": "2026-12-10",
+    "dateLabel": "Dec 10, 2026",
+    "category": "Security",
+    "titleEN": "Data governance e AI: come gestire le autorizzazioni e la sicurezza aziendale",
+    "titleIT": "Data governance e AI: come gestire le autorizzazioni e la sicurezza aziendale",
+    "excerptEN": "L'adozione dell'intelligenza artificiale generativa fa emergere vulnerabilità e permessi errati accumulati negli anni, la data governance diventa quindi la priorità fondamentale per garantire la...",
+    "excerptIT": "[Sicurezza] L'adozione dell'intelligenza artificiale generativa fa emergere vulnerabilità e permessi errati accumulati negli anni, la data governance diventa quindi la priorità fondamentale...",
+    "icon": "🔐",
+    "link": "https://www.cybersecurity360.it/soluzioni-aziendali/data-governance-e-ai-come-gestire-le-autorizzazioni-e-la-sicurezza-aziendale/"
+  },
+  {
+    "id": "news-c0c6757f",
+    "date": "2026-12-10",
+    "dateLabel": "Dec 10, 2026",
+    "category": "Security",
+    "titleEN": "Android, corrette 21 vulnerabilità: tre sono critiche, attenzione ai dispositivi associati",
+    "titleIT": "Android, corrette 21 vulnerabilità: tre sono critiche, attenzione ai dispositivi associati",
+    "excerptEN": "Google corregge 21 vulnerabilità Android, tre delle quali critiche, con rischi di escalation dei privilegi anche attraverso dispositivi associati. Intanto, Android 17 QPR2 introduce ulteriori...",
+    "excerptIT": "[Sicurezza] Google corregge 21 vulnerabilità Android, tre delle quali critiche, con rischi di escalation dei privilegi anche attraverso dispositivi associati. Intanto, Android 17 QPR2...",
+    "icon": "🔐",
+    "link": "https://www.cybersecurity360.it/nuove-minacce/android-corrette-21-vulnerabilita-tre-sono-critiche-attenzione-ai-dispositivi-associati/"
+  },
+  {
+    "id": "news-5ba295a2",
+    "date": "2026-12-10",
+    "dateLabel": "Dec 10, 2026",
+    "category": "Security",
+    "titleEN": "Grave attacco all’Asl di Savona: i rischi per i pazienti",
+    "titleIT": "Grave attacco all’Asl di Savona: i rischi per i pazienti",
+    "excerptEN": "Rhysida rivendica un attacco informatico all'Asl di Savona e il possesso di 193mila esami dal 2004 al 2026, con immagini diagnostiche e referti. L'ente non ha ancora confermato i dati: se autentici,...",
+    "excerptIT": "[Sicurezza] Rhysida rivendica un attacco informatico all'Asl di Savona e il possesso di 193mila esami dal 2004 al 2026, con immagini diagnostiche e referti. L'ente non ha ancora confermato i...",
+    "icon": "🔐",
+    "link": "https://www.cybersecurity360.it/nuove-minacce/grave-attacco-allasl-di-savona-i-rischi-per-i-pazienti/"
+  },
+  {
+    "id": "news-a50eb2ed",
+    "date": "2026-12-10",
+    "dateLabel": "Dec 10, 2026",
+    "category": "Security",
+    "titleEN": "VPN sicura per navigare con privacy totale: promo Proton VPN scontata del 70% con copertura in oltre 140 Paesi e rimborso entro 30 giorni",
+    "titleIT": "VPN sicura per navigare con privacy totale: promo Proton VPN scontata del 70% con copertura in oltre 140 Paesi e rimborso entro 30 giorni",
+    "excerptEN": "Proton VPN propone un abbonamento biennale a 2,99 euro al mese, con uno sconto del 70%. Il servizio offre oltre 20.000 server in 140 Paesi, protezione per dieci dispositivi e garanzia di rimborso...",
+    "excerptIT": "[Sicurezza] Proton VPN propone un abbonamento biennale a 2,99 euro al mese, con uno sconto del 70%. Il servizio offre oltre 20.000 server in 140 Paesi, protezione per dieci dispositivi e...",
+    "icon": "🔐",
+    "link": "https://www.cybersecurity360.it/cultura-cyber/vpn-sicura-navigare-anonimi-proton-vpn-sconto-70-per-cento/"
+  },
+  {
+    "id": "news-aac87ec4",
+    "date": "2026-12-10",
+    "dateLabel": "Dec 10, 2026",
+    "category": "Tech",
+    "titleEN": "Cybersecurity, le minacce sono globali ma i rischi non sono uguali per tutti",
+    "titleIT": "Cybersecurity, le minacce sono globali ma i rischi non sono uguali per tutti",
+    "excerptEN": "Principi internazionali condivisi, ma strategie di sicurezza calibrate sulle specificità dei singoli Paesi. La proposta di un approccio basato sugli scenari al centro dei lavori delle Nazioni Unite...",
+    "excerptIT": "[Tecnologia] Principi internazionali condivisi, ma strategie di sicurezza calibrate sulle specificità dei singoli Paesi. La proposta di un approccio basato sugli scenari al centro dei lavori...",
+    "icon": "📡",
+    "link": "https://www.corrierecomunicazioni.it/cyber-security/cybersecurity-le-minacce-sono-globali-ma-i-rischi-non-sono-uguali-per-tutti/"
+  },
+  {
+    "id": "news-5393dfe7",
+    "date": "2026-12-10",
+    "dateLabel": "Dec 10, 2026",
+    "category": "Tech",
+    "titleEN": "Mobile experience, ecco chi offre le migliori prestazioni in Italia",
+    "titleIT": "Mobile experience, ecco chi offre le migliori prestazioni in Italia",
+    "excerptEN": "Il benchmark MedUX relativo al terzo trimestre 2026 premia Vodafone, seguita da Fastweb. WindTre primeggia nella navigazione web e Iliad nell’upload verso il cloud. Sul fronte del 5G emergono...",
+    "excerptIT": "[Tecnologia] Il benchmark MedUX relativo al terzo trimestre 2026 premia Vodafone, seguita da Fastweb. WindTre primeggia nella navigazione web e Iliad nell’upload verso il cloud. Sul fronte del...",
+    "icon": "📡",
+    "link": "https://www.corrierecomunicazioni.it/telco/mobile-experience-ecco-chi-offre-le-migliori-prestazioni-in-italia/"
   },
   {
     "id": "news-7cf692ad",
@@ -72,8 +156,8 @@ const NEWS = [
     "category": "Security",
     "titleEN": "Fortra Confirms Cobalt Strike Disruption Was a Cyberattack",
     "titleIT": "Fortra Confirms Cobalt Strike Disruption Was a Cyberattack",
-    "excerptEN": "The company said an unspecified incident where it revoked all Cobalt Strike licenses and took its download server offline was a cyberattack with an AI-assisted component.",
-    "excerptIT": "[Sicurezza] The company said an unspecified incident where it revoked all Cobalt Strike licenses and took its download server offline was a cyberattack with an AI-assisted component.",
+    "excerptEN": "The company said an unspecified incident where it revoked all Cobalt Strike licenses and took its download server offline was a cyberattack, with an AI-assisted component.",
+    "excerptIT": "[Sicurezza] The company said an unspecified incident where it revoked all Cobalt Strike licenses and took its download server offline was a cyberattack, with an AI-assisted component.",
     "icon": "🔐",
     "link": "https://www.darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack"
   },
@@ -114,78 +198,6 @@ const NEWS = [
     "link": "https://www.cybersecurity360.it/nuove-minacce/space-economy-il-punto-cieco-della-difesa-europea-e-la-cyber-security/"
   },
   {
-    "id": "news-0f81e0c6",
-    "date": "2026-12-09",
-    "dateLabel": "Dec 09, 2026",
-    "category": "Security",
-    "titleEN": "AI e Pubblica Amministrazione: cosa cambia e come proteggersi",
-    "titleIT": "AI e Pubblica Amministrazione: cosa cambia e come proteggersi",
-    "excerptEN": "Come accompagnare la PA da una sicurezza guidata dalla compliance a un piano di cyber resilience efficace e continuo: la risposta per governare la complessità poggia su tecnologia, metodo e...",
-    "excerptIT": "[Sicurezza] Come accompagnare la PA da una sicurezza guidata dalla compliance a un piano di cyber resilience efficace e continuo: la risposta per governare la complessità poggia su...",
-    "icon": "🔐",
-    "link": "https://www.cybersecurity360.it/soluzioni-aziendali/ai-e-pubblica-amministrazione-cosa-cambia-e-come-proteggersi/"
-  },
-  {
-    "id": "news-bce04c8c",
-    "date": "2026-12-09",
-    "dateLabel": "Dec 09, 2026",
-    "category": "Security",
-    "titleEN": "NemesIIS, dalla divulgazione ai primi attacchi in meno di sei ore: è corsa alle patch",
-    "titleIT": "NemesIIS, dalla divulgazione ai primi attacchi in meno di sei ore: è corsa alle patch",
-    "excerptEN": "Meno di sei ore dalla divulgazione ai primi tentativi di sfruttamento: NemesIIS, la vulnerabilità critica di Microsoft .NET Framework, riduce drasticamente i tempi di reazione dei difensori. L'ACN...",
-    "excerptIT": "[Sicurezza] Meno di sei ore dalla divulgazione ai primi tentativi di sfruttamento: NemesIIS, la vulnerabilità critica di Microsoft .NET Framework, riduce drasticamente i tempi di reazione dei...",
-    "icon": "🔐",
-    "link": "https://www.cybersecurity360.it/nuove-minacce/nemesiis-dalla-divulgazione-ai-primi-attacchi-in-meno-di-sei-ore-e-corsa-alle-patch/"
-  },
-  {
-    "id": "news-fde89372",
-    "date": "2026-12-09",
-    "dateLabel": "Dec 09, 2026",
-    "category": "Security",
-    "titleEN": "Microsoft, Patch Tuesday da record: quattro zero-day e server aziendali a rischio",
-    "titleIT": "Microsoft, Patch Tuesday da record: quattro zero-day e server aziendali a rischio",
-    "excerptEN": "Il Patch Tuesday di dicembre 2026 corregge oltre 1.300 vulnerabilità secondo le prime stime, tra cui quattro zero-day. Sotto osservazione Azure, Exchange Server e la falla NemesIIS, scoperta con il...",
-    "excerptIT": "[Sicurezza] Il Patch Tuesday di dicembre 2026 corregge oltre 1.300 vulnerabilità secondo le prime stime, tra cui quattro zero-day. Sotto osservazione Azure, Exchange Server e la falla...",
-    "icon": "🔐",
-    "link": "https://www.cybersecurity360.it/nuove-minacce/microsoft-patch-tuesday-da-record-quattro-zero-day-e-server-aziendali-a-rischio/"
-  },
-  {
-    "id": "news-15ba92a5",
-    "date": "2026-12-09",
-    "dateLabel": "Dec 09, 2026",
-    "category": "Tech",
-    "titleEN": "Cloud, Amazon e Microsoft diventano gatekeeper: scatta il Digital Markets Act",
-    "titleIT": "Cloud, Amazon e Microsoft diventano gatekeeper: scatta il Digital Markets Act",
-    "excerptEN": "Agli hyperscaler sei mesi per adeguarsi agli obblighi comunitari. Nel mirino le barriere tecnologiche che ostacolano il cambio di fornitore. La commissaria Ribera: \"Servono prezzi più equi e più...",
-    "excerptIT": "[Tecnologia] Agli hyperscaler sei mesi per adeguarsi agli obblighi comunitari. Nel mirino le barriere tecnologiche che ostacolano il cambio di fornitore. La commissaria Ribera: \"Servono prezzi...",
-    "icon": "📡",
-    "link": "https://www.corrierecomunicazioni.it/digital-economy/cloud/cloud-amazon-e-microsoft-diventano-gatekeeper-scatta-il-digital-markets-act/"
-  },
-  {
-    "id": "news-b897c5c0",
-    "date": "2026-12-09",
-    "dateLabel": "Dec 09, 2026",
-    "category": "Tech",
-    "titleEN": "Intelligenza Artificiale per i bandi della PA: come funziona la sperimentazione di Finpiemonte",
-    "titleIT": "Intelligenza Artificiale per i bandi della PA: come funziona la sperimentazione di Finpiemonte",
-    "excerptEN": "Primi risultati positivi per i test sulle rendicontazioni di spesa avviati da Finpiemonte S.p.A. con il Consorzio Reply Public Sector e il consorzio CHEDIH, e co-finanziata da UE e MIMIT tramite i...",
-    "excerptIT": "[Tecnologia] Primi risultati positivi per i test sulle rendicontazioni di spesa avviati da Finpiemonte S.p.A. con il Consorzio Reply Public Sector e il consorzio CHEDIH, e co-finanziata da UE...",
-    "icon": "📡",
-    "link": "https://www.corrierecomunicazioni.it/digital-economy/intelligenza-artificiale-per-i-bandi-della-pa-come-funziona-la-sperimentazione-di-finpiemonte/"
-  },
-  {
-    "id": "news-bcc5d567",
-    "date": "2026-12-09",
-    "dateLabel": "Dec 09, 2026",
-    "category": "Tech",
-    "titleEN": "Sovranità digitale, Morabito: “Serve presidiare l’intera filiera tecnologica”",
-    "titleIT": "Sovranità digitale, Morabito: “Serve presidiare l’intera filiera tecnologica”",
-    "excerptEN": "L'Head of Enterprise Business Development & Marketing illustra la strategia per l’autonomia tecnologica del Paese: dal presidio dell’intera filiera agli investimenti in intelligenza artificiale, open...",
-    "excerptIT": "[Tecnologia] L'Head of Enterprise Business Development & Marketing illustra la strategia per l’autonomia tecnologica del Paese: dal presidio dell’intera filiera agli investimenti in...",
-    "icon": "📡",
-    "link": "https://www.corrierecomunicazioni.it/telco/sovranita-digitale-morabito-serve-presidiare-lintera-filiera-tecnologica/"
-  },
-  {
     "id": "news-805f540f",
     "date": "2026-12-08",
     "dateLabel": "Dec 08, 2026",
@@ -196,18 +208,6 @@ const NEWS = [
     "excerptIT": "[Sicurezza] Researchers found more than 100 vulnerabilities in widely used MCP servers, which can give threat actors the ability to manipulate AI systems and infiltrate corporate networks.",
     "icon": "🔐",
     "link": "https://www.darkreading.com/vulnerabilities-threats/insecure-vibe-coded-mcp-servers-jeopardizing-ai-ecosystem"
-  },
-  {
-    "id": "news-ccb245b0",
-    "date": "2026-12-08",
-    "dateLabel": "Dec 08, 2026",
-    "category": "Security",
-    "titleEN": "Ready, Set, Remediate! Lessons From the Outlook Outage & Beyond",
-    "titleIT": "Ready, Set, Remediate! Lessons From the Outlook Outage & Beyond",
-    "excerptEN": "Amid mounting outages and increased downtime, cybersecurity professionals weigh in on how security operations teams can keep pace with the velocity of this new normal.",
-    "excerptIT": "[Sicurezza] Amid mounting outages and increased downtime, cybersecurity professionals weigh in on how security operations teams can keep pace with the velocity of this new normal.",
-    "icon": "🔐",
-    "link": "https://www.darkreading.com/cybersecurity-operations/lessons-outlook-outage-remediate-fast"
   },
   {
     "id": "news-7c9b168a",
@@ -244,18 +244,6 @@ const NEWS = [
     "excerptIT": "[Sicurezza] Turns out LLMs regularly violate privacy : We sent nearly two million AI prompts containing unique, trackable secrets to AI providers, then watched where those secrets surfaced....",
     "icon": "🔐",
     "link": "https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html"
-  },
-  {
-    "id": "news-58eaf1aa",
-    "date": "2026-12-07",
-    "dateLabel": "Dec 07, 2026",
-    "category": "Security",
-    "titleEN": "Crittografia e AI: distinguere l’urgenza dall’emergenza",
-    "titleIT": "Crittografia e AI: distinguere l’urgenza dall’emergenza",
-    "excerptEN": "Le dichiarazioni di OpenAI e Anthropic sulle debolezze della crittografia offrono l’occasione per riflettere sulla comunicazione del rischio tecnologico, sulla distribuzione delle responsabilità e...",
-    "excerptIT": "[Sicurezza] Le dichiarazioni di OpenAI e Anthropic sulle debolezze della crittografia offrono l’occasione per riflettere sulla comunicazione del rischio tecnologico, sulla distribuzione delle...",
-    "icon": "🔐",
-    "link": "https://www.cybersecurity360.it/quantum-computing/crittografia-e-ai-distinguere-lurgenza-dallemergenza/"
   },
   {
     "id": "news-c2b110d1",
@@ -306,18 +294,6 @@ const NEWS = [
     "link": "https://www.schneier.com/blog/archives/2026/12/a-three-point-plan-for-ai-regulation.html"
   },
   {
-    "id": "news-45621b4f",
-    "date": "2026-11-30",
-    "dateLabel": "Nov 30, 2026",
-    "category": "Security",
-    "titleEN": "Will AI Break Cryptography This Week?",
-    "titleIT": "Will AI Break Cryptography This Week?",
-    "excerptEN": "Rumors are swirling about some cryptanalytic breakthrough from one of the AI frontier models. Meanwhile, the newly formed Cryptography Incident Review Group (CIRG) will review any cryptanalytic...",
-    "excerptIT": "[Sicurezza] Rumors are swirling about some cryptanalytic breakthrough from one of the AI frontier models. Meanwhile, the newly formed Cryptography Incident Review Group (CIRG) will review any...",
-    "icon": "🔐",
-    "link": "https://www.schneier.com/blog/archives/2026/11/will-ai-break-cryptography-this-week.html"
-  },
-  {
     "id": "news-f4a20bcc",
     "date": "2026-11-25",
     "dateLabel": "Nov 25, 2026",
@@ -364,5 +340,29 @@ const NEWS = [
     "excerptIT": "[ISACA] ISACA's refreshed COBIT framework, COBIT 7, provides updates to the globally respected framework to make it more comprehensive, accessible and practical.",
     "icon": "🏛️",
     "link": "https://www.isaca.org/resources/news-and-trends/isaca-now-blog/2026/how-the-refreshed-framework-continues-to-evolve"
+  },
+  {
+    "id": "news-f9f5bec9",
+    "date": "2026-11-18",
+    "dateLabel": "Nov 18, 2026",
+    "category": "Security",
+    "titleEN": "Attackers Used Optimizely to A/B Test Malware on Top Websites",
+    "titleIT": "Attackers Used Optimizely to A/B Test Malware on Top Websites",
+    "excerptEN": "At least 178 top web destinations unwittingly served a variety of malware exploits against visitors over the past 24 hours thanks to a security vulnerability involving Optimizely, a company that...",
+    "excerptIT": "[Sicurezza] At least 178 top web destinations unwittingly served a variety of malware exploits against visitors over the past 24 hours thanks to a security vulnerability involving Optimizely,...",
+    "icon": "🔐",
+    "link": "https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/"
+  },
+  {
+    "id": "news-79b526a9",
+    "date": "2026-11-11",
+    "dateLabel": "Nov 11, 2026",
+    "category": "Security",
+    "titleEN": "Who Runs the Ransomware Group Qilin?",
+    "titleIT": "Who Runs the Ransomware Group Qilin?",
+    "excerptEN": "The cybercrime group Qilin has emerged as the world's most active ransomware affiliate program, claiming at least 365 victim organizations in the past three months alone. But even top Russian hackers...",
+    "excerptIT": "[Sicurezza] The cybercrime group Qilin has emerged as the world's most active ransomware affiliate program, claiming at least 365 victim organizations in the past three months alone. But even...",
+    "icon": "🔐",
+    "link": "https://krebsonsecurity.com/2026/11/who-runs-the-ransomware-group-qilin/"
   }
 ];
