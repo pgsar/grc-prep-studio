@@ -1,10 +1,58 @@
 // ============================================================
 //  news-data.js — GRC Prep Studio
-//  Aggiornato automaticamente il 2026-12-12 00:19 UTC
+//  Aggiornato automaticamente il 2026-12-12 22:59 UTC
 //  Script: update_news.py | GitHub Actions
 // ============================================================
 
 const NEWS = [
+  {
+    "id": "news-198da4b0",
+    "date": "2026-12-12",
+    "dateLabel": "Dec 12, 2026",
+    "category": "Security",
+    "titleEN": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+    "titleIT": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+    "excerptEN": "A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a \"small subset\" and said it has told them directly. HCP Terraform is the...",
+    "excerptIT": "[Sicurezza] A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a \"small subset\" and said it has told them directly....",
+    "icon": "🔐",
+    "link": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html"
+  },
+  {
+    "id": "news-15a64a75",
+    "date": "2026-12-12",
+    "dateLabel": "Dec 12, 2026",
+    "category": "Security",
+    "titleEN": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+    "titleIT": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+    "excerptEN": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on...",
+    "excerptIT": "[Sicurezza] Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET,...",
+    "icon": "🔐",
+    "link": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html"
+  },
+  {
+    "id": "news-3ee65ec7",
+    "date": "2026-12-12",
+    "dateLabel": "Dec 12, 2026",
+    "category": "Security",
+    "titleEN": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
+    "titleIT": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
+    "excerptEN": "Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an...",
+    "excerptIT": "[Sicurezza] Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in...",
+    "icon": "🔐",
+    "link": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html"
+  },
+  {
+    "id": "news-d4f7bcd0",
+    "date": "2026-12-12",
+    "dateLabel": "Dec 12, 2026",
+    "category": "Security",
+    "titleEN": "Data breach Ryanair, Jet2 e Wizz Air: i rischi per i passeggeri",
+    "titleIT": "Data breach Ryanair, Jet2 e Wizz Air: i rischi per i passeggeri",
+    "excerptEN": "Il data breach Ryanair coinvolge circa 500mila passeggeri; Jet2 segnala 75mila clienti interessati dallo stesso incidente presso APEXX. Wizz Air ha subito una violazione distinta degli account. Quali...",
+    "excerptIT": "[Sicurezza] Il data breach Ryanair coinvolge circa 500mila passeggeri; Jet2 segnala 75mila clienti interessati dallo stesso incidente presso APEXX. Wizz Air ha subito una violazione distinta...",
+    "icon": "🔐",
+    "link": "https://www.cybersecurity360.it/nuove-minacce/data-breach-ryanair-jet2-e-wizz-air-i-rischi-per-i-passeggeri/"
+  },
   {
     "id": "news-10013ee9",
     "date": "2026-12-11",
@@ -40,42 +88,6 @@ const NEWS = [
     "excerptIT": "[Sicurezza] Threat actors have been observed probing for a newly patched Microsoft HTTP.sys vulnerability called IIS2Bleed, according to Previdian. The threat intelligence firm said it...",
     "icon": "🔐",
     "link": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html"
-  },
-  {
-    "id": "news-7cec1ac1",
-    "date": "2026-12-11",
-    "dateLabel": "Dec 11, 2026",
-    "category": "Security",
-    "titleEN": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
-    "titleIT": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
-    "excerptEN": "The May supply chain attack on GitHub exposed information that some of its enterprise customers had supplied to the company. The theft is now put at about 4,300 internal repositories, around 500 more...",
-    "excerptIT": "[Sicurezza] The May supply chain attack on GitHub exposed information that some of its enterprise customers had supplied to the company. The theft is now put at about 4,300 internal...",
-    "icon": "🔐",
-    "link": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html"
-  },
-  {
-    "id": "news-23224abe",
-    "date": "2026-12-11",
-    "dateLabel": "Dec 11, 2026",
-    "category": "Security",
-    "titleEN": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
-    "titleIT": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
-    "excerptEN": "A security flaw impacting Microsoft SharePoint Server was exploited as a zero-day by a suspected China-nexus cyber espionage cluster dubbed Plume Castle (formerly UNC6851) two months before it was...",
-    "excerptIT": "[Sicurezza] A security flaw impacting Microsoft SharePoint Server was exploited as a zero-day by a suspected China-nexus cyber espionage cluster dubbed Plume Castle (formerly UNC6851) two...",
-    "icon": "🔐",
-    "link": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html"
-  },
-  {
-    "id": "news-e0c97306",
-    "date": "2026-12-11",
-    "dateLabel": "Dec 11, 2026",
-    "category": "Security",
-    "titleEN": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
-    "titleIT": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
-    "excerptEN": "Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet Information Services (IIS) that has been exploited in the wild. The vulnerability,...",
-    "excerptIT": "[Sicurezza] Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet Information Services (IIS) that has been exploited in the wild. The...",
-    "icon": "🔐",
-    "link": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html"
   },
   {
     "id": "news-e1c0ed37",
@@ -172,18 +184,6 @@ const NEWS = [
     "excerptIT": "[Sicurezza] Le aziende devono smettere di misurare il successo di un CISO esclusivamente sull’assenza di incidenti e iniziare a valutarne le competenze in base alla qualità della...",
     "icon": "🔐",
     "link": "https://www.cybersecurity360.it/soluzioni-aziendali/dalla-gestione-delle-emergenze-alla-guida-strategica-perche-i-ciso-sono-sotto-pressione/"
-  },
-  {
-    "id": "news-37baacff",
-    "date": "2026-12-11",
-    "dateLabel": "Dec 11, 2026",
-    "category": "Security",
-    "titleEN": "Proteggere la privacy online e ridurre i rischi di phishing, spam e furto d’identità: analisi delle soluzioni Incogni e garanzia 30 giorni",
-    "titleIT": "Proteggere la privacy online e ridurre i rischi di phishing, spam e furto d’identità: analisi delle soluzioni Incogni e garanzia 30 giorni",
-    "excerptEN": "Incogni propone un servizio per rimuovere i dati personali dai siti di data broker e ridurre l'esposizione online. Quattro piani, tariffe mensili e annuali e una garanzia di rimborso entro 30 giorni...",
-    "excerptIT": "[Sicurezza] Incogni propone un servizio per rimuovere i dati personali dai siti di data broker e ridurre l'esposizione online. Quattro piani, tariffe mensili e annuali e una garanzia di...",
-    "icon": "🔐",
-    "link": "https://www.cybersecurity360.it/cultura-cyber/proteggere-privacy-online-truffe-furto-identita-incogni-piani/"
   },
   {
     "id": "news-bd7e601b",
