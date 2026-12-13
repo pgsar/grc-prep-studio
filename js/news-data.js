@@ -1,10 +1,22 @@
 // ============================================================
 //  news-data.js — GRC Prep Studio
-//  Aggiornato automaticamente il 2026-12-12 22:59 UTC
+//  Aggiornato automaticamente il 2026-12-13 22:43 UTC
 //  Script: update_news.py | GitHub Actions
 // ============================================================
 
 const NEWS = [
+  {
+    "id": "news-04a8a08e",
+    "date": "2026-12-13",
+    "dateLabel": "Dec 13, 2026",
+    "category": "Security",
+    "titleEN": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+    "titleIT": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+    "excerptEN": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target Tibetan organizations with an aim to deliver the Sliver implant. The targeted...",
+    "excerptIT": "[Sicurezza] A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target Tibetan organizations with an aim to deliver the Sliver...",
+    "icon": "🔐",
+    "link": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html"
+  },
   {
     "id": "news-198da4b0",
     "date": "2026-12-12",
@@ -78,18 +90,6 @@ const NEWS = [
     "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html"
   },
   {
-    "id": "news-bead7e2c",
-    "date": "2026-12-11",
-    "dateLabel": "Dec 11, 2026",
-    "category": "Security",
-    "titleEN": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
-    "titleIT": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
-    "excerptEN": "Threat actors have been observed probing for a newly patched Microsoft HTTP.sys vulnerability called IIS2Bleed, according to Previdian. The threat intelligence firm said it detected activity...",
-    "excerptIT": "[Sicurezza] Threat actors have been observed probing for a newly patched Microsoft HTTP.sys vulnerability called IIS2Bleed, according to Previdian. The threat intelligence firm said it...",
-    "icon": "🔐",
-    "link": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html"
-  },
-  {
     "id": "news-e1c0ed37",
     "date": "2026-12-11",
     "dateLabel": "Dec 11, 2026",
@@ -120,8 +120,8 @@ const NEWS = [
     "category": "Security",
     "titleEN": "GitHub Tightens Security For Development Workflows, But Threats Persist",
     "titleIT": "GitHub Tightens Security For Development Workflows, But Threats Persist",
-    "excerptEN": "Last week, GitHub closed one oft-exploited loophole in the workflow for public software repositories, but many still remain, say experts.",
-    "excerptIT": "[Sicurezza] Last week, GitHub closed one oft-exploited loophole in the workflow for public software repositories, but many still remain, say experts.",
+    "excerptEN": "GitHub closes one oft-exploited loophole in the workflow for public software repositories, but many still remain, experts say.",
+    "excerptIT": "[Sicurezza] GitHub closes one oft-exploited loophole in the workflow for public software repositories, but many still remain, experts say.",
     "icon": "🔐",
     "link": "https://www.darkreading.com/application-security/github-tightens-development-workflows-threats-persist"
   },
