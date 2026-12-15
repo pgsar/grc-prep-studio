@@ -1,10 +1,178 @@
 // ============================================================
 //  news-data.js — GRC Prep Studio
-//  Aggiornato automaticamente il 2026-12-13 22:43 UTC
+//  Aggiornato automaticamente il 2026-12-15 03:23 UTC
 //  Script: update_news.py | GitHub Actions
 // ============================================================
 
 const NEWS = [
+  {
+    "id": "news-e0d96b1f",
+    "date": "2026-12-14",
+    "dateLabel": "Dec 14, 2026",
+    "category": "ISACA",
+    "titleEN": "Five Power Moves for Cyber Leaders to Control Shadow Identities",
+    "titleIT": "Five Power Moves for Cyber Leaders to Control Shadow Identities",
+    "excerptEN": "Shadow identity is a governance challenge but one that is within organizations' control to effectively address.",
+    "excerptIT": "[ISACA] Shadow identity is a governance challenge but one that is within organizations' control to effectively address.",
+    "icon": "🏛️",
+    "link": "https://www.isaca.org/resources/news-and-trends/isaca-now-blog/2026/five-power-moves-for-cyber-leaders-to-control-shadow-identities"
+  },
+  {
+    "id": "news-3ebd5c94",
+    "date": "2026-12-14",
+    "dateLabel": "Dec 14, 2026",
+    "category": "Security",
+    "titleEN": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
+    "titleIT": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
+    "excerptEN": "An international law enforcement operation dubbed Dystopia has announced the takedown of infrastructure operated by Akira, a notorious ransomware group responsible for hundreds of victims globally...",
+    "excerptIT": "[Sicurezza] An international law enforcement operation dubbed Dystopia has announced the takedown of infrastructure operated by Akira, a notorious ransomware group responsible for hundreds of...",
+    "icon": "🔐",
+    "link": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html"
+  },
+  {
+    "id": "news-50848372",
+    "date": "2026-12-14",
+    "dateLabel": "Dec 14, 2026",
+    "category": "Security",
+    "titleEN": "Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
+    "titleIT": "Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
+    "excerptEN": "Threat actors compromised \"zotero-mcp-server,\" a Python package used for connecting artificial intelligence (AI) assistants to Zotero, to deliver a malware loader targeting Windows and macOS systems....",
+    "excerptIT": "[Sicurezza] Threat actors compromised \"zotero-mcp-server,\" a Python package used for connecting artificial intelligence (AI) assistants to Zotero, to deliver a malware loader targeting...",
+    "icon": "🔐",
+    "link": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html"
+  },
+  {
+    "id": "news-074d5054",
+    "date": "2026-12-14",
+    "dateLabel": "Dec 14, 2026",
+    "category": "Security",
+    "titleEN": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
+    "titleIT": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
+    "excerptEN": "Ethereum blockchain explorer and search engine Etherscan disclosed on Monday that some of its servers were compromised by exploiting two recently disclosed security flaws in Microsoft ASP.NET and...",
+    "excerptIT": "[Sicurezza] Ethereum blockchain explorer and search engine Etherscan disclosed on Monday that some of its servers were compromised by exploiting two recently disclosed security flaws in...",
+    "icon": "🔐",
+    "link": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html"
+  },
+  {
+    "id": "news-dcbd7be7",
+    "date": "2026-12-14",
+    "dateLabel": "Dec 14, 2026",
+    "category": "Security",
+    "titleEN": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
+    "titleIT": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
+    "excerptEN": "Threat actors are exploiting a recently patched security flaw impacting Vite to deliver a new implant designed to steal credentials and tokens associated with artificial intelligence (AI) coding...",
+    "excerptIT": "[Sicurezza] Threat actors are exploiting a recently patched security flaw impacting Vite to deliver a new implant designed to steal credentials and tokens associated with artificial...",
+    "icon": "🔐",
+    "link": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html"
+  },
+  {
+    "id": "news-69c7d6f2",
+    "date": "2026-12-14",
+    "dateLabel": "Dec 14, 2026",
+    "category": "Security",
+    "titleEN": "US Government Agencies Hit by AI-Driven NemesIIS Attacks",
+    "titleIT": "US Government Agencies Hit by AI-Driven NemesIIS Attacks",
+    "excerptEN": "The campaign, powered by the Artex penetration-testing framework, is one of several that have targeted the critical Microsoft vulnerability in recent days.",
+    "excerptIT": "[Sicurezza] The campaign, powered by the Artex penetration-testing framework, is one of several that have targeted the critical Microsoft vulnerability in recent days.",
+    "icon": "🔐",
+    "link": "https://www.darkreading.com/cyberattacks-data-breaches/us-government-agencies-hit-nemesiis-attacks"
+  },
+  {
+    "id": "news-1e482858",
+    "date": "2026-12-14",
+    "dateLabel": "Dec 14, 2026",
+    "category": "Security",
+    "titleEN": "Shadow AI e sicurezza informatica: come gestire i rischi dell’intelligenza artificiale non autorizzata",
+    "titleIT": "Shadow AI e sicurezza informatica: come gestire i rischi dell’intelligenza artificiale non autorizzata",
+    "excerptEN": "La diffusione della shadow AI nelle aziende accelera l'efficienza e i flussi di lavoro, ma solleva complessi interrogativi di sicurezza informatica, tra gestione del rischio, riservatezza dei dati e...",
+    "excerptIT": "[Sicurezza] La diffusione della shadow AI nelle aziende accelera l'efficienza e i flussi di lavoro, ma solleva complessi interrogativi di sicurezza informatica, tra gestione del rischio,...",
+    "icon": "🔐",
+    "link": "https://www.cybersecurity360.it/cybersecurity-nazionale/shadow-ai-e-sicurezza-informatica-come-gestire-i-rischi-dellintelligenza-artificiale-non-autorizzata/"
+  },
+  {
+    "id": "news-d4c018ab",
+    "date": "2026-12-14",
+    "dateLabel": "Dec 14, 2026",
+    "category": "Security",
+    "titleEN": "Telecamere IP e cyber spionaggio: la superficie di attacco nascosta nelle infrastrutture europee",
+    "titleIT": "Telecamere IP e cyber spionaggio: la superficie di attacco nascosta nelle infrastrutture europee",
+    "excerptEN": "Le telecamere IP possono trasformarsi in sensori di intelligence al servizio del cyber spionaggio. Dalle campagne russe contro la logistica europea alle oltre 99.000 telecamere raggiungibili online...",
+    "excerptIT": "[Sicurezza] Le telecamere IP possono trasformarsi in sensori di intelligence al servizio del cyber spionaggio. Dalle campagne russe contro la logistica europea alle oltre 99.000 telecamere...",
+    "icon": "🔐",
+    "link": "https://www.cybersecurity360.it/nuove-minacce/telecamere-ip-e-cyber-spionaggio-la-superficie-di-attacco-nascosta-nelle-infrastrutture-europee/"
+  },
+  {
+    "id": "news-3bc1b7a4",
+    "date": "2026-12-14",
+    "dateLabel": "Dec 14, 2026",
+    "category": "Security",
+    "titleEN": "Framework di resilienza operativa di Axitea: focus su governance, procedure e capacità di risposta",
+    "titleIT": "Framework di resilienza operativa di Axitea: focus su governance, procedure e capacità di risposta",
+    "excerptEN": "Axitea punta a prevenire e gestire gli eventi che possono compromettere la continuità delle attività, con un framework di resilienza operativa in grado di unire competenze, servizi, tecnologie e...",
+    "excerptIT": "[Sicurezza] Axitea punta a prevenire e gestire gli eventi che possono compromettere la continuità delle attività, con un framework di resilienza operativa in grado di unire competenze,...",
+    "icon": "🔐",
+    "link": "https://www.cybersecurity360.it/soluzioni-aziendali/framework-di-resilienza-operativa-di-axitea-focus-su-governance-procedure-e-capacita-di-risposta/"
+  },
+  {
+    "id": "news-4e71f455",
+    "date": "2026-12-14",
+    "dateLabel": "Dec 14, 2026",
+    "category": "Security",
+    "titleEN": "EU Grand Challenge, 15 milioni dall’Europa per correggere le vulnerabilità con l’IA",
+    "titleIT": "EU Grand Challenge, 15 milioni dall’Europa per correggere le vulnerabilità con l’IA",
+    "excerptEN": "La Commissione europea lancia la EU Grand Challenge sulla correzione delle vulnerabilità assistita dall'IA: 15 milioni dal programma Europa Digitale, già contabilizzati negli anni precedenti. Secondo...",
+    "excerptIT": "[Sicurezza] La Commissione europea lancia la EU Grand Challenge sulla correzione delle vulnerabilità assistita dall'IA: 15 milioni dal programma Europa Digitale, già contabilizzati negli anni...",
+    "icon": "🔐",
+    "link": "https://www.cybersecurity360.it/soluzioni-aziendali/eu-grand-challenge-15-milioni-dalleuropa-per-correggere-le-vulnerabilita-con-lia/"
+  },
+  {
+    "id": "news-7b74fc89",
+    "date": "2026-12-14",
+    "dateLabel": "Dec 14, 2026",
+    "category": "Tech",
+    "titleEN": "Cybersecurity nella Pa, come decidere dove investire",
+    "titleIT": "Cybersecurity nella Pa, come decidere dove investire",
+    "excerptEN": "Michelangelo Uberti, Head of marketing Italy di TrendAI, spiega perché partire dai sistemi critici e dall’impatto degli incidenti sui servizi pubblici. Con il phishing reso più credibile dall’AI,...",
+    "excerptIT": "[Tecnologia] Michelangelo Uberti, Head of marketing Italy di TrendAI, spiega perché partire dai sistemi critici e dall’impatto degli incidenti sui servizi pubblici. Con il phishing reso più...",
+    "icon": "📡",
+    "link": "https://www.corrierecomunicazioni.it/cyber-security/cybersecurity-nella-pa-come-decidere-dove-investire/"
+  },
+  {
+    "id": "news-f7a4ec28",
+    "date": "2026-12-14",
+    "dateLabel": "Dec 14, 2026",
+    "category": "Tech",
+    "titleEN": "Il wholesale oltre la rete: semplifica la complessità e libera il business",
+    "titleIT": "Il wholesale oltre la rete: semplifica la complessità e libera il business",
+    "excerptEN": "Non solo infrastrutture. Per OpNet ripensare i processi industriali è cruciale per costruire un ecosistema più efficiente e valorizzare il potenziale dell’intelligenza artificiale L'articolo Il...",
+    "excerptIT": "[Tecnologia] Non solo infrastrutture. Per OpNet ripensare i processi industriali è cruciale per costruire un ecosistema più efficiente e valorizzare il potenziale dell’intelligenza artificiale...",
+    "icon": "📡",
+    "link": "https://www.corrierecomunicazioni.it/telco/opnet-il-wholesale-oltre-la-rete-semplifica-la-complessita-e-libera-il-business/"
+  },
+  {
+    "id": "news-73dda4c5",
+    "date": "2026-12-14",
+    "dateLabel": "Dec 14, 2026",
+    "category": "Tech",
+    "titleEN": "Non è troppo tardi per la sovranità digitale. È tardi per chi pensa di non essere un bersaglio",
+    "titleIT": "Non è troppo tardi per la sovranità digitale. È tardi per chi pensa di non essere un bersaglio",
+    "excerptEN": "La sovranità digitale passa dalla capacità di quantificare il rischio della dipendenza tecnologica e mettere in sicurezza gli anelli più esposti della filiera. Anche per le istituzioni europee,...",
+    "excerptIT": "[Tecnologia] La sovranità digitale passa dalla capacità di quantificare il rischio della dipendenza tecnologica e mettere in sicurezza gli anelli più esposti della filiera. Anche per le...",
+    "icon": "📡",
+    "link": "https://www.corrierecomunicazioni.it/digital-economy/non-e-troppo-tardi-per-la-sovranita-digitale-e-tardi-per-chi-pensa-di-non-essere-un-bersaglio/"
+  },
+  {
+    "id": "news-deb4e946",
+    "date": "2026-12-14",
+    "dateLabel": "Dec 14, 2026",
+    "category": "Tech",
+    "titleEN": "La sfida dell’AI agentica per le Tlc: dall’efficienza operativa ai nuovi modelli di business",
+    "titleIT": "La sfida dell’AI agentica per le Tlc: dall’efficienza operativa ai nuovi modelli di business",
+    "excerptEN": "Integrare dati e conoscenze aziendali per migliorare la qualità dei servizi, anticipare le esigenze dei clienti e sviluppare nuove fonti di ricavo. Decisivi la governance dei processi, la...",
+    "excerptIT": "[Tecnologia] Integrare dati e conoscenze aziendali per migliorare la qualità dei servizi, anticipare le esigenze dei clienti e sviluppare nuove fonti di ricavo. Decisivi la governance dei...",
+    "icon": "📡",
+    "link": "https://www.corrierecomunicazioni.it/telco/la-sfida-dellai-agentica-per-le-tlc-dallefficienza-operativa-ai-nuovi-modelli-di-business/"
+  },
   {
     "id": "news-04a8a08e",
     "date": "2026-12-13",
@@ -16,42 +184,6 @@ const NEWS = [
     "excerptIT": "[Sicurezza] A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target Tibetan organizations with an aim to deliver the Sliver...",
     "icon": "🔐",
     "link": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html"
-  },
-  {
-    "id": "news-198da4b0",
-    "date": "2026-12-12",
-    "dateLabel": "Dec 12, 2026",
-    "category": "Security",
-    "titleEN": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
-    "titleIT": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
-    "excerptEN": "A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a \"small subset\" and said it has told them directly. HCP Terraform is the...",
-    "excerptIT": "[Sicurezza] A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a \"small subset\" and said it has told them directly....",
-    "icon": "🔐",
-    "link": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html"
-  },
-  {
-    "id": "news-15a64a75",
-    "date": "2026-12-12",
-    "dateLabel": "Dec 12, 2026",
-    "category": "Security",
-    "titleEN": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
-    "titleIT": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
-    "excerptEN": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on...",
-    "excerptIT": "[Sicurezza] Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET,...",
-    "icon": "🔐",
-    "link": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html"
-  },
-  {
-    "id": "news-3ee65ec7",
-    "date": "2026-12-12",
-    "dateLabel": "Dec 12, 2026",
-    "category": "Security",
-    "titleEN": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
-    "titleIT": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
-    "excerptEN": "Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an...",
-    "excerptIT": "[Sicurezza] Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in...",
-    "icon": "🔐",
-    "link": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html"
   },
   {
     "id": "news-d4f7bcd0",
@@ -78,26 +210,14 @@ const NEWS = [
     "link": "https://www.isaca.org/resources/news-and-trends/isaca-now-blog/2026/beyond-ai-governance-frameworks-28-questions-every-operational-auditor-should-ask"
   },
   {
-    "id": "news-9901495b",
-    "date": "2026-12-11",
-    "dateLabel": "Dec 11, 2026",
-    "category": "Security",
-    "titleEN": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
-    "titleIT": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
-    "excerptEN": "Threat actors have been observed exploiting a critical security flaw in Vite, a frontend build tool and development server, to deliver a Rust-based shellcode loader designed to deploy the Havoc...",
-    "excerptIT": "[Sicurezza] Threat actors have been observed exploiting a critical security flaw in Vite, a frontend build tool and development server, to deliver a Rust-based shellcode loader designed to...",
-    "icon": "🔐",
-    "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html"
-  },
-  {
     "id": "news-e1c0ed37",
     "date": "2026-12-11",
     "dateLabel": "Dec 11, 2026",
     "category": "Security",
     "titleEN": "International Police Take Down Chaos Ransomware, Arrest 4",
     "titleIT": "International Police Take Down Chaos Ransomware, Arrest 4",
-    "excerptEN": "It's the group's second takedown in two years. This time authorities seized less money but managed to apprehend a handful of members.",
-    "excerptIT": "[Sicurezza] It's the group's second takedown in two years. This time authorities seized less money but managed to apprehend a handful of members.",
+    "excerptEN": "It's the second takedown of the group in two years. This time, authorities seized less money but managed to apprehend a handful of members.",
+    "excerptIT": "[Sicurezza] It's the second takedown of the group in two years. This time, authorities seized less money but managed to apprehend a handful of members.",
     "icon": "🔐",
     "link": "https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4"
   },
@@ -114,14 +234,14 @@ const NEWS = [
     "link": "https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys"
   },
   {
-    "id": "news-339c8c1e",
+    "id": "news-adf13289",
     "date": "2026-12-11",
     "dateLabel": "Dec 11, 2026",
     "category": "Security",
-    "titleEN": "GitHub Tightens Security For Development Workflows, But Threats Persist",
-    "titleIT": "GitHub Tightens Security For Development Workflows, But Threats Persist",
-    "excerptEN": "GitHub closes one oft-exploited loophole in the workflow for public software repositories, but many still remain, experts say.",
-    "excerptIT": "[Sicurezza] GitHub closes one oft-exploited loophole in the workflow for public software repositories, but many still remain, experts say.",
+    "titleEN": "GitHub Tightens Security for Development Workflows, but Threats Persist",
+    "titleIT": "GitHub Tightens Security for Development Workflows, but Threats Persist",
+    "excerptEN": "GitHub closed one oft-exploited loophole in the workflow for public software repositories, but many still remain, experts say.",
+    "excerptIT": "[Sicurezza] GitHub closed one oft-exploited loophole in the workflow for public software repositories, but many still remain, experts say.",
     "icon": "🔐",
     "link": "https://www.darkreading.com/application-security/github-tightens-development-workflows-threats-persist"
   },
@@ -138,102 +258,6 @@ const NEWS = [
     "link": "https://www.schneier.com/blog/archives/2026/12/stealing-cryptocurrency-using-look-alike-addresses.html"
   },
   {
-    "id": "news-3ccb4beb",
-    "date": "2026-12-11",
-    "dateLabel": "Dec 11, 2026",
-    "category": "Security",
-    "titleEN": "AI e cyber sicurezza, il Canada apre la partita della governance globale: quale ruolo per l’Italia",
-    "titleIT": "AI e cyber sicurezza, il Canada apre la partita della governance globale: quale ruolo per l’Italia",
-    "excerptEN": "Nell'era dell'AI, la capacità tecnologica rischia di diventare una leva di potere al pari di quella economica e militare. La proposta canadese di un consiglio internazionale per la cyber sicurezza...",
-    "excerptIT": "[Sicurezza] Nell'era dell'AI, la capacità tecnologica rischia di diventare una leva di potere al pari di quella economica e militare. La proposta canadese di un consiglio internazionale per...",
-    "icon": "🔐",
-    "link": "https://www.cybersecurity360.it/nuove-minacce/ai-e-cyber-sicurezza-il-canada-apre-la-partita-della-governance-globale-quale-ruolo-per-litalia/"
-  },
-  {
-    "id": "news-097c9d33",
-    "date": "2026-12-11",
-    "dateLabel": "Dec 11, 2026",
-    "category": "Security",
-    "titleEN": "Pubblicità online e agenti AI: come cambia l’AdTech tra GDPR, DSA e AI Act",
-    "titleIT": "Pubblicità online e agenti AI: come cambia l’AdTech tra GDPR, DSA e AI Act",
-    "excerptEN": "La pubblicità online entra nell'era degli agenti AI, ma i problemi di privacy non scompaiono: cambiano forma e diventano più difficili da governare. Dal rapporto dell'ICO sull'AdTech 3.0 emergono...",
-    "excerptIT": "[Sicurezza] La pubblicità online entra nell'era degli agenti AI, ma i problemi di privacy non scompaiono: cambiano forma e diventano più difficili da governare. Dal rapporto dell'ICO...",
-    "icon": "🔐",
-    "link": "https://www.cybersecurity360.it/legal/pubblicita-online-e-agenti-ai-come-cambia-ladtech-tra-gdpr-dsa-e-ai-act/"
-  },
-  {
-    "id": "news-193b9db4",
-    "date": "2026-12-11",
-    "dateLabel": "Dec 11, 2026",
-    "category": "Security",
-    "titleEN": "GDPR, la forza dell’enforcement non si misura in sanzioni: il valore della prevenzione",
-    "titleIT": "GDPR, la forza dell’enforcement non si misura in sanzioni: il valore della prevenzione",
-    "excerptEN": "Un anno senza sanzioni non sarebbe necessariamente un fallimento dell'enforcement del GDPR. Soprattutto quando a esercitare il potere attraverso i dati è lo Stato, la tutela dei diritti passa dalle...",
-    "excerptIT": "[Sicurezza] Un anno senza sanzioni non sarebbe necessariamente un fallimento dell'enforcement del GDPR. Soprattutto quando a esercitare il potere attraverso i dati è lo Stato, la tutela dei...",
-    "icon": "🔐",
-    "link": "https://www.cybersecurity360.it/legal/privacy-dati-personali/gdpr-la-forza-dellenforcement-non-si-misura-in-sanzioni-il-valore-della-prevenzione/"
-  },
-  {
-    "id": "news-7582c272",
-    "date": "2026-12-11",
-    "dateLabel": "Dec 11, 2026",
-    "category": "Security",
-    "titleEN": "Dalla gestione delle emergenze alla guida strategica: perché i CISO sono sotto pressione",
-    "titleIT": "Dalla gestione delle emergenze alla guida strategica: perché i CISO sono sotto pressione",
-    "excerptEN": "Le aziende devono smettere di misurare il successo di un CISO esclusivamente sull’assenza di incidenti e iniziare a valutarne le competenze in base alla qualità della preparazione, alla riduzione del...",
-    "excerptIT": "[Sicurezza] Le aziende devono smettere di misurare il successo di un CISO esclusivamente sull’assenza di incidenti e iniziare a valutarne le competenze in base alla qualità della...",
-    "icon": "🔐",
-    "link": "https://www.cybersecurity360.it/soluzioni-aziendali/dalla-gestione-delle-emergenze-alla-guida-strategica-perche-i-ciso-sono-sotto-pressione/"
-  },
-  {
-    "id": "news-bd7e601b",
-    "date": "2026-12-11",
-    "dateLabel": "Dec 11, 2026",
-    "category": "Tech",
-    "titleEN": "Allarme cybersecurity: valanga di dispositivi consumer nelle reti critiche di industria e sanità",
-    "titleIT": "Allarme cybersecurity: valanga di dispositivi consumer nelle reti critiche di industria e sanità",
-    "excerptEN": "Console di gioco, dispositivi per l’intrattenimento e veicoli connessi: sono decine di migliaia, secondo una ricerca, i dispositivi consumer connessi alle infrastrutture critiche. Ecco come la...",
-    "excerptIT": "[Tecnologia] Console di gioco, dispositivi per l’intrattenimento e veicoli connessi: sono decine di migliaia, secondo una ricerca, i dispositivi consumer connessi alle infrastrutture critiche....",
-    "icon": "📡",
-    "link": "https://www.corrierecomunicazioni.it/digital-economy/allarme-cybersecurity-valanga-di-dispositivi-consumer-nelle-reti-critiche-di-industria-e-sanita/"
-  },
-  {
-    "id": "news-accc954b",
-    "date": "2026-12-11",
-    "dateLabel": "Dec 11, 2026",
-    "category": "Tech",
-    "titleEN": "Cloud, OVHcloud celebra un anno di 3-AZ in Italia: oltre mille clienti e nuovi servizi",
-    "titleIT": "Cloud, OVHcloud celebra un anno di 3-AZ in Italia: oltre mille clienti e nuovi servizi",
-    "excerptEN": "Dall'inizio del 2026 sono quadruplicate le istanze di calcolo e il volume dei dati ospitati è aumentato di undici volte. Si amplia l'offerta con la gestione centralizzata delle chiavi crittografiche...",
-    "excerptIT": "[Tecnologia] Dall'inizio del 2026 sono quadruplicate le istanze di calcolo e il volume dei dati ospitati è aumentato di undici volte. Si amplia l'offerta con la gestione centralizzata delle...",
-    "icon": "📡",
-    "link": "https://www.corrierecomunicazioni.it/digital-economy/cloud/cloud-ovhcloud-celebra-un-anno-di-3-az-in-italia-oltre-mille-clienti-e-nuovi-servizi/"
-  },
-  {
-    "id": "news-d826cf2f",
-    "date": "2026-12-11",
-    "dateLabel": "Dec 11, 2026",
-    "category": "Tech",
-    "titleEN": "Data center, gli hyperscaler spingono la colocation: ricavi oltre i 20 miliardi in un trimestre",
-    "titleIT": "Data center, gli hyperscaler spingono la colocation: ricavi oltre i 20 miliardi in un trimestre",
-    "excerptEN": "Il mercato mondiale della colocation (servizi di ospitalità delle infrastrutture informatiche nei data center di terzi) cresce del 18%, accelerando rispetto all’ultimo decennio. I big del cloud...",
-    "excerptIT": "[Tecnologia] Il mercato mondiale della colocation (servizi di ospitalità delle infrastrutture informatiche nei data center di terzi) cresce del 18%, accelerando rispetto all’ultimo decennio. I...",
-    "icon": "📡",
-    "link": "https://www.corrierecomunicazioni.it/digital-economy/data-center-gli-hyperscaler-spingono-la-colocation-ricavi-oltre-i-20-miliardi-in-un-trimestre/"
-  },
-  {
-    "id": "news-475bc8b2",
-    "date": "2026-12-11",
-    "dateLabel": "Dec 11, 2026",
-    "category": "Tech",
-    "titleEN": "Crittografia post-quantistica, Anitec-Assinform: “Serve una roadmap nazionale”",
-    "titleIT": "Crittografia post-quantistica, Anitec-Assinform: “Serve una roadmap nazionale”",
-    "excerptEN": "Incentivi agli investimenti, adeguamento alla direttiva Nis2, formazione specialistica e nuovi requisiti per gli appalti pubblici: l’associazione di Confindustria individua cinque priorità per...",
-    "excerptIT": "[Tecnologia] Incentivi agli investimenti, adeguamento alla direttiva Nis2, formazione specialistica e nuovi requisiti per gli appalti pubblici: l’associazione di Confindustria individua cinque...",
-    "icon": "📡",
-    "link": "https://www.corrierecomunicazioni.it/quantum-computing/crittografia-post-quantistica-anitec-assinform-serve-una-roadmap-nazionale/"
-  },
-  {
     "id": "news-6947a791",
     "date": "2026-12-10",
     "dateLabel": "Dec 10, 2026",
@@ -244,18 +268,6 @@ const NEWS = [
     "excerptIT": "[Sicurezza] The Imperialis threat group used credentials obtained from one intrusion to target a sister company in a coordinated attack.",
     "icon": "🔐",
     "link": "https://www.darkreading.com/cyberattacks-data-breaches/emperador-ransomware-attack-one-company-another"
-  },
-  {
-    "id": "news-7cf692ad",
-    "date": "2026-12-09",
-    "dateLabel": "Dec 09, 2026",
-    "category": "Security",
-    "titleEN": "Fortra Confirms Cobalt Strike Disruption Was a Cyberattack",
-    "titleIT": "Fortra Confirms Cobalt Strike Disruption Was a Cyberattack",
-    "excerptEN": "The company said an unspecified incident where it revoked all Cobalt Strike licenses and took its download server offline was a cyberattack, with an AI-assisted component.",
-    "excerptIT": "[Sicurezza] The company said an unspecified incident where it revoked all Cobalt Strike licenses and took its download server offline was a cyberattack, with an AI-assisted component.",
-    "icon": "🔐",
-    "link": "https://www.darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack"
   },
   {
     "id": "news-7c9b168a",
@@ -294,18 +306,6 @@ const NEWS = [
     "link": "https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html"
   },
   {
-    "id": "news-c2b110d1",
-    "date": "2026-12-03",
-    "dateLabel": "Dec 03, 2026",
-    "category": "Security",
-    "titleEN": "NSA Urging Rapid Transition to Post-Quantum Cryptography",
-    "titleIT": "NSA Urging Rapid Transition to Post-Quantum Cryptography",
-    "excerptEN": "The NSA just published a press release —”NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems”: Frontier SI companies have engaged with the U.S....",
-    "excerptIT": "[Sicurezza] The NSA just published a press release —”NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems”: Frontier SI companies have engaged...",
-    "icon": "🔐",
-    "link": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html"
-  },
-  {
     "id": "news-f7a045ec",
     "date": "2026-12-02",
     "dateLabel": "Dec 02, 2026",
@@ -342,18 +342,6 @@ const NEWS = [
     "link": "https://www.isaca.org/resources/news-and-trends/isaca-now-blog/2026/how-to-close-the-decision-accountability-gap-in-it-governance"
   },
   {
-    "id": "news-9da028b4",
-    "date": "2026-11-23",
-    "dateLabel": "Nov 23, 2026",
-    "category": "ISACA",
-    "titleEN": "Beyond the DPIA: Ensuring AI Models Align with Real-Time Operations",
-    "titleIT": "Beyond the DPIA: Ensuring AI Models Align with Real-Time Operations",
-    "excerptEN": "The ability to demonstrate control is much more meaningful than telling regulators that a Data Protection Impact Assessment took place.",
-    "excerptIT": "[ISACA] The ability to demonstrate control is much more meaningful than telling regulators that a Data Protection Impact Assessment took place.",
-    "icon": "🏛️",
-    "link": "https://www.isaca.org/resources/news-and-trends/isaca-now-blog/2026/beyond-the-dpia-ensuring-ai-models-align-with-real-time-operations"
-  },
-  {
     "id": "news-5939c80e",
     "date": "2026-11-21",
     "dateLabel": "Nov 21, 2026",
@@ -364,5 +352,17 @@ const NEWS = [
     "excerptIT": "[Sicurezza] The chief technology officer and co-founder of ransomwarehelp.com, a six year old Florida business that claimed to use \"advanced cryptographic tools\" to restore data locked by...",
     "icon": "🔐",
     "link": "https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/"
+  },
+  {
+    "id": "news-f9f5bec9",
+    "date": "2026-11-18",
+    "dateLabel": "Nov 18, 2026",
+    "category": "Security",
+    "titleEN": "Attackers Used Optimizely to A/B Test Malware on Top Websites",
+    "titleIT": "Attackers Used Optimizely to A/B Test Malware on Top Websites",
+    "excerptEN": "At least 178 top web destinations unwittingly served a variety of malware exploits against visitors over the past 24 hours thanks to a security vulnerability involving Optimizely, a company that...",
+    "excerptIT": "[Sicurezza] At least 178 top web destinations unwittingly served a variety of malware exploits against visitors over the past 24 hours thanks to a security vulnerability involving Optimizely,...",
+    "icon": "🔐",
+    "link": "https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/"
   }
 ];
