@@ -1,10 +1,190 @@
 // ============================================================
 //  news-data.js — GRC Prep Studio
-//  Aggiornato automaticamente il 2026-12-15 03:23 UTC
+//  Aggiornato automaticamente il 2026-12-16 02:53 UTC
 //  Script: update_news.py | GitHub Actions
 // ============================================================
 
 const NEWS = [
+  {
+    "id": "news-375f692b",
+    "date": "2026-12-15",
+    "dateLabel": "Dec 15, 2026",
+    "category": "Security",
+    "titleEN": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
+    "titleIT": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
+    "excerptEN": "Cybersecurity researchers have identified a software supply chain attack targeting the \"bex-co/bex\" repository to exfiltrate secrets through GitHub Actions build logs. The malicious commits made to...",
+    "excerptIT": "[Sicurezza] Cybersecurity researchers have identified a software supply chain attack targeting the \"bex-co/bex\" repository to exfiltrate secrets through GitHub Actions build logs. The...",
+    "icon": "🔐",
+    "link": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html"
+  },
+  {
+    "id": "news-e01ee40c",
+    "date": "2026-12-15",
+    "dateLabel": "Dec 15, 2026",
+    "category": "Security",
+    "titleEN": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
+    "titleIT": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
+    "excerptEN": "Apple has reintroduced the iCloud Private Relay IP address leak bug with the latest release of iOS. The iPhone maker, on Monday, shipped iOS 27.3 with numerous security fixes, along with an improved...",
+    "excerptIT": "[Sicurezza] Apple has reintroduced the iCloud Private Relay IP address leak bug with the latest release of iOS. The iPhone maker, on Monday, shipped iOS 27.3 with numerous security fixes,...",
+    "icon": "🔐",
+    "link": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html"
+  },
+  {
+    "id": "news-f738a3ff",
+    "date": "2026-12-15",
+    "dateLabel": "Dec 15, 2026",
+    "category": "Security",
+    "titleEN": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
+    "titleIT": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
+    "excerptEN": "By Q4 2026, EvilTokens and Forg365 accounted for 38.8% of tracked phishing detections in ANY.RUN’s data. Loaders also overtook infostealers in the broader 2026 rankings. For SOC teams, both shifts...",
+    "excerptIT": "[Sicurezza] By Q4 2026, EvilTokens and Forg365 accounted for 38.8% of tracked phishing detections in ANY.RUN’s data. Loaders also overtook infostealers in the broader 2026 rankings. For SOC...",
+    "icon": "🔐",
+    "link": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html"
+  },
+  {
+    "id": "news-69e10b92",
+    "date": "2026-12-15",
+    "dateLabel": "Dec 15, 2026",
+    "category": "Security",
+    "titleEN": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
+    "titleIT": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
+    "excerptEN": "An agentic threat actor is exploiting a newly patched critical security flaw impacting Citrix NetScaler Service Virtual Machine (SVM), according to Defused Cyber. The vulnerability in question is...",
+    "excerptIT": "[Sicurezza] An agentic threat actor is exploiting a newly patched critical security flaw impacting Citrix NetScaler Service Virtual Machine (SVM), according to Defused Cyber. The...",
+    "icon": "🔐",
+    "link": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html"
+  },
+  {
+    "id": "news-0187c917",
+    "date": "2026-12-15",
+    "dateLabel": "Dec 15, 2026",
+    "category": "Security",
+    "titleEN": "Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands",
+    "titleIT": "Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands",
+    "excerptEN": "TL;DR: The cheapest credential incident never happens: Rotation is slow and risky because nobody is sure what breaks. Catching a credential as it is typed or pasted takes seconds and spares everyone...",
+    "excerptIT": "[Sicurezza] TL;DR: The cheapest credential incident never happens: Rotation is slow and risky because nobody is sure what breaks. Catching a credential as it is typed or pasted takes seconds...",
+    "icon": "🔐",
+    "link": "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html"
+  },
+  {
+    "id": "news-cd63de32",
+    "date": "2026-12-15",
+    "dateLabel": "Dec 15, 2026",
+    "category": "Security",
+    "titleEN": "Kryptos Logic's Ties to Intellexa Reveals Scope of Spyware Ecosystem",
+    "titleIT": "Kryptos Logic's Ties to Intellexa Reveals Scope of Spyware Ecosystem",
+    "excerptEN": "The cybersecurity firm that helped curb the WannaCry ransomware attacks was behind several dangerous spyware exploits like DarkSword, according to new research.",
+    "excerptIT": "[Sicurezza] The cybersecurity firm that helped curb the WannaCry ransomware attacks was behind several dangerous spyware exploits like DarkSword, according to new research.",
+    "icon": "🔐",
+    "link": "https://www.darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem"
+  },
+  {
+    "id": "news-6f0b3238",
+    "date": "2026-12-15",
+    "dateLabel": "Dec 15, 2026",
+    "category": "Security",
+    "titleEN": "Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain",
+    "titleIT": "Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain",
+    "excerptEN": "Attackers used an Artex-like offensive framework to revise and redistribute credential-stealing malware seven times in less than two hours, affecting hundreds of organizations.",
+    "excerptIT": "[Sicurezza] Attackers used an Artex-like offensive framework to revise and redistribute credential-stealing malware seven times in less than two hours, affecting hundreds of organizations.",
+    "icon": "🔐",
+    "link": "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain"
+  },
+  {
+    "id": "news-c5ee6948",
+    "date": "2026-12-15",
+    "dateLabel": "Dec 15, 2026",
+    "category": "Security",
+    "titleEN": "AI di frontiera e cyber security: la difesa non tiene il passo degli attacchi",
+    "titleIT": "AI di frontiera e cyber security: la difesa non tiene il passo degli attacchi",
+    "excerptEN": "L’85% delle grandi organizzazioni teme di essere sopraffatto dalla gestione delle vulnerabilità e solo il 10% usa modelli di AI di frontiera in produzione. Il rapporto Capgemini evidenzia il divario...",
+    "excerptIT": "[Sicurezza] L’85% delle grandi organizzazioni teme di essere sopraffatto dalla gestione delle vulnerabilità e solo il 10% usa modelli di AI di frontiera in produzione. Il rapporto Capgemini...",
+    "icon": "🔐",
+    "link": "https://www.cybersecurity360.it/nuove-minacce/ai-di-frontiera-e-cyber-security-la-difesa-non-tiene-il-passo-degli-attacchi/"
+  },
+  {
+    "id": "news-b16eed42",
+    "date": "2026-12-15",
+    "dateLabel": "Dec 15, 2026",
+    "category": "Security",
+    "titleEN": "Gucci, Prada e altri marchi nel mirino ransomware: rischio nascosto nei sistemi periferici",
+    "titleIT": "Gucci, Prada e altri marchi nel mirino ransomware: rischio nascosto nei sistemi periferici",
+    "excerptEN": "Emperador rivendica il furto di dati di Gucci, Prada, Loro Piana e Brunello Cucinelli, chiedendo 1,55 milioni di dollari per meno di 18 MB di informazioni. In assenza di conferme ufficiali, emerge...",
+    "excerptIT": "[Sicurezza] Emperador rivendica il furto di dati di Gucci, Prada, Loro Piana e Brunello Cucinelli, chiedendo 1,55 milioni di dollari per meno di 18 MB di informazioni. In assenza di conferme...",
+    "icon": "🔐",
+    "link": "https://www.cybersecurity360.it/nuove-minacce/ransomware/ransomware-emperador-il-lusso-italiano-nel-mirino-il-rischio-nascosto-nei-sistemi-periferici/"
+  },
+  {
+    "id": "news-a74be3d2",
+    "date": "2026-12-15",
+    "dateLabel": "Dec 15, 2026",
+    "category": "Security",
+    "titleEN": "Come rendere la compliance normativa un’opportunità di business per il canale IT",
+    "titleIT": "Come rendere la compliance normativa un’opportunità di business per il canale IT",
+    "excerptEN": "Per essere conformi a normative come NIS 2 e AI Act, le aziende si rivolgono ai propri partner IT, che non sempre dispongono degli strumenti e delle competenze necessarie. Vediamo come la piattaforma...",
+    "excerptIT": "[Sicurezza] Per essere conformi a normative come NIS 2 e AI Act, le aziende si rivolgono ai propri partner IT, che non sempre dispongono degli strumenti e delle competenze necessarie. Vediamo...",
+    "icon": "🔐",
+    "link": "https://www.cybersecurity360.it/soluzioni-aziendali/come-rendere-la-compliance-normativa-unopportunita-di-business-per-il-canale-it/"
+  },
+  {
+    "id": "news-76b058d9",
+    "date": "2026-12-15",
+    "dateLabel": "Dec 15, 2026",
+    "category": "Security",
+    "titleEN": "Mooney, quando il dossier antiriciclaggio diventa il bottino",
+    "titleIT": "Mooney, quando il dossier antiriciclaggio diventa il bottino",
+    "excerptEN": "Un attacco informatico, dati esfiltrati, un gruppo criminale che chiede un riscatto che, se non pagato, minaccia di mettere tutto in vendita. Il caso Mooney è da manuale: l'inventario non parla solo...",
+    "excerptIT": "[Sicurezza] Un attacco informatico, dati esfiltrati, un gruppo criminale che chiede un riscatto che, se non pagato, minaccia di mettere tutto in vendita. Il caso Mooney è da manuale:...",
+    "icon": "🔐",
+    "link": "https://www.cybersecurity360.it/nuove-minacce/mooney-quando-il-dossier-antiriciclaggio-diventa-il-bottino/"
+  },
+  {
+    "id": "news-469b0d0b",
+    "date": "2026-12-15",
+    "dateLabel": "Dec 15, 2026",
+    "category": "Security",
+    "titleEN": "La LIA vive nella DPIA: il bilanciamento del legittimo interesse nell’era dell’AI",
+    "titleIT": "La LIA vive nella DPIA: il bilanciamento del legittimo interesse nell’era dell’AI",
+    "excerptEN": "Senza la LIA la base giuridica del legittimo interesse non è dimostrabile. Ecco il metodo in tre passi, quali sono le domande quando il trattamento coinvolge un sistema di intelligenza artificiale e...",
+    "excerptIT": "[Sicurezza] Senza la LIA la base giuridica del legittimo interesse non è dimostrabile. Ecco il metodo in tre passi, quali sono le domande quando il trattamento coinvolge un sistema di...",
+    "icon": "🔐",
+    "link": "https://www.cybersecurity360.it/legal/privacy-dati-personali/la-lia-vive-nella-dpia-il-bilanciamento-del-legittimo-interesse-nellera-dellai/"
+  },
+  {
+    "id": "news-72822364",
+    "date": "2026-12-15",
+    "dateLabel": "Dec 15, 2026",
+    "category": "Tech",
+    "titleEN": "Cavi sottomarini, Sparkle e Bezeq aprono una nuova rotta digitale fra Italia e Israele",
+    "titleIT": "Cavi sottomarini, Sparkle e Bezeq aprono una nuova rotta digitale fra Italia e Israele",
+    "excerptEN": "Il sistema MizdOr collegherà Milano a Haifa, aumentando la capacità trasmissiva nel Mediterraneo orientale e riducendo la latenza. Focus sulla domanda di connettività generata da cloud e intelligenza...",
+    "excerptIT": "[Tecnologia] Il sistema MizdOr collegherà Milano a Haifa, aumentando la capacità trasmissiva nel Mediterraneo orientale e riducendo la latenza. Focus sulla domanda di connettività generata da...",
+    "icon": "📡",
+    "link": "https://www.corrierecomunicazioni.it/telco/cavi-sottomarini-sparkle-e-bezeq-aprono-una-nuova-rotta-digitale-fra-italia-e-israele/"
+  },
+  {
+    "id": "news-f12fd4c8",
+    "date": "2026-12-15",
+    "dateLabel": "Dec 15, 2026",
+    "category": "Tech",
+    "titleEN": "AI nelle reti mobili, l’esperienza di Ericsson: oltre 60mila siti 5G già operativi",
+    "titleIT": "AI nelle reti mobili, l’esperienza di Ericsson: oltre 60mila siti 5G già operativi",
+    "excerptEN": "Ericsson integra l’intelligenza artificiale nelle infrastrutture esistenti attraverso aggiornamenti software. I casi di Bouygues Telecom e BT mostrano miglioramenti delle velocità di download e...",
+    "excerptIT": "[Tecnologia] Ericsson integra l’intelligenza artificiale nelle infrastrutture esistenti attraverso aggiornamenti software. I casi di Bouygues Telecom e BT mostrano miglioramenti delle velocità...",
+    "icon": "📡",
+    "link": "https://www.corrierecomunicazioni.it/telco/ai-nelle-reti-mobili-lesperienza-di-ericsson-oltre-60mila-siti-5g-gia-operativi/"
+  },
+  {
+    "id": "news-4ba90718",
+    "date": "2026-12-15",
+    "dateLabel": "Dec 15, 2026",
+    "category": "Tech",
+    "titleEN": "Intelligenza artificiale, per le telco è tempo di monetizzare: le sfide del 2027",
+    "titleIT": "Intelligenza artificiale, per le telco è tempo di monetizzare: le sfide del 2027",
+    "excerptEN": "L’ottimizzazione delle reti radio e i servizi agentici aprono opportunità di business, ma pesano le incognite sulla domanda, le tensioni sulle forniture di chip e memorie e la crescente complessità...",
+    "excerptIT": "[Tecnologia] L’ottimizzazione delle reti radio e i servizi agentici aprono opportunità di business, ma pesano le incognite sulla domanda, le tensioni sulle forniture di chip e memorie e la...",
+    "icon": "📡",
+    "link": "https://www.corrierecomunicazioni.it/digital-economy/intelligenza-artificiale-per-le-telco-e-tempo-di-monetizzare-le-sfide-del-2027/"
+  },
   {
     "id": "news-e0d96b1f",
     "date": "2026-12-14",
@@ -18,54 +198,6 @@ const NEWS = [
     "link": "https://www.isaca.org/resources/news-and-trends/isaca-now-blog/2026/five-power-moves-for-cyber-leaders-to-control-shadow-identities"
   },
   {
-    "id": "news-3ebd5c94",
-    "date": "2026-12-14",
-    "dateLabel": "Dec 14, 2026",
-    "category": "Security",
-    "titleEN": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
-    "titleIT": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
-    "excerptEN": "An international law enforcement operation dubbed Dystopia has announced the takedown of infrastructure operated by Akira, a notorious ransomware group responsible for hundreds of victims globally...",
-    "excerptIT": "[Sicurezza] An international law enforcement operation dubbed Dystopia has announced the takedown of infrastructure operated by Akira, a notorious ransomware group responsible for hundreds of...",
-    "icon": "🔐",
-    "link": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html"
-  },
-  {
-    "id": "news-50848372",
-    "date": "2026-12-14",
-    "dateLabel": "Dec 14, 2026",
-    "category": "Security",
-    "titleEN": "Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
-    "titleIT": "Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
-    "excerptEN": "Threat actors compromised \"zotero-mcp-server,\" a Python package used for connecting artificial intelligence (AI) assistants to Zotero, to deliver a malware loader targeting Windows and macOS systems....",
-    "excerptIT": "[Sicurezza] Threat actors compromised \"zotero-mcp-server,\" a Python package used for connecting artificial intelligence (AI) assistants to Zotero, to deliver a malware loader targeting...",
-    "icon": "🔐",
-    "link": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html"
-  },
-  {
-    "id": "news-074d5054",
-    "date": "2026-12-14",
-    "dateLabel": "Dec 14, 2026",
-    "category": "Security",
-    "titleEN": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
-    "titleIT": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
-    "excerptEN": "Ethereum blockchain explorer and search engine Etherscan disclosed on Monday that some of its servers were compromised by exploiting two recently disclosed security flaws in Microsoft ASP.NET and...",
-    "excerptIT": "[Sicurezza] Ethereum blockchain explorer and search engine Etherscan disclosed on Monday that some of its servers were compromised by exploiting two recently disclosed security flaws in...",
-    "icon": "🔐",
-    "link": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html"
-  },
-  {
-    "id": "news-dcbd7be7",
-    "date": "2026-12-14",
-    "dateLabel": "Dec 14, 2026",
-    "category": "Security",
-    "titleEN": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
-    "titleIT": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
-    "excerptEN": "Threat actors are exploiting a recently patched security flaw impacting Vite to deliver a new implant designed to steal credentials and tokens associated with artificial intelligence (AI) coding...",
-    "excerptIT": "[Sicurezza] Threat actors are exploiting a recently patched security flaw impacting Vite to deliver a new implant designed to steal credentials and tokens associated with artificial...",
-    "icon": "🔐",
-    "link": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html"
-  },
-  {
     "id": "news-69c7d6f2",
     "date": "2026-12-14",
     "dateLabel": "Dec 14, 2026",
@@ -76,126 +208,6 @@ const NEWS = [
     "excerptIT": "[Sicurezza] The campaign, powered by the Artex penetration-testing framework, is one of several that have targeted the critical Microsoft vulnerability in recent days.",
     "icon": "🔐",
     "link": "https://www.darkreading.com/cyberattacks-data-breaches/us-government-agencies-hit-nemesiis-attacks"
-  },
-  {
-    "id": "news-1e482858",
-    "date": "2026-12-14",
-    "dateLabel": "Dec 14, 2026",
-    "category": "Security",
-    "titleEN": "Shadow AI e sicurezza informatica: come gestire i rischi dell’intelligenza artificiale non autorizzata",
-    "titleIT": "Shadow AI e sicurezza informatica: come gestire i rischi dell’intelligenza artificiale non autorizzata",
-    "excerptEN": "La diffusione della shadow AI nelle aziende accelera l'efficienza e i flussi di lavoro, ma solleva complessi interrogativi di sicurezza informatica, tra gestione del rischio, riservatezza dei dati e...",
-    "excerptIT": "[Sicurezza] La diffusione della shadow AI nelle aziende accelera l'efficienza e i flussi di lavoro, ma solleva complessi interrogativi di sicurezza informatica, tra gestione del rischio,...",
-    "icon": "🔐",
-    "link": "https://www.cybersecurity360.it/cybersecurity-nazionale/shadow-ai-e-sicurezza-informatica-come-gestire-i-rischi-dellintelligenza-artificiale-non-autorizzata/"
-  },
-  {
-    "id": "news-d4c018ab",
-    "date": "2026-12-14",
-    "dateLabel": "Dec 14, 2026",
-    "category": "Security",
-    "titleEN": "Telecamere IP e cyber spionaggio: la superficie di attacco nascosta nelle infrastrutture europee",
-    "titleIT": "Telecamere IP e cyber spionaggio: la superficie di attacco nascosta nelle infrastrutture europee",
-    "excerptEN": "Le telecamere IP possono trasformarsi in sensori di intelligence al servizio del cyber spionaggio. Dalle campagne russe contro la logistica europea alle oltre 99.000 telecamere raggiungibili online...",
-    "excerptIT": "[Sicurezza] Le telecamere IP possono trasformarsi in sensori di intelligence al servizio del cyber spionaggio. Dalle campagne russe contro la logistica europea alle oltre 99.000 telecamere...",
-    "icon": "🔐",
-    "link": "https://www.cybersecurity360.it/nuove-minacce/telecamere-ip-e-cyber-spionaggio-la-superficie-di-attacco-nascosta-nelle-infrastrutture-europee/"
-  },
-  {
-    "id": "news-3bc1b7a4",
-    "date": "2026-12-14",
-    "dateLabel": "Dec 14, 2026",
-    "category": "Security",
-    "titleEN": "Framework di resilienza operativa di Axitea: focus su governance, procedure e capacità di risposta",
-    "titleIT": "Framework di resilienza operativa di Axitea: focus su governance, procedure e capacità di risposta",
-    "excerptEN": "Axitea punta a prevenire e gestire gli eventi che possono compromettere la continuità delle attività, con un framework di resilienza operativa in grado di unire competenze, servizi, tecnologie e...",
-    "excerptIT": "[Sicurezza] Axitea punta a prevenire e gestire gli eventi che possono compromettere la continuità delle attività, con un framework di resilienza operativa in grado di unire competenze,...",
-    "icon": "🔐",
-    "link": "https://www.cybersecurity360.it/soluzioni-aziendali/framework-di-resilienza-operativa-di-axitea-focus-su-governance-procedure-e-capacita-di-risposta/"
-  },
-  {
-    "id": "news-4e71f455",
-    "date": "2026-12-14",
-    "dateLabel": "Dec 14, 2026",
-    "category": "Security",
-    "titleEN": "EU Grand Challenge, 15 milioni dall’Europa per correggere le vulnerabilità con l’IA",
-    "titleIT": "EU Grand Challenge, 15 milioni dall’Europa per correggere le vulnerabilità con l’IA",
-    "excerptEN": "La Commissione europea lancia la EU Grand Challenge sulla correzione delle vulnerabilità assistita dall'IA: 15 milioni dal programma Europa Digitale, già contabilizzati negli anni precedenti. Secondo...",
-    "excerptIT": "[Sicurezza] La Commissione europea lancia la EU Grand Challenge sulla correzione delle vulnerabilità assistita dall'IA: 15 milioni dal programma Europa Digitale, già contabilizzati negli anni...",
-    "icon": "🔐",
-    "link": "https://www.cybersecurity360.it/soluzioni-aziendali/eu-grand-challenge-15-milioni-dalleuropa-per-correggere-le-vulnerabilita-con-lia/"
-  },
-  {
-    "id": "news-7b74fc89",
-    "date": "2026-12-14",
-    "dateLabel": "Dec 14, 2026",
-    "category": "Tech",
-    "titleEN": "Cybersecurity nella Pa, come decidere dove investire",
-    "titleIT": "Cybersecurity nella Pa, come decidere dove investire",
-    "excerptEN": "Michelangelo Uberti, Head of marketing Italy di TrendAI, spiega perché partire dai sistemi critici e dall’impatto degli incidenti sui servizi pubblici. Con il phishing reso più credibile dall’AI,...",
-    "excerptIT": "[Tecnologia] Michelangelo Uberti, Head of marketing Italy di TrendAI, spiega perché partire dai sistemi critici e dall’impatto degli incidenti sui servizi pubblici. Con il phishing reso più...",
-    "icon": "📡",
-    "link": "https://www.corrierecomunicazioni.it/cyber-security/cybersecurity-nella-pa-come-decidere-dove-investire/"
-  },
-  {
-    "id": "news-f7a4ec28",
-    "date": "2026-12-14",
-    "dateLabel": "Dec 14, 2026",
-    "category": "Tech",
-    "titleEN": "Il wholesale oltre la rete: semplifica la complessità e libera il business",
-    "titleIT": "Il wholesale oltre la rete: semplifica la complessità e libera il business",
-    "excerptEN": "Non solo infrastrutture. Per OpNet ripensare i processi industriali è cruciale per costruire un ecosistema più efficiente e valorizzare il potenziale dell’intelligenza artificiale L'articolo Il...",
-    "excerptIT": "[Tecnologia] Non solo infrastrutture. Per OpNet ripensare i processi industriali è cruciale per costruire un ecosistema più efficiente e valorizzare il potenziale dell’intelligenza artificiale...",
-    "icon": "📡",
-    "link": "https://www.corrierecomunicazioni.it/telco/opnet-il-wholesale-oltre-la-rete-semplifica-la-complessita-e-libera-il-business/"
-  },
-  {
-    "id": "news-73dda4c5",
-    "date": "2026-12-14",
-    "dateLabel": "Dec 14, 2026",
-    "category": "Tech",
-    "titleEN": "Non è troppo tardi per la sovranità digitale. È tardi per chi pensa di non essere un bersaglio",
-    "titleIT": "Non è troppo tardi per la sovranità digitale. È tardi per chi pensa di non essere un bersaglio",
-    "excerptEN": "La sovranità digitale passa dalla capacità di quantificare il rischio della dipendenza tecnologica e mettere in sicurezza gli anelli più esposti della filiera. Anche per le istituzioni europee,...",
-    "excerptIT": "[Tecnologia] La sovranità digitale passa dalla capacità di quantificare il rischio della dipendenza tecnologica e mettere in sicurezza gli anelli più esposti della filiera. Anche per le...",
-    "icon": "📡",
-    "link": "https://www.corrierecomunicazioni.it/digital-economy/non-e-troppo-tardi-per-la-sovranita-digitale-e-tardi-per-chi-pensa-di-non-essere-un-bersaglio/"
-  },
-  {
-    "id": "news-deb4e946",
-    "date": "2026-12-14",
-    "dateLabel": "Dec 14, 2026",
-    "category": "Tech",
-    "titleEN": "La sfida dell’AI agentica per le Tlc: dall’efficienza operativa ai nuovi modelli di business",
-    "titleIT": "La sfida dell’AI agentica per le Tlc: dall’efficienza operativa ai nuovi modelli di business",
-    "excerptEN": "Integrare dati e conoscenze aziendali per migliorare la qualità dei servizi, anticipare le esigenze dei clienti e sviluppare nuove fonti di ricavo. Decisivi la governance dei processi, la...",
-    "excerptIT": "[Tecnologia] Integrare dati e conoscenze aziendali per migliorare la qualità dei servizi, anticipare le esigenze dei clienti e sviluppare nuove fonti di ricavo. Decisivi la governance dei...",
-    "icon": "📡",
-    "link": "https://www.corrierecomunicazioni.it/telco/la-sfida-dellai-agentica-per-le-tlc-dallefficienza-operativa-ai-nuovi-modelli-di-business/"
-  },
-  {
-    "id": "news-04a8a08e",
-    "date": "2026-12-13",
-    "dateLabel": "Dec 13, 2026",
-    "category": "Security",
-    "titleEN": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
-    "titleIT": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
-    "excerptEN": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target Tibetan organizations with an aim to deliver the Sliver implant. The targeted...",
-    "excerptIT": "[Sicurezza] A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target Tibetan organizations with an aim to deliver the Sliver...",
-    "icon": "🔐",
-    "link": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html"
-  },
-  {
-    "id": "news-d4f7bcd0",
-    "date": "2026-12-12",
-    "dateLabel": "Dec 12, 2026",
-    "category": "Security",
-    "titleEN": "Data breach Ryanair, Jet2 e Wizz Air: i rischi per i passeggeri",
-    "titleIT": "Data breach Ryanair, Jet2 e Wizz Air: i rischi per i passeggeri",
-    "excerptEN": "Il data breach Ryanair coinvolge circa 500mila passeggeri; Jet2 segnala 75mila clienti interessati dallo stesso incidente presso APEXX. Wizz Air ha subito una violazione distinta degli account. Quali...",
-    "excerptIT": "[Sicurezza] Il data breach Ryanair coinvolge circa 500mila passeggeri; Jet2 segnala 75mila clienti interessati dallo stesso incidente presso APEXX. Wizz Air ha subito una violazione distinta...",
-    "icon": "🔐",
-    "link": "https://www.cybersecurity360.it/nuove-minacce/data-breach-ryanair-jet2-e-wizz-air-i-rischi-per-i-passeggeri/"
   },
   {
     "id": "news-10013ee9",
@@ -234,18 +246,6 @@ const NEWS = [
     "link": "https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys"
   },
   {
-    "id": "news-adf13289",
-    "date": "2026-12-11",
-    "dateLabel": "Dec 11, 2026",
-    "category": "Security",
-    "titleEN": "GitHub Tightens Security for Development Workflows, but Threats Persist",
-    "titleIT": "GitHub Tightens Security for Development Workflows, but Threats Persist",
-    "excerptEN": "GitHub closed one oft-exploited loophole in the workflow for public software repositories, but many still remain, experts say.",
-    "excerptIT": "[Sicurezza] GitHub closed one oft-exploited loophole in the workflow for public software repositories, but many still remain, experts say.",
-    "icon": "🔐",
-    "link": "https://www.darkreading.com/application-security/github-tightens-development-workflows-threats-persist"
-  },
-  {
     "id": "news-9aa7ee94",
     "date": "2026-12-11",
     "dateLabel": "Dec 11, 2026",
@@ -256,18 +256,6 @@ const NEWS = [
     "excerptIT": "[Sicurezza] One of the worst aspects of cryptocurrency is the inability to undo transaction mistakes. This means that if a scammer convinces you to transfer money to them, you have no...",
     "icon": "🔐",
     "link": "https://www.schneier.com/blog/archives/2026/12/stealing-cryptocurrency-using-look-alike-addresses.html"
-  },
-  {
-    "id": "news-6947a791",
-    "date": "2026-12-10",
-    "dateLabel": "Dec 10, 2026",
-    "category": "Security",
-    "titleEN": "Emperador Ransomware Attack Spills From One Company to Another",
-    "titleIT": "Emperador Ransomware Attack Spills From One Company to Another",
-    "excerptEN": "The Imperialis threat group used credentials obtained from one intrusion to target a sister company in a coordinated attack.",
-    "excerptIT": "[Sicurezza] The Imperialis threat group used credentials obtained from one intrusion to target a sister company in a coordinated attack.",
-    "icon": "🔐",
-    "link": "https://www.darkreading.com/cyberattacks-data-breaches/emperador-ransomware-attack-one-company-another"
   },
   {
     "id": "news-7c9b168a",
