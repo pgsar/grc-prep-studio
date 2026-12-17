@@ -1,69 +1,153 @@
 // ============================================================
 //  news-data.js — GRC Prep Studio
-//  Aggiornato automaticamente il 2026-12-16 17:51 UTC
+//  Aggiornato automaticamente il 2026-12-17 14:04 UTC
 //  Script: update_news.py | GitHub Actions
 // ============================================================
 
 const NEWS = [
   {
-    "id": "news-dc536ee2",
-    "date": "2026-12-16",
-    "dateLabel": "Dec 16, 2026",
+    "id": "news-8c58d45b",
+    "date": "2026-12-17",
+    "dateLabel": "Dec 17, 2026",
     "category": "Security",
-    "titleEN": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
-    "titleIT": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
-    "excerptEN": "Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu, a backdoor that ships from the factory in the firmware...",
-    "excerptIT": "[Sicurezza] Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu, a backdoor that ships from the...",
+    "titleEN": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
+    "titleIT": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
+    "excerptEN": "Cybersecurity researchers have disclosed details of a WebRTC-based skimmer malware on eight sites by abusing the jsDelivr content delivery network (CDN). \"It serves malicious JavaScript from the...",
+    "excerptIT": "[Sicurezza] Cybersecurity researchers have disclosed details of a WebRTC-based skimmer malware on eight sites by abusing the jsDelivr content delivery network (CDN). \"It serves malicious...",
     "icon": "🔐",
-    "link": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html"
+    "link": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html"
   },
   {
-    "id": "news-060ef1f7",
-    "date": "2026-12-16",
-    "dateLabel": "Dec 16, 2026",
+    "id": "news-09e29982",
+    "date": "2026-12-17",
+    "dateLabel": "Dec 17, 2026",
     "category": "Security",
-    "titleEN": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
-    "titleIT": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
-    "excerptEN": "Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access keys and 2 PyPI publishing tokens, the project's...",
-    "excerptIT": "[Sicurezza] Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access keys and 2 PyPI publishing...",
+    "titleEN": "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027",
+    "titleIT": "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027",
+    "excerptEN": "AI systems are getting better at finding and exploiting software flaws, changing the cybersecurity world in ways I haven’t seen in thirty years in the industry. While this is a big area of concern,...",
+    "excerptIT": "[Sicurezza] AI systems are getting better at finding and exploiting software flaws, changing the cybersecurity world in ways I haven’t seen in thirty years in the industry. While this is a...",
     "icon": "🔐",
-    "link": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html"
+    "link": "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html"
   },
   {
-    "id": "news-2bfde079",
-    "date": "2026-12-16",
-    "dateLabel": "Dec 16, 2026",
+    "id": "news-5ef6f917",
+    "date": "2026-12-17",
+    "dateLabel": "Dec 17, 2026",
     "category": "Security",
-    "titleEN": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
-    "titleIT": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
-    "excerptEN": "Cybersecurity researchers have disclosed details of a new Rust backdoor called Pendlock that executes only on machines the operator has approved. The backdoor, according to Bitdefender, has been...",
-    "excerptIT": "[Sicurezza] Cybersecurity researchers have disclosed details of a new Rust backdoor called Pendlock that executes only on machines the operator has approved. The backdoor, according to...",
+    "titleEN": "Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations",
+    "titleIT": "Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations",
+    "excerptEN": "Google has agreed to pay $1 billion to settle with the U.S. Federal Trade Commission (FTC) and allow parents and schools to use its online search engine without artificial intelligence (AI) mode. The...",
+    "excerptIT": "[Sicurezza] Google has agreed to pay $1 billion to settle with the U.S. Federal Trade Commission (FTC) and allow parents and schools to use its online search engine without artificial...",
     "icon": "🔐",
-    "link": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html"
+    "link": "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html"
   },
   {
-    "id": "news-9554132b",
-    "date": "2026-12-16",
-    "dateLabel": "Dec 16, 2026",
+    "id": "news-5d141c5e",
+    "date": "2026-12-17",
+    "dateLabel": "Dec 17, 2026",
     "category": "Security",
-    "titleEN": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
-    "titleIT": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
-    "excerptEN": "GitLab has released security updates for Community Edition (CE) and Enterprise Edition (EE) to address a critical flaw in the Image::ExifTool library that could be exploited to execute arbitrary Perl...",
-    "excerptIT": "[Sicurezza] GitLab has released security updates for Community Edition (CE) and Enterprise Edition (EE) to address a critical flaw in the Image::ExifTool library that could be exploited to...",
+    "titleEN": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
+    "titleIT": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
+    "excerptEN": "Cybersecurity researchers have disclosed details of an espionage-motivated threat cluster called TA393 that mainly singles out government, investment, and energy organizations in the United Arab...",
+    "excerptIT": "[Sicurezza] Cybersecurity researchers have disclosed details of an espionage-motivated threat cluster called TA393 that mainly singles out government, investment, and energy organizations in...",
     "icon": "🔐",
-    "link": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html"
+    "link": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html"
   },
   {
-    "id": "news-4f837dde",
+    "id": "news-bc4f520f",
+    "date": "2026-12-17",
+    "dateLabel": "Dec 17, 2026",
+    "category": "Security",
+    "titleEN": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
+    "titleIT": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
+    "excerptEN": "Hackers broke into a U.S. Justice Department system used to send emergency alerts to federal personnel, according to security researchers and people familiar with the incident. Files copied from the...",
+    "excerptIT": "[Sicurezza] Hackers broke into a U.S. Justice Department system used to send emergency alerts to federal personnel, according to security researchers and people familiar with the incident....",
+    "icon": "🔐",
+    "link": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html"
+  },
+  {
+    "id": "news-4600f515",
+    "date": "2026-12-17",
+    "dateLabel": "Dec 17, 2026",
+    "category": "Security",
+    "titleEN": "UAE, Saudi Institutions Targeted by Hackers for Hire",
+    "titleIT": "UAE, Saudi Institutions Targeted by Hackers for Hire",
+    "excerptEN": "A mysterious threat group working on behalf of unknown clients is collecting data on Gulf region policies and investment strategies.",
+    "excerptIT": "[Sicurezza] A mysterious threat group working on behalf of unknown clients is collecting data on Gulf region policies and investment strategies.",
+    "icon": "🔐",
+    "link": "https://www.darkreading.com/cyberattacks-data-breaches/uae-saudi-institutions-hackers-hire"
+  },
+  {
+    "id": "news-4210a3ad",
+    "date": "2026-12-17",
+    "dateLabel": "Dec 17, 2026",
+    "category": "Security",
+    "titleEN": "Automazione con l’AI e un nuovo worm: NemesIIS non si ferma",
+    "titleIT": "Automazione con l’AI e un nuovo worm: NemesIIS non si ferma",
+    "excerptEN": "Gli attacchi che sfruttano la vulnerabilità di Microsoft IIS e ASP.NET proseguono ininterrottamente e il loro impatto dimostra tutti i problemi a livello di security con l’intelligenza artificiale...",
+    "excerptIT": "[Sicurezza] Gli attacchi che sfruttano la vulnerabilità di Microsoft IIS e ASP.NET proseguono ininterrottamente e il loro impatto dimostra tutti i problemi a livello di security con...",
+    "icon": "🔐",
+    "link": "https://www.cybersecurity360.it/nuove-minacce/automazione-con-lai-e-un-nuovo-worm-nemesiis-non-si-ferma/"
+  },
+  {
+    "id": "news-0566067c",
+    "date": "2026-12-17",
+    "dateLabel": "Dec 17, 2026",
+    "category": "Security",
+    "titleEN": "Phishing, perché i filtri non vedono gli attacchi dai canali fidati",
+    "titleIT": "Phishing, perché i filtri non vedono gli attacchi dai canali fidati",
+    "excerptEN": "Siti legittimi, fornitori noti, falsi colloqui di lavoro: il phishing più insidioso viaggia su canali che i controlli considerano sicuri, come mostra l’ultimo avviso dell’FBI. Per le aziende la...",
+    "excerptIT": "[Sicurezza] Siti legittimi, fornitori noti, falsi colloqui di lavoro: il phishing più insidioso viaggia su canali che i controlli considerano sicuri, come mostra l’ultimo avviso dell’FBI. Per...",
+    "icon": "🔐",
+    "link": "https://www.cybersecurity360.it/outlook/phishing-perche-i-filtri-non-vedono-gli-attacchi-dai-canali-fidati/"
+  },
+  {
+    "id": "news-d1583716",
+    "date": "2026-12-17",
+    "dateLabel": "Dec 17, 2026",
+    "category": "Security",
+    "titleEN": "Infrastrutture critiche e sicurezza nazionale: quando una vulnerabilità fisica diventa vettore d’attacco",
+    "titleIT": "Infrastrutture critiche e sicurezza nazionale: quando una vulnerabilità fisica diventa vettore d’attacco",
+    "excerptEN": "Data center per l'intelligenza artificiale, rischio cyber-fisico e sicurezza energetica di Stati e cittadini. Ecco cosa succede quando il cloud ha un cavo di alimentazione e cosa dice la ricerca...",
+    "excerptIT": "[Sicurezza] Data center per l'intelligenza artificiale, rischio cyber-fisico e sicurezza energetica di Stati e cittadini. Ecco cosa succede quando il cloud ha un cavo di alimentazione e cosa...",
+    "icon": "🔐",
+    "link": "https://www.cybersecurity360.it/cybersecurity-nazionale/infrastrutture-critiche-e-sicurezza-nazionale-quando-una-vulnerabilita-fisica-diventa-vettore-dattacco/"
+  },
+  {
+    "id": "news-59ec6f2a",
+    "date": "2026-12-17",
+    "dateLabel": "Dec 17, 2026",
+    "category": "Tech",
+    "titleEN": "Sovranità digitale, Nalon: “Servono criteri misurabili nei bandi di gara”",
+    "titleIT": "Sovranità digitale, Nalon: “Servono criteri misurabili nei bandi di gara”",
+    "excerptEN": "Denis Nalon, Field Marketing & Communication Director di OVHcloud, spiega come conciliare controllo dei dati, qualità dei servizi e sostenibilità economica nell’adozione di cloud e AI. Per la PA è...",
+    "excerptIT": "[Tecnologia] Denis Nalon, Field Marketing & Communication Director di OVHcloud, spiega come conciliare controllo dei dati, qualità dei servizi e sostenibilità economica nell’adozione di cloud...",
+    "icon": "📡",
+    "link": "https://www.corrierecomunicazioni.it/digital-economy/sovranita-digitale-nalon-servono-criteri-misurabili-nei-bandi-di-gara/"
+  },
+  {
+    "id": "news-5812dfe5",
+    "date": "2026-12-17",
+    "dateLabel": "Dec 17, 2026",
+    "category": "Tech",
+    "titleEN": "Petullà: per monetizzare i servizi digitali serve un modello centrato sulle imprese",
+    "titleIT": "Petullà: per monetizzare i servizi digitali serve un modello centrato sulle imprese",
+    "excerptEN": "Il Managing Director EDGE e AT&I di NTT DATA analizza l’evoluzione degli operatori italiani alla luce delle esperienze di Telefónica, Docomo ed Etisalat. La sfida è portare su larga scala l’offerta...",
+    "excerptIT": "[Tecnologia] Il Managing Director EDGE e AT&I di NTT DATA analizza l’evoluzione degli operatori italiani alla luce delle esperienze di Telefónica, Docomo ed Etisalat. La sfida è portare su...",
+    "icon": "📡",
+    "link": "https://www.corrierecomunicazioni.it/telco/petulla-per-monetizzare-i-servizi-digitali-serve-un-modello-centrato-sulle-imprese/"
+  },
+  {
+    "id": "news-a66a0d38",
     "date": "2026-12-16",
     "dateLabel": "Dec 16, 2026",
     "category": "Security",
-    "titleEN": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
-    "titleIT": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
-    "excerptEN": "Threat actors are actively exploiting a now-patched, maximum-severity security flaw impacting the SAP NetWeaver AS ABAP and ABAP Platform, according to Onapsis. The vulnerability in question is...",
-    "excerptIT": "[Sicurezza] Threat actors are actively exploiting a now-patched, maximum-severity security flaw impacting the SAP NetWeaver AS ABAP and ABAP Platform, according to Onapsis. The vulnerability...",
+    "titleEN": "Insurance Sector's Cybersecurity Challenges Spiral Amid Spate of Attacks",
+    "titleIT": "Insurance Sector's Cybersecurity Challenges Spiral Amid Spate of Attacks",
+    "excerptEN": "Allstate, MetLife, and other insurers are valuable targets for AI-enabled attackers looking to steal vast amounts of sensitive data and exploit complex business interconnections.",
+    "excerptIT": "[Sicurezza] Allstate, MetLife, and other insurers are valuable targets for AI-enabled attackers looking to steal vast amounts of sensitive data and exploit complex business interconnections.",
     "icon": "🔐",
-    "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html"
+    "link": "https://www.darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks"
   },
   {
     "id": "news-11d896df",
@@ -114,78 +198,6 @@ const NEWS = [
     "link": "https://www.cybersecurity360.it/soluzioni-aziendali/llm-in-locale-come-installare-personalizzare-e-mettere-in-sicurezza-i-modelli-ai/"
   },
   {
-    "id": "news-db50b0c6",
-    "date": "2026-12-16",
-    "dateLabel": "Dec 16, 2026",
-    "category": "Security",
-    "titleEN": "Sovranità digitale, come rafforzare il controllo su dati e infrastrutture",
-    "titleIT": "Sovranità digitale, come rafforzare il controllo su dati e infrastrutture",
-    "excerptEN": "Cosa significa concretamente essere digitalmente sovrani? È sufficiente conservare i dati all'interno dei confini nazionali o europei, oppure occorre ripensare anche le architetture IT, i modelli di...",
-    "excerptIT": "[Sicurezza] Cosa significa concretamente essere digitalmente sovrani? È sufficiente conservare i dati all'interno dei confini nazionali o europei, oppure occorre ripensare anche le...",
-    "icon": "🔐",
-    "link": "https://www.cybersecurity360.it/soluzioni-aziendali/sovranita-digitale-come-rafforzare-il-controllo-su-dati-e-infrastrutture/"
-  },
-  {
-    "id": "news-13a63302",
-    "date": "2026-12-16",
-    "dateLabel": "Dec 16, 2026",
-    "category": "Security",
-    "titleEN": "Sicurezza aziendale: perché il rischio cyber è diventato una questione di tutti i giorni",
-    "titleIT": "Sicurezza aziendale: perché il rischio cyber è diventato una questione di tutti i giorni",
-    "excerptEN": "La sicurezza di un'azienda dipende anche da quella dei suoi fornitori e dalla capacità dei partner di supportarne le strategie di difesa. In uno scenario di crescente esposizione al rischio cyber, il...",
-    "excerptIT": "[Sicurezza] La sicurezza di un'azienda dipende anche da quella dei suoi fornitori e dalla capacità dei partner di supportarne le strategie di difesa. In uno scenario di crescente esposizione...",
-    "icon": "🔐",
-    "link": "https://www.cybersecurity360.it/soluzioni-aziendali/sicurezza-aziendale-perche-il-rischio-cyber-e-diventato-una-questione-di-tutti-i-giorni/"
-  },
-  {
-    "id": "news-71a12007",
-    "date": "2026-12-16",
-    "dateLabel": "Dec 16, 2026",
-    "category": "Security",
-    "titleEN": "L’illusione di Akira: arrestare i criminali non fermerà l’offensiva dell’AI",
-    "titleIT": "L’illusione di Akira: arrestare i criminali non fermerà l’offensiva dell’AI",
-    "excerptEN": "Esiste un'asimmetria strutturale tra i tempi della giustizia e la velocità del crimine algoritmico. Ecco cosa emerge dal blitz internazionale contro il ransomware Akira, coordinato da Berna ai...",
-    "excerptIT": "[Sicurezza] Esiste un'asimmetria strutturale tra i tempi della giustizia e la velocità del crimine algoritmico. Ecco cosa emerge dal blitz internazionale contro il ransomware Akira,...",
-    "icon": "🔐",
-    "link": "https://www.cybersecurity360.it/nuove-minacce/ransomware/lillusione-di-akira-arrestare-i-criminali-non-fermera-loffensiva-dellai/"
-  },
-  {
-    "id": "news-2492a1d6",
-    "date": "2026-12-16",
-    "dateLabel": "Dec 16, 2026",
-    "category": "Tech",
-    "titleEN": "Imprese elettrotecniche ed elettroniche: 8 su 10 interessate alle startup, ma solo il 10% ha collaborazioni concrete",
-    "titleIT": "Imprese elettrotecniche ed elettroniche: 8 su 10 interessate alle startup, ma solo il 10% ha collaborazioni concrete",
-    "excerptEN": "Secondo l’indagine di ANIE Confindustria, gli ostacoli organizzativi sono il principale freno all’Open Innovation. L’intelligenza artificiale è in cima alle priorità tecnologiche del settore...",
-    "excerptIT": "[Tecnologia] Secondo l’indagine di ANIE Confindustria, gli ostacoli organizzativi sono il principale freno all’Open Innovation. L’intelligenza artificiale è in cima alle priorità tecnologiche...",
-    "icon": "📡",
-    "link": "https://www.corrierecomunicazioni.it/digital-economy/imprese-elettrotecniche-ed-elettroniche-8-su-10-interessate-alle-startup-ma-solo-il-10-ha-collaborazioni-concrete/"
-  },
-  {
-    "id": "news-e194f827",
-    "date": "2026-12-16",
-    "dateLabel": "Dec 16, 2026",
-    "category": "Tech",
-    "titleEN": "Spazio, l’Italia investe 3,5 miliardi nell’ESA: ma quanto pesa nelle decisioni europee?",
-    "titleIT": "Spazio, l’Italia investe 3,5 miliardi nell’ESA: ma quanto pesa nelle decisioni europee?",
-    "excerptEN": "Quali ritorni industriali e tecnologici otterrà l'Italia dall'investimento nell’Agenzia spaziale europea? Dal trasporto umano nello spazio ai dossier Bromo e Iceye-Avio, il rischio è passare dal Made...",
-    "excerptIT": "[Tecnologia] Quali ritorni industriali e tecnologici otterrà l'Italia dall'investimento nell’Agenzia spaziale europea? Dal trasporto umano nello spazio ai dossier Bromo e Iceye-Avio, il...",
-    "icon": "📡",
-    "link": "https://www.corrierecomunicazioni.it/space-economy/spazio-litalia-investe-35-miliardi-nellesa-ma-quanto-pesa-nelle-decisioni-europee/"
-  },
-  {
-    "id": "news-d700cb61",
-    "date": "2026-12-16",
-    "dateLabel": "Dec 16, 2026",
-    "category": "Tech",
-    "titleEN": "Operatori di rete, ricavi enterprise a 427 miliardi di dollari entro il 2031",
-    "titleIT": "Operatori di rete, ricavi enterprise a 427 miliardi di dollari entro il 2031",
-    "excerptEN": "Il fatturato globale salirà del 54% rispetto ai 277 miliardi di partenza. A trainare la crescita saranno gli investimenti in intelligenza artificiale, cloud e cybersecurity, insieme alla diffusione...",
-    "excerptIT": "[Tecnologia] Il fatturato globale salirà del 54% rispetto ai 277 miliardi di partenza. A trainare la crescita saranno gli investimenti in intelligenza artificiale, cloud e cybersecurity,...",
-    "icon": "📡",
-    "link": "https://www.corrierecomunicazioni.it/telco/operatori-di-rete-ricavi-enterprise-a-427-miliardi-di-dollari-entro-il-2031/"
-  },
-  {
     "id": "news-cd63de32",
     "date": "2026-12-15",
     "dateLabel": "Dec 15, 2026",
@@ -222,18 +234,6 @@ const NEWS = [
     "link": "https://www.isaca.org/resources/news-and-trends/isaca-now-blog/2026/five-power-moves-for-cyber-leaders-to-control-shadow-identities"
   },
   {
-    "id": "news-69c7d6f2",
-    "date": "2026-12-14",
-    "dateLabel": "Dec 14, 2026",
-    "category": "Security",
-    "titleEN": "US Government Agencies Hit by AI-Driven NemesIIS Attacks",
-    "titleIT": "US Government Agencies Hit by AI-Driven NemesIIS Attacks",
-    "excerptEN": "The campaign, powered by the Artex penetration-testing framework, is one of several that have targeted the critical Microsoft vulnerability in recent days.",
-    "excerptIT": "[Sicurezza] The campaign, powered by the Artex penetration-testing framework, is one of several that have targeted the critical Microsoft vulnerability in recent days.",
-    "icon": "🔐",
-    "link": "https://www.darkreading.com/cyberattacks-data-breaches/us-government-agencies-hit-nemesiis-attacks"
-  },
-  {
     "id": "news-10013ee9",
     "date": "2026-12-11",
     "dateLabel": "Dec 11, 2026",
@@ -244,18 +244,6 @@ const NEWS = [
     "excerptIT": "[ISACA] What questions can auditors use to identify if the artificial intelligence they are working with is adequately risk managed and sufficiently sustainable in the long-run?",
     "icon": "🏛️",
     "link": "https://www.isaca.org/resources/news-and-trends/isaca-now-blog/2026/beyond-ai-governance-frameworks-28-questions-every-operational-auditor-should-ask"
-  },
-  {
-    "id": "news-e1c0ed37",
-    "date": "2026-12-11",
-    "dateLabel": "Dec 11, 2026",
-    "category": "Security",
-    "titleEN": "International Police Take Down Chaos Ransomware, Arrest 4",
-    "titleIT": "International Police Take Down Chaos Ransomware, Arrest 4",
-    "excerptEN": "It's the second takedown of the group in two years. This time, authorities seized less money but managed to apprehend a handful of members.",
-    "excerptIT": "[Sicurezza] It's the second takedown of the group in two years. This time, authorities seized less money but managed to apprehend a handful of members.",
-    "icon": "🔐",
-    "link": "https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4"
   },
   {
     "id": "news-9aa7ee94",
@@ -292,18 +280,6 @@ const NEWS = [
     "excerptIT": "[ISACA] At a time when AI governance is a critical area of focus for organizations, data lineage needs to become an enterprise capability centered on the data that matters most and...",
     "icon": "🏛️",
     "link": "https://www.isaca.org/resources/news-and-trends/isaca-now-blog/2026/data-lineage-a-deceptively-simple-pillar-of-ai-governance"
-  },
-  {
-    "id": "news-e1b984f0",
-    "date": "2026-12-07",
-    "dateLabel": "Dec 07, 2026",
-    "category": "Security",
-    "titleEN": "Privacy Violations in LLMs",
-    "titleIT": "Privacy Violations in LLMs",
-    "excerptEN": "Turns out LLMs regularly violate privacy : We sent nearly two million AI prompts containing unique, trackable secrets to AI providers, then watched where those secrets surfaced. What we found...",
-    "excerptIT": "[Sicurezza] Turns out LLMs regularly violate privacy : We sent nearly two million AI prompts containing unique, trackable secrets to AI providers, then watched where those secrets surfaced....",
-    "icon": "🔐",
-    "link": "https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html"
   },
   {
     "id": "news-f7a045ec",
