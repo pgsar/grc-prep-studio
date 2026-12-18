@@ -1,69 +1,153 @@
 // ============================================================
 //  news-data.js — GRC Prep Studio
-//  Aggiornato automaticamente il 2026-12-17 14:04 UTC
+//  Aggiornato automaticamente il 2026-12-18 13:43 UTC
 //  Script: update_news.py | GitHub Actions
 // ============================================================
 
 const NEWS = [
   {
-    "id": "news-8c58d45b",
-    "date": "2026-12-17",
-    "dateLabel": "Dec 17, 2026",
+    "id": "news-23678f9f",
+    "date": "2026-12-18",
+    "dateLabel": "Dec 18, 2026",
     "category": "Security",
-    "titleEN": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
-    "titleIT": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
-    "excerptEN": "Cybersecurity researchers have disclosed details of a WebRTC-based skimmer malware on eight sites by abusing the jsDelivr content delivery network (CDN). \"It serves malicious JavaScript from the...",
-    "excerptIT": "[Sicurezza] Cybersecurity researchers have disclosed details of a WebRTC-based skimmer malware on eight sites by abusing the jsDelivr content delivery network (CDN). \"It serves malicious...",
+    "titleEN": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
+    "titleIT": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
+    "excerptEN": "Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the...",
+    "excerptIT": "[Sicurezza] Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its...",
     "icon": "🔐",
-    "link": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html"
+    "link": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html"
   },
   {
-    "id": "news-09e29982",
-    "date": "2026-12-17",
-    "dateLabel": "Dec 17, 2026",
+    "id": "news-d24e4813",
+    "date": "2026-12-18",
+    "dateLabel": "Dec 18, 2026",
     "category": "Security",
-    "titleEN": "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027",
-    "titleIT": "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027",
-    "excerptEN": "AI systems are getting better at finding and exploiting software flaws, changing the cybersecurity world in ways I haven’t seen in thirty years in the industry. While this is a big area of concern,...",
-    "excerptIT": "[Sicurezza] AI systems are getting better at finding and exploiting software flaws, changing the cybersecurity world in ways I haven’t seen in thirty years in the industry. While this is a...",
+    "titleEN": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+    "titleIT": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+    "excerptEN": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG), and Drupal Core to its Known...",
+    "excerptIT": "[Sicurezza] The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG), and Drupal...",
     "icon": "🔐",
-    "link": "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html"
+    "link": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html"
   },
   {
-    "id": "news-5ef6f917",
-    "date": "2026-12-17",
-    "dateLabel": "Dec 17, 2026",
+    "id": "news-52f616ad",
+    "date": "2026-12-18",
+    "dateLabel": "Dec 18, 2026",
     "category": "Security",
-    "titleEN": "Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations",
-    "titleIT": "Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations",
-    "excerptEN": "Google has agreed to pay $1 billion to settle with the U.S. Federal Trade Commission (FTC) and allow parents and schools to use its online search engine without artificial intelligence (AI) mode. The...",
-    "excerptIT": "[Sicurezza] Google has agreed to pay $1 billion to settle with the U.S. Federal Trade Commission (FTC) and allow parents and schools to use its online search engine without artificial...",
+    "titleEN": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
+    "titleIT": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
+    "excerptEN": "Attackers have used two more flaws in the Acronis Backup plugin for cPanel & WHM in \"limited, targeted attacks,\" Acronis, the backup and data protection company, said this week. Both are...",
+    "excerptIT": "[Sicurezza] Attackers have used two more flaws in the Acronis Backup plugin for cPanel & WHM in \"limited, targeted attacks,\" Acronis, the backup and data protection company, said this week....",
     "icon": "🔐",
-    "link": "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html"
+    "link": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html"
   },
   {
-    "id": "news-5d141c5e",
-    "date": "2026-12-17",
-    "dateLabel": "Dec 17, 2026",
+    "id": "news-6483fd54",
+    "date": "2026-12-18",
+    "dateLabel": "Dec 18, 2026",
     "category": "Security",
-    "titleEN": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
-    "titleIT": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
-    "excerptEN": "Cybersecurity researchers have disclosed details of an espionage-motivated threat cluster called TA393 that mainly singles out government, investment, and energy organizations in the United Arab...",
-    "excerptIT": "[Sicurezza] Cybersecurity researchers have disclosed details of an espionage-motivated threat cluster called TA393 that mainly singles out government, investment, and energy organizations in...",
+    "titleEN": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+    "titleIT": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+    "excerptEN": "ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance. Tracked...",
+    "excerptIT": "[Sicurezza] ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an...",
     "icon": "🔐",
-    "link": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html"
+    "link": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html"
   },
   {
-    "id": "news-bc4f520f",
+    "id": "news-47888bac",
+    "date": "2026-12-18",
+    "dateLabel": "Dec 18, 2026",
+    "category": "Security",
+    "titleEN": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
+    "titleIT": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
+    "excerptEN": "SonicWall has released security fixes to address a critical vulnerability impacting SMA 1000 Series appliances that's believed to have witnessed exploitation attempts in the wild. The vulnerability,...",
+    "excerptIT": "[Sicurezza] SonicWall has released security fixes to address a critical vulnerability impacting SMA 1000 Series appliances that's believed to have witnessed exploitation attempts in the wild....",
+    "icon": "🔐",
+    "link": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html"
+  },
+  {
+    "id": "news-26440b55",
+    "date": "2026-12-18",
+    "dateLabel": "Dec 18, 2026",
+    "category": "Security",
+    "titleEN": "NIS2, il timoniere e il generale: che cosa significa governare la sicurezza",
+    "titleIT": "NIS2, il timoniere e il generale: che cosa significa governare la sicurezza",
+    "excerptEN": "Governance, metodo e responsabilità: dall’arte militare alle norme tecniche, dalla direttiva al consiglio di amministrazione. Ecco un percorso che, attraverso le parole, aiuta a mettere a fuoco ciò...",
+    "excerptIT": "[Sicurezza] Governance, metodo e responsabilità: dall’arte militare alle norme tecniche, dalla direttiva al consiglio di amministrazione. Ecco un percorso che, attraverso le parole, aiuta a...",
+    "icon": "🔐",
+    "link": "https://www.cybersecurity360.it/legal/nis2-il-timoniere-e-il-generale-che-cosa-significa-governare-la-sicurezza/"
+  },
+  {
+    "id": "news-9320cfc6",
+    "date": "2026-12-18",
+    "dateLabel": "Dec 18, 2026",
+    "category": "Security",
+    "titleEN": "Assunzioni nella sicurezza informatica: come valutare i CISO",
+    "titleIT": "Assunzioni nella sicurezza informatica: come valutare i CISO",
+    "excerptEN": "I vecchi criteri di selezione e gestione delle risorse stanno esponendo le imprese a gravi incidenti cyber: dalla scelta della leadership alla razionalizzazione degli strumenti fino al controllo...",
+    "excerptIT": "[Sicurezza] I vecchi criteri di selezione e gestione delle risorse stanno esponendo le imprese a gravi incidenti cyber: dalla scelta della leadership alla razionalizzazione degli strumenti...",
+    "icon": "🔐",
+    "link": "https://www.cybersecurity360.it/cultura-cyber/assunzioni-nella-sicurezza-informatica-come-valutare-i-ciso/"
+  },
+  {
+    "id": "news-bd64e5dd",
+    "date": "2026-12-18",
+    "dateLabel": "Dec 18, 2026",
+    "category": "Tech",
+    "titleEN": "Intelligenza artificiale, ora i clienti sono gli agenti: cosa cambia per le telco",
+    "titleIT": "Intelligenza artificiale, ora i clienti sono gli agenti: cosa cambia per le telco",
+    "excerptEN": "L'introduzione delle nuove funzionalità agentiche da parte di Meta e OpenAI ha già cominciato a rivoluzionare il rapporto tra persone e imprese. Gli operatori devono muoversi tempestivamente se non...",
+    "excerptIT": "[Tecnologia] L'introduzione delle nuove funzionalità agentiche da parte di Meta e OpenAI ha già cominciato a rivoluzionare il rapporto tra persone e imprese. Gli operatori devono muoversi...",
+    "icon": "📡",
+    "link": "https://www.corrierecomunicazioni.it/telco/intelligenza-artificiale-ora-i-clienti-sono-gli-agenti-cosa-cambia-per-le-telco/"
+  },
+  {
+    "id": "news-e8b7a991",
+    "date": "2026-12-18",
+    "dateLabel": "Dec 18, 2026",
+    "category": "Tech",
+    "titleEN": "AI, Miscione: “Per generare ritorni economici serve ripensare i processi aziendali”",
+    "titleIT": "AI, Miscione: “Per generare ritorni economici serve ripensare i processi aziendali”",
+    "excerptEN": "A Telco per l'Italia il Senior Manager, Account Cloud Engineer di Oracle spiega come la federazione delle fonti di dati, il monitoraggio dei modelli e la gestione delle autorizzazioni abilitino...",
+    "excerptIT": "[Tecnologia] A Telco per l'Italia il Senior Manager, Account Cloud Engineer di Oracle spiega come la federazione delle fonti di dati, il monitoraggio dei modelli e la gestione delle...",
+    "icon": "📡",
+    "link": "https://www.corrierecomunicazioni.it/telco/ai-miscione-per-generare-ritorni-economici-serve-ripensare-i-processi-aziendali/"
+  },
+  {
+    "id": "news-4868e62d",
+    "date": "2026-12-18",
+    "dateLabel": "Dec 18, 2026",
+    "category": "Tech",
+    "titleEN": "Data center, dalle intese nazionali alla regia territoriale",
+    "titleIT": "Data center, dalle intese nazionali alla regia territoriale",
+    "excerptEN": "Investimenti, autorizzazioni, territori ed energia non possono essere gestiti in ordine sparso: il settore ha bisogno di una governance chiara e multilivello L'articolo Data center, dalle intese...",
+    "excerptIT": "[Tecnologia] Investimenti, autorizzazioni, territori ed energia non possono essere gestiti in ordine sparso: il settore ha bisogno di una governance chiara e multilivello L'articolo Data...",
+    "icon": "📡",
+    "link": "https://www.corrierecomunicazioni.it/data-center/data-center-dalle-intese-nazionali-alla-regia-territoriale/"
+  },
+  {
+    "id": "news-5bcc5453",
     "date": "2026-12-17",
     "dateLabel": "Dec 17, 2026",
     "category": "Security",
-    "titleEN": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
-    "titleIT": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
-    "excerptEN": "Hackers broke into a U.S. Justice Department system used to send emergency alerts to federal personnel, according to security researchers and people familiar with the incident. Files copied from the...",
-    "excerptIT": "[Sicurezza] Hackers broke into a U.S. Justice Department system used to send emergency alerts to federal personnel, according to security researchers and people familiar with the incident....",
+    "titleEN": "Abbott Suffers 14M+ Data Breach & Class 1 Device Recall",
+    "titleIT": "Abbott Suffers 14M+ Data Breach & Class 1 Device Recall",
+    "excerptEN": "The healthcare giant is juggling cyber incidents across two separate divisions, which affect millions.",
+    "excerptIT": "[Sicurezza] The healthcare giant is juggling cyber incidents across two separate divisions, which affect millions.",
     "icon": "🔐",
-    "link": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html"
+    "link": "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall"
+  },
+  {
+    "id": "news-665fd1ab",
+    "date": "2026-12-17",
+    "dateLabel": "Dec 17, 2026",
+    "category": "Security",
+    "titleEN": "What We Missed: Chinese Code Found in Air Force's Platform One",
+    "titleIT": "What We Missed: Chinese Code Found in Air Force's Platform One",
+    "excerptEN": "In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, including a major breach at HashiCorp and a new warning from Microsoft regarding AI safety.",
+    "excerptIT": "[Sicurezza] In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, including a major breach at HashiCorp and a new warning from Microsoft regarding AI...",
+    "icon": "🔐",
+    "link": "https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one"
   },
   {
     "id": "news-4600f515",
@@ -76,6 +160,18 @@ const NEWS = [
     "excerptIT": "[Sicurezza] A mysterious threat group working on behalf of unknown clients is collecting data on Gulf region policies and investment strategies.",
     "icon": "🔐",
     "link": "https://www.darkreading.com/cyberattacks-data-breaches/uae-saudi-institutions-hackers-hire"
+  },
+  {
+    "id": "news-eba38d1e",
+    "date": "2026-12-17",
+    "dateLabel": "Dec 17, 2026",
+    "category": "Security",
+    "titleEN": "Vulnerabilità IIS2Bleed sotto attacco: a rischio le chiavi dei server Windows",
+    "titleIT": "Vulnerabilità IIS2Bleed sotto attacco: a rischio le chiavi dei server Windows",
+    "excerptEN": "Microsoft conferma lo sfruttamento di IIS2Bleed, la falla di Windows HTTP.sys che può esporre le chiavi ASP.NET e, in alcune configurazioni, consentire l'esecuzione di codice da remoto. Per le...",
+    "excerptIT": "[Sicurezza] Microsoft conferma lo sfruttamento di IIS2Bleed, la falla di Windows HTTP.sys che può esporre le chiavi ASP.NET e, in alcune configurazioni, consentire l'esecuzione di codice da...",
+    "icon": "🔐",
+    "link": "https://www.cybersecurity360.it/nuove-minacce/vulnerabilita-iis2bleed-sotto-attacco-a-rischio-le-chiavi-dei-server-windows/"
   },
   {
     "id": "news-4210a3ad",
@@ -100,42 +196,6 @@ const NEWS = [
     "excerptIT": "[Sicurezza] Siti legittimi, fornitori noti, falsi colloqui di lavoro: il phishing più insidioso viaggia su canali che i controlli considerano sicuri, come mostra l’ultimo avviso dell’FBI. Per...",
     "icon": "🔐",
     "link": "https://www.cybersecurity360.it/outlook/phishing-perche-i-filtri-non-vedono-gli-attacchi-dai-canali-fidati/"
-  },
-  {
-    "id": "news-d1583716",
-    "date": "2026-12-17",
-    "dateLabel": "Dec 17, 2026",
-    "category": "Security",
-    "titleEN": "Infrastrutture critiche e sicurezza nazionale: quando una vulnerabilità fisica diventa vettore d’attacco",
-    "titleIT": "Infrastrutture critiche e sicurezza nazionale: quando una vulnerabilità fisica diventa vettore d’attacco",
-    "excerptEN": "Data center per l'intelligenza artificiale, rischio cyber-fisico e sicurezza energetica di Stati e cittadini. Ecco cosa succede quando il cloud ha un cavo di alimentazione e cosa dice la ricerca...",
-    "excerptIT": "[Sicurezza] Data center per l'intelligenza artificiale, rischio cyber-fisico e sicurezza energetica di Stati e cittadini. Ecco cosa succede quando il cloud ha un cavo di alimentazione e cosa...",
-    "icon": "🔐",
-    "link": "https://www.cybersecurity360.it/cybersecurity-nazionale/infrastrutture-critiche-e-sicurezza-nazionale-quando-una-vulnerabilita-fisica-diventa-vettore-dattacco/"
-  },
-  {
-    "id": "news-59ec6f2a",
-    "date": "2026-12-17",
-    "dateLabel": "Dec 17, 2026",
-    "category": "Tech",
-    "titleEN": "Sovranità digitale, Nalon: “Servono criteri misurabili nei bandi di gara”",
-    "titleIT": "Sovranità digitale, Nalon: “Servono criteri misurabili nei bandi di gara”",
-    "excerptEN": "Denis Nalon, Field Marketing & Communication Director di OVHcloud, spiega come conciliare controllo dei dati, qualità dei servizi e sostenibilità economica nell’adozione di cloud e AI. Per la PA è...",
-    "excerptIT": "[Tecnologia] Denis Nalon, Field Marketing & Communication Director di OVHcloud, spiega come conciliare controllo dei dati, qualità dei servizi e sostenibilità economica nell’adozione di cloud...",
-    "icon": "📡",
-    "link": "https://www.corrierecomunicazioni.it/digital-economy/sovranita-digitale-nalon-servono-criteri-misurabili-nei-bandi-di-gara/"
-  },
-  {
-    "id": "news-5812dfe5",
-    "date": "2026-12-17",
-    "dateLabel": "Dec 17, 2026",
-    "category": "Tech",
-    "titleEN": "Petullà: per monetizzare i servizi digitali serve un modello centrato sulle imprese",
-    "titleIT": "Petullà: per monetizzare i servizi digitali serve un modello centrato sulle imprese",
-    "excerptEN": "Il Managing Director EDGE e AT&I di NTT DATA analizza l’evoluzione degli operatori italiani alla luce delle esperienze di Telefónica, Docomo ed Etisalat. La sfida è portare su larga scala l’offerta...",
-    "excerptIT": "[Tecnologia] Il Managing Director EDGE e AT&I di NTT DATA analizza l’evoluzione degli operatori italiani alla luce delle esperienze di Telefónica, Docomo ed Etisalat. La sfida è portare su...",
-    "icon": "📡",
-    "link": "https://www.corrierecomunicazioni.it/telco/petulla-per-monetizzare-i-servizi-digitali-serve-un-modello-centrato-sulle-imprese/"
   },
   {
     "id": "news-a66a0d38",
@@ -174,54 +234,6 @@ const NEWS = [
     "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/"
   },
   {
-    "id": "news-437db3aa",
-    "date": "2026-12-16",
-    "dateLabel": "Dec 16, 2026",
-    "category": "Security",
-    "titleEN": "Cyber security e AI: perché la responsabilità resta il vero nodo aziendale",
-    "titleIT": "Cyber security e AI: perché la responsabilità resta il vero nodo aziendale",
-    "excerptEN": "L’adozione rapida dell’intelligenza artificiale e la crescente complessità delle minacce informatiche espongono le aziende a un vuoto decisionale: senza definire chi risponde delle scelte operative,...",
-    "excerptIT": "[Sicurezza] L’adozione rapida dell’intelligenza artificiale e la crescente complessità delle minacce informatiche espongono le aziende a un vuoto decisionale: senza definire chi risponde...",
-    "icon": "🔐",
-    "link": "https://www.cybersecurity360.it/cultura-cyber/cyber-security-e-ai-perche-la-responsabilita-resta-il-vero-nodo-aziendale/"
-  },
-  {
-    "id": "news-c8462fa4",
-    "date": "2026-12-16",
-    "dateLabel": "Dec 16, 2026",
-    "category": "Security",
-    "titleEN": "LLM in locale: come installare, personalizzare e mettere in sicurezza i modelli AI",
-    "titleIT": "LLM in locale: come installare, personalizzare e mettere in sicurezza i modelli AI",
-    "excerptEN": "Eseguire un LLM in locale consente di ridurre l'esposizione dei dati aziendali e la dipendenza dai servizi cloud. Una guida pratica all'implementazione dell'AI on-premise: dalla scelta dell'hardware...",
-    "excerptIT": "[Sicurezza] Eseguire un LLM in locale consente di ridurre l'esposizione dei dati aziendali e la dipendenza dai servizi cloud. Una guida pratica all'implementazione dell'AI on-premise: dalla...",
-    "icon": "🔐",
-    "link": "https://www.cybersecurity360.it/soluzioni-aziendali/llm-in-locale-come-installare-personalizzare-e-mettere-in-sicurezza-i-modelli-ai/"
-  },
-  {
-    "id": "news-cd63de32",
-    "date": "2026-12-15",
-    "dateLabel": "Dec 15, 2026",
-    "category": "Security",
-    "titleEN": "Kryptos Logic's Ties to Intellexa Reveals Scope of Spyware Ecosystem",
-    "titleIT": "Kryptos Logic's Ties to Intellexa Reveals Scope of Spyware Ecosystem",
-    "excerptEN": "The cybersecurity firm that helped curb the WannaCry ransomware attacks was behind several dangerous spyware exploits like DarkSword, according to new research.",
-    "excerptIT": "[Sicurezza] The cybersecurity firm that helped curb the WannaCry ransomware attacks was behind several dangerous spyware exploits like DarkSword, according to new research.",
-    "icon": "🔐",
-    "link": "https://www.darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem"
-  },
-  {
-    "id": "news-6f0b3238",
-    "date": "2026-12-15",
-    "dateLabel": "Dec 15, 2026",
-    "category": "Security",
-    "titleEN": "Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain",
-    "titleIT": "Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain",
-    "excerptEN": "Attackers used an Artex-like offensive framework to revise and redistribute credential-stealing malware seven times in less than two hours, affecting hundreds of organizations.",
-    "excerptIT": "[Sicurezza] Attackers used an Artex-like offensive framework to revise and redistribute credential-stealing malware seven times in less than two hours, affecting hundreds of organizations.",
-    "icon": "🔐",
-    "link": "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain"
-  },
-  {
     "id": "news-e0d96b1f",
     "date": "2026-12-14",
     "dateLabel": "Dec 14, 2026",
@@ -256,18 +268,6 @@ const NEWS = [
     "excerptIT": "[Sicurezza] One of the worst aspects of cryptocurrency is the inability to undo transaction mistakes. This means that if a scammer convinces you to transfer money to them, you have no...",
     "icon": "🔐",
     "link": "https://www.schneier.com/blog/archives/2026/12/stealing-cryptocurrency-using-look-alike-addresses.html"
-  },
-  {
-    "id": "news-7c9b168a",
-    "date": "2026-12-08",
-    "dateLabel": "Dec 08, 2026",
-    "category": "Security",
-    "titleEN": "What Apple Knows About Its Users",
-    "titleIT": "What Apple Knows About Its Users",
-    "excerptEN": "Interesting : What if we told you that every Mac ships a pair of daemons whose only purpose in life is to build a graph about you and the people around you: who you are, whom you know, how those...",
-    "excerptIT": "[Sicurezza] Interesting : What if we told you that every Mac ships a pair of daemons whose only purpose in life is to build a graph about you and the people around you: who you are, whom you...",
-    "icon": "🔐",
-    "link": "https://www.schneier.com/blog/archives/2026/12/what-apple-knows-about-its-users.html"
   },
   {
     "id": "news-34587108",
@@ -328,17 +328,5 @@ const NEWS = [
     "excerptIT": "[Sicurezza] The chief technology officer and co-founder of ransomwarehelp.com, a six year old Florida business that claimed to use \"advanced cryptographic tools\" to restore data locked by...",
     "icon": "🔐",
     "link": "https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/"
-  },
-  {
-    "id": "news-f9f5bec9",
-    "date": "2026-11-18",
-    "dateLabel": "Nov 18, 2026",
-    "category": "Security",
-    "titleEN": "Attackers Used Optimizely to A/B Test Malware on Top Websites",
-    "titleIT": "Attackers Used Optimizely to A/B Test Malware on Top Websites",
-    "excerptEN": "At least 178 top web destinations unwittingly served a variety of malware exploits against visitors over the past 24 hours thanks to a security vulnerability involving Optimizely, a company that...",
-    "excerptIT": "[Sicurezza] At least 178 top web destinations unwittingly served a variety of malware exploits against visitors over the past 24 hours thanks to a security vulnerability involving Optimizely,...",
-    "icon": "🔐",
-    "link": "https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/"
   }
 ];
