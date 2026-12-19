@@ -1,10 +1,70 @@
 // ============================================================
 //  news-data.js — GRC Prep Studio
-//  Aggiornato automaticamente il 2026-12-18 13:43 UTC
+//  Aggiornato automaticamente il 2026-12-19 13:01 UTC
 //  Script: update_news.py | GitHub Actions
 // ============================================================
 
 const NEWS = [
+  {
+    "id": "news-9a13517a",
+    "date": "2026-12-19",
+    "dateLabel": "Dec 19, 2026",
+    "category": "Security",
+    "titleEN": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
+    "titleIT": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
+    "excerptEN": "Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram....",
+    "excerptIT": "[Sicurezza] Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with...",
+    "icon": "🔐",
+    "link": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html"
+  },
+  {
+    "id": "news-4bf409ee",
+    "date": "2026-12-19",
+    "dateLabel": "Dec 19, 2026",
+    "category": "Security",
+    "titleEN": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+    "titleIT": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+    "excerptEN": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager...",
+    "excerptIT": "[Sicurezza] The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel...",
+    "icon": "🔐",
+    "link": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html"
+  },
+  {
+    "id": "news-d4f119a8",
+    "date": "2026-12-18",
+    "dateLabel": "Dec 18, 2026",
+    "category": "ISACA",
+    "titleEN": "Infrastructure as Code: The Missing Link Between Cloud Speed and Cloud Governance",
+    "titleIT": "Infrastructure as Code: The Missing Link Between Cloud Speed and Cloud Governance",
+    "excerptEN": "Learn how Infrastructure as Code (IaC) helps organizations balance cloud speed with strong governance, reducing risk while supporting innovation and efficient deployment.",
+    "excerptIT": "[ISACA] Learn how Infrastructure as Code (IaC) helps organizations balance cloud speed with strong governance, reducing risk while supporting innovation and efficient deployment.",
+    "icon": "🏛️",
+    "link": "https://www.isaca.org/resources/news-and-trends/isaca-now-blog/2026/infrastructure-as-code-the-missing-link-between-cloud-speed-and-cloud-governance"
+  },
+  {
+    "id": "news-1a4fb122",
+    "date": "2026-12-18",
+    "dateLabel": "Dec 18, 2026",
+    "category": "Security",
+    "titleEN": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+    "titleIT": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+    "excerptEN": "ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based backdoor called...",
+    "excerptIT": "[Sicurezza] ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based...",
+    "icon": "🔐",
+    "link": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html"
+  },
+  {
+    "id": "news-52aa6708",
+    "date": "2026-12-18",
+    "dateLabel": "Dec 18, 2026",
+    "category": "Security",
+    "titleEN": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+    "titleIT": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+    "excerptEN": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening...",
+    "excerptIT": "[Sicurezza] Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released...",
+    "icon": "🔐",
+    "link": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html"
+  },
   {
     "id": "news-23678f9f",
     "date": "2026-12-18",
@@ -18,52 +78,64 @@ const NEWS = [
     "link": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html"
   },
   {
-    "id": "news-d24e4813",
+    "id": "news-e4acd1c4",
     "date": "2026-12-18",
     "dateLabel": "Dec 18, 2026",
     "category": "Security",
-    "titleEN": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
-    "titleIT": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
-    "excerptEN": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG), and Drupal Core to its Known...",
-    "excerptIT": "[Sicurezza] The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG), and Drupal...",
+    "titleEN": "Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack",
+    "titleIT": "Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack",
+    "excerptEN": "Organizations need to patch or replace their edge devices quickly to protect against exploitation of the bugs, now listed in CISA's Known Exploited Vulnerabilities catalog.",
+    "excerptIT": "[Sicurezza] Organizations need to patch or replace their edge devices quickly to protect against exploitation of the bugs, now listed in CISA's Known Exploited Vulnerabilities catalog.",
     "icon": "🔐",
-    "link": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html"
+    "link": "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack"
   },
   {
-    "id": "news-52f616ad",
+    "id": "news-597d2402",
     "date": "2026-12-18",
     "dateLabel": "Dec 18, 2026",
     "category": "Security",
-    "titleEN": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
-    "titleIT": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
-    "excerptEN": "Attackers have used two more flaws in the Acronis Backup plugin for cPanel & WHM in \"limited, targeted attacks,\" Acronis, the backup and data protection company, said this week. Both are...",
-    "excerptIT": "[Sicurezza] Attackers have used two more flaws in the Acronis Backup plugin for cPanel & WHM in \"limited, targeted attacks,\" Acronis, the backup and data protection company, said this week....",
+    "titleEN": "Amid Increasing Attacks, Small Businesses Need More Government Support",
+    "titleIT": "Amid Increasing Attacks, Small Businesses Need More Government Support",
+    "excerptEN": "The G7 Working Group on Cybersecurity says attacks on small and midsize enterprises (SMEs) put supply chains and the great economy at risk.",
+    "excerptIT": "[Sicurezza] The G7 Working Group on Cybersecurity says attacks on small and midsize enterprises (SMEs) put supply chains and the great economy at risk.",
     "icon": "🔐",
-    "link": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html"
+    "link": "https://www.darkreading.com/cybersecurity-operations/increasing-attacks-small-businesses-government-support"
   },
   {
-    "id": "news-6483fd54",
+    "id": "news-2ff1ec67",
     "date": "2026-12-18",
     "dateLabel": "Dec 18, 2026",
     "category": "Security",
-    "titleEN": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
-    "titleIT": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
-    "excerptEN": "ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance. Tracked...",
-    "excerptIT": "[Sicurezza] ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an...",
+    "titleEN": "Da N-Day a N-hour, le zero-day alla velocità dell’AI: come cambia la difesa delle infrastrutture critiche",
+    "titleIT": "Da N-Day a N-hour, le zero-day alla velocità dell’AI: come cambia la difesa delle infrastrutture critiche",
+    "excerptEN": "La scoperta delle vulnerabilità si muove ormai alla velocità del software, mentre la risposta continua a muoversi alla velocità delle organizzazioni. Una patch Windows impiega 7 giorni per...",
+    "excerptIT": "[Sicurezza] La scoperta delle vulnerabilità si muove ormai alla velocità del software, mentre la risposta continua a muoversi alla velocità delle organizzazioni. Una patch Windows impiega 7...",
     "icon": "🔐",
-    "link": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html"
+    "link": "https://www.cybersecurity360.it/nuove-minacce/da-n-day-a-n-hour-le-zero-day-alla-velocita-dellai/"
   },
   {
-    "id": "news-47888bac",
+    "id": "news-2e6609d4",
     "date": "2026-12-18",
     "dateLabel": "Dec 18, 2026",
     "category": "Security",
-    "titleEN": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
-    "titleIT": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
-    "excerptEN": "SonicWall has released security fixes to address a critical vulnerability impacting SMA 1000 Series appliances that's believed to have witnessed exploitation attempts in the wild. The vulnerability,...",
-    "excerptIT": "[Sicurezza] SonicWall has released security fixes to address a critical vulnerability impacting SMA 1000 Series appliances that's believed to have witnessed exploitation attempts in the wild....",
+    "titleEN": "Booking.com, incidente di sicurezza: a rischio dati identità e come proteggersi",
+    "titleIT": "Booking.com, incidente di sicurezza: a rischio dati identità e come proteggersi",
+    "excerptEN": "Secondo il sito di viaggi, soggetti terzi non autorizzati potrebbero aver ottenuto l'accesso a informazioni personali sensibili inviati dagli utenti a Booking.com in fase di verifica dell'identità....",
+    "excerptIT": "[Sicurezza] Secondo il sito di viaggi, soggetti terzi non autorizzati potrebbero aver ottenuto l'accesso a informazioni personali sensibili inviati dagli utenti a Booking.com in fase di...",
     "icon": "🔐",
-    "link": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html"
+    "link": "https://www.cybersecurity360.it/nuove-minacce/booking-com-incidente-di-sicurezza-a-rischio-dati-identita-e-come-proteggersi/"
+  },
+  {
+    "id": "news-82ac78c8",
+    "date": "2026-12-18",
+    "dateLabel": "Dec 18, 2026",
+    "category": "Security",
+    "titleEN": "Cyber Resilience Act: gli orientamenti UE e la sicurezza verificabile dei prodotti",
+    "titleIT": "Cyber Resilience Act: gli orientamenti UE e la sicurezza verificabile dei prodotti",
+    "excerptEN": "Gli orientamenti UE sul Cyber Resilience Act chiariscono perimetro, cloud, open source, modifiche sostanziali, assistenza e notifiche. Con i primi standard e le FAQ sulla conformità, le imprese...",
+    "excerptIT": "[Sicurezza] Gli orientamenti UE sul Cyber Resilience Act chiariscono perimetro, cloud, open source, modifiche sostanziali, assistenza e notifiche. Con i primi standard e le FAQ sulla...",
+    "icon": "🔐",
+    "link": "https://www.cybersecurity360.it/legal/cyber-resilience-act-gli-orientamenti-ue-e-la-sicurezza-verificabile-dei-prodotti/"
   },
   {
     "id": "news-26440b55",
@@ -88,6 +160,30 @@ const NEWS = [
     "excerptIT": "[Sicurezza] I vecchi criteri di selezione e gestione delle risorse stanno esponendo le imprese a gravi incidenti cyber: dalla scelta della leadership alla razionalizzazione degli strumenti...",
     "icon": "🔐",
     "link": "https://www.cybersecurity360.it/cultura-cyber/assunzioni-nella-sicurezza-informatica-come-valutare-i-ciso/"
+  },
+  {
+    "id": "news-3e61f9eb",
+    "date": "2026-12-18",
+    "dateLabel": "Dec 18, 2026",
+    "category": "Tech",
+    "titleEN": "Anitec-Assinform, 22 nuovi ingressi: più forte la rappresentanza dell’industria digitale",
+    "titleIT": "Anitec-Assinform, 22 nuovi ingressi: più forte la rappresentanza dell’industria digitale",
+    "excerptEN": "L’associazione di Confindustria supera quota 700 aziende, ampliando le competenze dall’AI alla cybersecurity, fino all’e-commerce e alla ricerca applicata. Il presidente Dal Checco: “Pronti a...",
+    "excerptIT": "[Tecnologia] L’associazione di Confindustria supera quota 700 aziende, ampliando le competenze dall’AI alla cybersecurity, fino all’e-commerce e alla ricerca applicata. Il presidente Dal...",
+    "icon": "📡",
+    "link": "https://www.corrierecomunicazioni.it/digital-economy/anitec-assinform-22-nuovi-ingressi-piu-forte-la-rappresentanza-dellindustria-digitale/"
+  },
+  {
+    "id": "news-d2ee401b",
+    "date": "2026-12-18",
+    "dateLabel": "Dec 18, 2026",
+    "category": "Tech",
+    "titleEN": "Tim: 500 milioni dalla BEI per 5G, cloud e data center",
+    "titleIT": "Tim: 500 milioni dalla BEI per 5G, cloud e data center",
+    "excerptEN": "Il piano punta a raggiungere il 95% della popolazione italiana con la rete mobile. Previsto il potenziamento di quattro strutture nelle aree di Torino e Milano, mentre circa un quarto degli...",
+    "excerptIT": "[Tecnologia] Il piano punta a raggiungere il 95% della popolazione italiana con la rete mobile. Previsto il potenziamento di quattro strutture nelle aree di Torino e Milano, mentre circa un...",
+    "icon": "📡",
+    "link": "https://www.corrierecomunicazioni.it/telco/tim-500-milioni-dalla-bei-per-5g-cloud-e-data-center/"
   },
   {
     "id": "news-bd64e5dd",
@@ -160,66 +256,6 @@ const NEWS = [
     "excerptIT": "[Sicurezza] A mysterious threat group working on behalf of unknown clients is collecting data on Gulf region policies and investment strategies.",
     "icon": "🔐",
     "link": "https://www.darkreading.com/cyberattacks-data-breaches/uae-saudi-institutions-hackers-hire"
-  },
-  {
-    "id": "news-eba38d1e",
-    "date": "2026-12-17",
-    "dateLabel": "Dec 17, 2026",
-    "category": "Security",
-    "titleEN": "Vulnerabilità IIS2Bleed sotto attacco: a rischio le chiavi dei server Windows",
-    "titleIT": "Vulnerabilità IIS2Bleed sotto attacco: a rischio le chiavi dei server Windows",
-    "excerptEN": "Microsoft conferma lo sfruttamento di IIS2Bleed, la falla di Windows HTTP.sys che può esporre le chiavi ASP.NET e, in alcune configurazioni, consentire l'esecuzione di codice da remoto. Per le...",
-    "excerptIT": "[Sicurezza] Microsoft conferma lo sfruttamento di IIS2Bleed, la falla di Windows HTTP.sys che può esporre le chiavi ASP.NET e, in alcune configurazioni, consentire l'esecuzione di codice da...",
-    "icon": "🔐",
-    "link": "https://www.cybersecurity360.it/nuove-minacce/vulnerabilita-iis2bleed-sotto-attacco-a-rischio-le-chiavi-dei-server-windows/"
-  },
-  {
-    "id": "news-4210a3ad",
-    "date": "2026-12-17",
-    "dateLabel": "Dec 17, 2026",
-    "category": "Security",
-    "titleEN": "Automazione con l’AI e un nuovo worm: NemesIIS non si ferma",
-    "titleIT": "Automazione con l’AI e un nuovo worm: NemesIIS non si ferma",
-    "excerptEN": "Gli attacchi che sfruttano la vulnerabilità di Microsoft IIS e ASP.NET proseguono ininterrottamente e il loro impatto dimostra tutti i problemi a livello di security con l’intelligenza artificiale...",
-    "excerptIT": "[Sicurezza] Gli attacchi che sfruttano la vulnerabilità di Microsoft IIS e ASP.NET proseguono ininterrottamente e il loro impatto dimostra tutti i problemi a livello di security con...",
-    "icon": "🔐",
-    "link": "https://www.cybersecurity360.it/nuove-minacce/automazione-con-lai-e-un-nuovo-worm-nemesiis-non-si-ferma/"
-  },
-  {
-    "id": "news-0566067c",
-    "date": "2026-12-17",
-    "dateLabel": "Dec 17, 2026",
-    "category": "Security",
-    "titleEN": "Phishing, perché i filtri non vedono gli attacchi dai canali fidati",
-    "titleIT": "Phishing, perché i filtri non vedono gli attacchi dai canali fidati",
-    "excerptEN": "Siti legittimi, fornitori noti, falsi colloqui di lavoro: il phishing più insidioso viaggia su canali che i controlli considerano sicuri, come mostra l’ultimo avviso dell’FBI. Per le aziende la...",
-    "excerptIT": "[Sicurezza] Siti legittimi, fornitori noti, falsi colloqui di lavoro: il phishing più insidioso viaggia su canali che i controlli considerano sicuri, come mostra l’ultimo avviso dell’FBI. Per...",
-    "icon": "🔐",
-    "link": "https://www.cybersecurity360.it/outlook/phishing-perche-i-filtri-non-vedono-gli-attacchi-dai-canali-fidati/"
-  },
-  {
-    "id": "news-a66a0d38",
-    "date": "2026-12-16",
-    "dateLabel": "Dec 16, 2026",
-    "category": "Security",
-    "titleEN": "Insurance Sector's Cybersecurity Challenges Spiral Amid Spate of Attacks",
-    "titleIT": "Insurance Sector's Cybersecurity Challenges Spiral Amid Spate of Attacks",
-    "excerptEN": "Allstate, MetLife, and other insurers are valuable targets for AI-enabled attackers looking to steal vast amounts of sensitive data and exploit complex business interconnections.",
-    "excerptIT": "[Sicurezza] Allstate, MetLife, and other insurers are valuable targets for AI-enabled attackers looking to steal vast amounts of sensitive data and exploit complex business interconnections.",
-    "icon": "🔐",
-    "link": "https://www.darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks"
-  },
-  {
-    "id": "news-11d896df",
-    "date": "2026-12-16",
-    "dateLabel": "Dec 16, 2026",
-    "category": "Security",
-    "titleEN": "Privacy Is Hard. NIST Updates Framework to Make It Easier",
-    "titleIT": "Privacy Is Hard. NIST Updates Framework to Make It Easier",
-    "excerptEN": "Rapid adoption of artificial intelligence (AI) has introduced data privacy risks that many organizations are still unprepared to handle.",
-    "excerptIT": "[Sicurezza] Rapid adoption of artificial intelligence (AI) has introduced data privacy risks that many organizations are still unprepared to handle.",
-    "icon": "🔐",
-    "link": "https://www.darkreading.com/data-privacy/privacy-hard-nist-update-framework-help"
   },
   {
     "id": "news-c049e4da",
@@ -304,18 +340,6 @@ const NEWS = [
     "excerptIT": "[ISACA] ISACA’s Certified Cybersecurity Specialist™️ (CCS) is a credential designed for early-career cybersecurity professionals and IT staff transitioning into the growing cybersecurity...",
     "icon": "🏛️",
     "link": "https://www.isaca.org/resources/news-and-trends/isaca-now-blog/2026/understanding-the-certified-cybersecurity-specialist-ccs-answers-to-frequently-asked-questions"
-  },
-  {
-    "id": "news-f4a20bcc",
-    "date": "2026-11-25",
-    "dateLabel": "Nov 25, 2026",
-    "category": "ISACA",
-    "titleEN": "How to Close the Decision Accountability Gap in IT Governance",
-    "titleIT": "How to Close the Decision Accountability Gap in IT Governance",
-    "excerptEN": "Digital trust is therefore not built simply by collecting more risk data. It is strengthened when organizations can demonstrate what was decided, who was accountable, why the decision was made and...",
-    "excerptIT": "[ISACA] Digital trust is therefore not built simply by collecting more risk data. It is strengthened when organizations can demonstrate what was decided, who was accountable, why the...",
-    "icon": "🏛️",
-    "link": "https://www.isaca.org/resources/news-and-trends/isaca-now-blog/2026/how-to-close-the-decision-accountability-gap-in-it-governance"
   },
   {
     "id": "news-5939c80e",
