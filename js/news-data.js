@@ -1,6 +1,6 @@
 // ============================================================
 //  news-data.js — GRC Prep Studio
-//  Aggiornato automaticamente il 2026-12-19 13:01 UTC
+//  Aggiornato automaticamente il 2026-12-20 13:07 UTC
 //  Script: update_news.py | GitHub Actions
 // ============================================================
 
