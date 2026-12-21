@@ -1,10 +1,190 @@
 // ============================================================
 //  news-data.js — GRC Prep Studio
-//  Aggiornato automaticamente il 2026-12-20 13:07 UTC
+//  Aggiornato automaticamente il 2026-12-21 16:44 UTC
 //  Script: update_news.py | GitHub Actions
 // ============================================================
 
 const NEWS = [
+  {
+    "id": "news-93e72495",
+    "date": "2026-12-21",
+    "dateLabel": "Dec 21, 2026",
+    "category": "ISACA",
+    "titleEN": "When a Clean Access Review Means Nothing",
+    "titleIT": "When a Clean Access Review Means Nothing",
+    "excerptEN": "Explore key questions that should be asked and understood by audit professionals for more meaningful access reviews.",
+    "excerptIT": "[ISACA] Explore key questions that should be asked and understood by audit professionals for more meaningful access reviews.",
+    "icon": "🏛️",
+    "link": "https://www.isaca.org/resources/news-and-trends/isaca-now-blog/2026/when-a-clean-access-review-means-nothing"
+  },
+  {
+    "id": "news-8498efda",
+    "date": "2026-12-21",
+    "dateLabel": "Dec 21, 2026",
+    "category": "Security",
+    "titleEN": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+    "titleIT": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+    "excerptEN": "Somewhere in an old database, a security bug survived for 24 years. That's a long time for something nobody wants to find. And now that it's public, people are already poking at it. The newer stuff...",
+    "excerptIT": "[Sicurezza] Somewhere in an old database, a security bug survived for 24 years. That's a long time for something nobody wants to find. And now that it's public, people are already poking at...",
+    "icon": "🔐",
+    "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
+  },
+  {
+    "id": "news-69b90359",
+    "date": "2026-12-21",
+    "dateLabel": "Dec 21, 2026",
+    "category": "Security",
+    "titleEN": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
+    "titleIT": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
+    "excerptEN": "Cybersecurity researchers have disclosed details of two different mobile malware families that are distributed through a fraudulent online investment platform named AuroraEx. The threat leads to the...",
+    "excerptIT": "[Sicurezza] Cybersecurity researchers have disclosed details of two different mobile malware families that are distributed through a fraudulent online investment platform named AuroraEx. The...",
+    "icon": "🔐",
+    "link": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html"
+  },
+  {
+    "id": "news-c0a72dae",
+    "date": "2026-12-21",
+    "dateLabel": "Dec 21, 2026",
+    "category": "Security",
+    "titleEN": "Your Post-Quantum Migration Needs Five Deadlines",
+    "titleIT": "Your Post-Quantum Migration Needs Five Deadlines",
+    "excerptEN": "Your post-quantum deadline is not 2030. NIST says it will set an earlier date, and Chrome has already set one for March 15, 2027. Both moves followed a week of AI-driven cryptography news. On Nov....",
+    "excerptIT": "[Sicurezza] Your post-quantum deadline is not 2030. NIST says it will set an earlier date, and Chrome has already set one for March 15, 2027. Both moves followed a week of AI-driven...",
+    "icon": "🔐",
+    "link": "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html"
+  },
+  {
+    "id": "news-07e504ca",
+    "date": "2026-12-21",
+    "dateLabel": "Dec 21, 2026",
+    "category": "Security",
+    "titleEN": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
+    "titleIT": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
+    "excerptEN": "The U.S. Federal Bureau of Investigation (FBI) is warning of a malicious social engineering campaign orchestrated by the North Korea-linked TraderTraitor (aka Jade Sleet, Slow Pisces, and UNC4899)...",
+    "excerptIT": "[Sicurezza] The U.S. Federal Bureau of Investigation (FBI) is warning of a malicious social engineering campaign orchestrated by the North Korea-linked TraderTraitor (aka Jade Sleet, Slow...",
+    "icon": "🔐",
+    "link": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html"
+  },
+  {
+    "id": "news-6de7e085",
+    "date": "2026-12-21",
+    "dateLabel": "Dec 21, 2026",
+    "category": "Security",
+    "titleEN": "How SelectQuote Turned Compliance Into Better Access Control",
+    "titleIT": "How SelectQuote Turned Compliance Into Better Access Control",
+    "excerptEN": "Four years after setting out to improve SOX compliance, the $1.6 billion insurance marketplace has realized broader security and operational benefits.",
+    "excerptIT": "[Sicurezza] Four years after setting out to improve SOX compliance, the $1.6 billion insurance marketplace has realized broader security and operational benefits.",
+    "icon": "🔐",
+    "link": "https://www.darkreading.com/identity-access-management-security/how-selectquote-turned-compliance-better-access-control"
+  },
+  {
+    "id": "news-2e74713f",
+    "date": "2026-12-21",
+    "dateLabel": "Dec 21, 2026",
+    "category": "Security",
+    "titleEN": "America's Cybersecurity Wake-Up Call",
+    "titleIT": "America's Cybersecurity Wake-Up Call",
+    "excerptEN": "How the US cybersecurity community can put its expertise and know-how behind solutions to today's mounting risk.",
+    "excerptIT": "[Sicurezza] How the US cybersecurity community can put its expertise and know-how behind solutions to today's mounting risk.",
+    "icon": "🔐",
+    "link": "https://www.darkreading.com/cyber-risk/america-cybersecurity-wake-up-call"
+  },
+  {
+    "id": "news-60958e77",
+    "date": "2026-12-21",
+    "dateLabel": "Dec 21, 2026",
+    "category": "Security",
+    "titleEN": "Theresa Lanowitz on AI-driven offensive security and cyber resilience",
+    "titleIT": "Theresa Lanowitz on AI-driven offensive security and cyber resilience",
+    "excerptEN": "Theresa Lanowitz of Omdia explains how AI accelerates vulnerability exploitation, why traditional pen testing falls short and how continuous, outcome-driven security builds true cyber resilience.",
+    "excerptIT": "[Sicurezza] Theresa Lanowitz of Omdia explains how AI accelerates vulnerability exploitation, why traditional pen testing falls short and how continuous, outcome-driven security builds true...",
+    "icon": "🔐",
+    "link": "https://www.darkreading.com/cybersecurity-operations/theresa-lanowitz-on-ai-driven-offensive-security-and-cyber-resilience"
+  },
+  {
+    "id": "news-7cdd70d8",
+    "date": "2026-12-21",
+    "dateLabel": "Dec 21, 2026",
+    "category": "Security",
+    "titleEN": "Rik Turner on AI's double-edged impact on cybersecurity and 2027 risks",
+    "titleIT": "Rik Turner on AI's double-edged impact on cybersecurity and 2027 risks",
+    "excerptEN": "Rik Turner, Chief Analyst at Omdia, examines AI's dual role as both a cybersecurity force multiplier and threat, plus digital sovereignty and quantum risks CISOs must prepare for in 2027.",
+    "excerptIT": "[Sicurezza] Rik Turner, Chief Analyst at Omdia, examines AI's dual role as both a cybersecurity force multiplier and threat, plus digital sovereignty and quantum risks CISOs must prepare for...",
+    "icon": "🔐",
+    "link": "https://www.darkreading.com/cybersecurity-operations/rik-turner-on-ai-s-double-edged-impact-on-cybersecurity-and-2027-risks"
+  },
+  {
+    "id": "news-765ae95a",
+    "date": "2026-12-21",
+    "dateLabel": "Dec 21, 2026",
+    "category": "Security",
+    "titleEN": "Perché il SOC agentico ha ancora bisogno di esperti umani e domande critiche",
+    "titleIT": "Perché il SOC agentico ha ancora bisogno di esperti umani e domande critiche",
+    "excerptEN": "L'intelligenza artificiale sta ridisegnando la difesa informatica e la gestione degli allarmi attraverso il modello del SOC agentico, dove sciami di agenti autonomi affiancano gli esperti umani senza...",
+    "excerptIT": "[Sicurezza] L'intelligenza artificiale sta ridisegnando la difesa informatica e la gestione degli allarmi attraverso il modello del SOC agentico, dove sciami di agenti autonomi affiancano gli...",
+    "icon": "🔐",
+    "link": "https://www.cybersecurity360.it/cultura-cyber/perche-il-soc-agentico-ha-ancora-bisogno-di-esperti-umani-e-domande-critiche/"
+  },
+  {
+    "id": "news-98bf1bfe",
+    "date": "2026-12-21",
+    "dateLabel": "Dec 21, 2026",
+    "category": "Security",
+    "titleEN": "Manovra 2027, incentivi alla cybersecurity ma tagli ai fondi strategici",
+    "titleIT": "Manovra 2027, incentivi alla cybersecurity ma tagli ai fondi strategici",
+    "excerptEN": "La manovra 2027 prevede 60 milioni per incentivi alla cybersecurity e all'AI nelle pmi: 20 dagli ultimi fondi del credito per la microelettronica nel 2027. Altri 38 andrebbero al design nel 2028. Per...",
+    "excerptIT": "[Sicurezza] La manovra 2027 prevede 60 milioni per incentivi alla cybersecurity e all'AI nelle pmi: 20 dagli ultimi fondi del credito per la microelettronica nel 2027. Altri 38 andrebbero al...",
+    "icon": "🔐",
+    "link": "https://www.cybersecurity360.it/cybersecurity-nazionale/manovra-2027-incentivi-alla-cybersecurity-ma-tagli-ai-fondi-strategici/"
+  },
+  {
+    "id": "news-0cc7df0c",
+    "date": "2026-12-21",
+    "dateLabel": "Dec 21, 2026",
+    "category": "Security",
+    "titleEN": "False app di Meta Muse nell’App Store: a rischio gli account Facebook",
+    "titleIT": "False app di Meta Muse nell’App Store: a rischio gli account Facebook",
+    "excerptEN": "Quattro false app di Meta Muse e degli strumenti pubblicitari erano progettate per sottrarre le sessioni Facebook anche con autenticazione a due fattori; una quinta imitava il marchio senza furto...",
+    "excerptIT": "[Sicurezza] Quattro false app di Meta Muse e degli strumenti pubblicitari erano progettate per sottrarre le sessioni Facebook anche con autenticazione a due fattori; una quinta imitava il...",
+    "icon": "🔐",
+    "link": "https://www.cybersecurity360.it/nuove-minacce/false-app-di-meta-muse-nellapp-store-a-rischio-gli-account-facebook/"
+  },
+  {
+    "id": "news-37a3fd74",
+    "date": "2026-12-21",
+    "dateLabel": "Dec 21, 2026",
+    "category": "Security",
+    "titleEN": "Sistemi IoT e OT: infrastrutture critiche europee sempre più esposte a cyber attacchi",
+    "titleIT": "Sistemi IoT e OT: infrastrutture critiche europee sempre più esposte a cyber attacchi",
+    "excerptEN": "Secondo una nuova ricercam, i sistemi IoT e OT risultano esposti alle minacce informatiche. Intanto l'intelligenza artificiale accelera le capacità offensive. Ecco una panoramica dello scenario delle...",
+    "excerptIT": "[Sicurezza] Secondo una nuova ricercam, i sistemi IoT e OT risultano esposti alle minacce informatiche. Intanto l'intelligenza artificiale accelera le capacità offensive. Ecco una panoramica...",
+    "icon": "🔐",
+    "link": "https://www.cybersecurity360.it/nuove-minacce/sistemi-iot-e-ot-infrastrutture-critiche-europee-sempre-piu-esposte-a-cyber-attacchi/"
+  },
+  {
+    "id": "news-ad9d042a",
+    "date": "2026-12-21",
+    "dateLabel": "Dec 21, 2026",
+    "category": "Security",
+    "titleEN": "Cyber Solidarity Act, la risposta agli attacchi informatici diventa una responsabilità condivisa",
+    "titleIT": "Cyber Solidarity Act, la risposta agli attacchi informatici diventa una responsabilità condivisa",
+    "excerptEN": "Lo schema di decreto italiano sul Cyber Solidarity Act rafforza il ruolo di ACN, prevede una rete nazionale dei CSIRT regionali e disciplina l'accesso alla Riserva europea. Non nuovi obblighi di...",
+    "excerptIT": "[Sicurezza] Lo schema di decreto italiano sul Cyber Solidarity Act rafforza il ruolo di ACN, prevede una rete nazionale dei CSIRT regionali e disciplina l'accesso alla Riserva europea. Non...",
+    "icon": "🔐",
+    "link": "https://www.cybersecurity360.it/legal/cyber-solidarity-act-la-risposta-agli-attacchi-informatici-diventa-una-responsabilita-condivisa/"
+  },
+  {
+    "id": "news-7eca6f93",
+    "date": "2026-12-21",
+    "dateLabel": "Dec 21, 2026",
+    "category": "Tech",
+    "titleEN": "De Carolis: “Il futuro delle telco passa dall’integrazione tra connettività e capacità di calcolo”",
+    "titleIT": "De Carolis: “Il futuro delle telco passa dall’integrazione tra connettività e capacità di calcolo”",
+    "excerptEN": "A Telco per l'Italia il ceo di Sirti Digital Solutions spiega perché gli operatori debbano recuperare competenze tecnologiche e diversificare l’offerta, puntando su cloud, cybersecurity e...",
+    "excerptIT": "[Tecnologia] A Telco per l'Italia il ceo di Sirti Digital Solutions spiega perché gli operatori debbano recuperare competenze tecnologiche e diversificare l’offerta, puntando su cloud,...",
+    "icon": "📡",
+    "link": "https://www.corrierecomunicazioni.it/telco/de-carolis-il-futuro-delle-telco-passa-dallintegrazione-tra-connettivita-e-capacita-di-calcolo/"
+  },
   {
     "id": "news-9a13517a",
     "date": "2026-12-19",
@@ -16,18 +196,6 @@ const NEWS = [
     "excerptIT": "[Sicurezza] Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with...",
     "icon": "🔐",
     "link": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html"
-  },
-  {
-    "id": "news-4bf409ee",
-    "date": "2026-12-19",
-    "dateLabel": "Dec 19, 2026",
-    "category": "Security",
-    "titleEN": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
-    "titleIT": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
-    "excerptEN": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager...",
-    "excerptIT": "[Sicurezza] The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel...",
-    "icon": "🔐",
-    "link": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html"
   },
   {
     "id": "news-d4f119a8",
@@ -42,42 +210,6 @@ const NEWS = [
     "link": "https://www.isaca.org/resources/news-and-trends/isaca-now-blog/2026/infrastructure-as-code-the-missing-link-between-cloud-speed-and-cloud-governance"
   },
   {
-    "id": "news-1a4fb122",
-    "date": "2026-12-18",
-    "dateLabel": "Dec 18, 2026",
-    "category": "Security",
-    "titleEN": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
-    "titleIT": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
-    "excerptEN": "ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based backdoor called...",
-    "excerptIT": "[Sicurezza] ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based...",
-    "icon": "🔐",
-    "link": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html"
-  },
-  {
-    "id": "news-52aa6708",
-    "date": "2026-12-18",
-    "dateLabel": "Dec 18, 2026",
-    "category": "Security",
-    "titleEN": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
-    "titleIT": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
-    "excerptEN": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening...",
-    "excerptIT": "[Sicurezza] Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released...",
-    "icon": "🔐",
-    "link": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html"
-  },
-  {
-    "id": "news-23678f9f",
-    "date": "2026-12-18",
-    "dateLabel": "Dec 18, 2026",
-    "category": "Security",
-    "titleEN": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
-    "titleIT": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
-    "excerptEN": "Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the...",
-    "excerptIT": "[Sicurezza] Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its...",
-    "icon": "🔐",
-    "link": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html"
-  },
-  {
     "id": "news-e4acd1c4",
     "date": "2026-12-18",
     "dateLabel": "Dec 18, 2026",
@@ -88,174 +220,6 @@ const NEWS = [
     "excerptIT": "[Sicurezza] Organizations need to patch or replace their edge devices quickly to protect against exploitation of the bugs, now listed in CISA's Known Exploited Vulnerabilities catalog.",
     "icon": "🔐",
     "link": "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack"
-  },
-  {
-    "id": "news-597d2402",
-    "date": "2026-12-18",
-    "dateLabel": "Dec 18, 2026",
-    "category": "Security",
-    "titleEN": "Amid Increasing Attacks, Small Businesses Need More Government Support",
-    "titleIT": "Amid Increasing Attacks, Small Businesses Need More Government Support",
-    "excerptEN": "The G7 Working Group on Cybersecurity says attacks on small and midsize enterprises (SMEs) put supply chains and the great economy at risk.",
-    "excerptIT": "[Sicurezza] The G7 Working Group on Cybersecurity says attacks on small and midsize enterprises (SMEs) put supply chains and the great economy at risk.",
-    "icon": "🔐",
-    "link": "https://www.darkreading.com/cybersecurity-operations/increasing-attacks-small-businesses-government-support"
-  },
-  {
-    "id": "news-2ff1ec67",
-    "date": "2026-12-18",
-    "dateLabel": "Dec 18, 2026",
-    "category": "Security",
-    "titleEN": "Da N-Day a N-hour, le zero-day alla velocità dell’AI: come cambia la difesa delle infrastrutture critiche",
-    "titleIT": "Da N-Day a N-hour, le zero-day alla velocità dell’AI: come cambia la difesa delle infrastrutture critiche",
-    "excerptEN": "La scoperta delle vulnerabilità si muove ormai alla velocità del software, mentre la risposta continua a muoversi alla velocità delle organizzazioni. Una patch Windows impiega 7 giorni per...",
-    "excerptIT": "[Sicurezza] La scoperta delle vulnerabilità si muove ormai alla velocità del software, mentre la risposta continua a muoversi alla velocità delle organizzazioni. Una patch Windows impiega 7...",
-    "icon": "🔐",
-    "link": "https://www.cybersecurity360.it/nuove-minacce/da-n-day-a-n-hour-le-zero-day-alla-velocita-dellai/"
-  },
-  {
-    "id": "news-2e6609d4",
-    "date": "2026-12-18",
-    "dateLabel": "Dec 18, 2026",
-    "category": "Security",
-    "titleEN": "Booking.com, incidente di sicurezza: a rischio dati identità e come proteggersi",
-    "titleIT": "Booking.com, incidente di sicurezza: a rischio dati identità e come proteggersi",
-    "excerptEN": "Secondo il sito di viaggi, soggetti terzi non autorizzati potrebbero aver ottenuto l'accesso a informazioni personali sensibili inviati dagli utenti a Booking.com in fase di verifica dell'identità....",
-    "excerptIT": "[Sicurezza] Secondo il sito di viaggi, soggetti terzi non autorizzati potrebbero aver ottenuto l'accesso a informazioni personali sensibili inviati dagli utenti a Booking.com in fase di...",
-    "icon": "🔐",
-    "link": "https://www.cybersecurity360.it/nuove-minacce/booking-com-incidente-di-sicurezza-a-rischio-dati-identita-e-come-proteggersi/"
-  },
-  {
-    "id": "news-82ac78c8",
-    "date": "2026-12-18",
-    "dateLabel": "Dec 18, 2026",
-    "category": "Security",
-    "titleEN": "Cyber Resilience Act: gli orientamenti UE e la sicurezza verificabile dei prodotti",
-    "titleIT": "Cyber Resilience Act: gli orientamenti UE e la sicurezza verificabile dei prodotti",
-    "excerptEN": "Gli orientamenti UE sul Cyber Resilience Act chiariscono perimetro, cloud, open source, modifiche sostanziali, assistenza e notifiche. Con i primi standard e le FAQ sulla conformità, le imprese...",
-    "excerptIT": "[Sicurezza] Gli orientamenti UE sul Cyber Resilience Act chiariscono perimetro, cloud, open source, modifiche sostanziali, assistenza e notifiche. Con i primi standard e le FAQ sulla...",
-    "icon": "🔐",
-    "link": "https://www.cybersecurity360.it/legal/cyber-resilience-act-gli-orientamenti-ue-e-la-sicurezza-verificabile-dei-prodotti/"
-  },
-  {
-    "id": "news-26440b55",
-    "date": "2026-12-18",
-    "dateLabel": "Dec 18, 2026",
-    "category": "Security",
-    "titleEN": "NIS2, il timoniere e il generale: che cosa significa governare la sicurezza",
-    "titleIT": "NIS2, il timoniere e il generale: che cosa significa governare la sicurezza",
-    "excerptEN": "Governance, metodo e responsabilità: dall’arte militare alle norme tecniche, dalla direttiva al consiglio di amministrazione. Ecco un percorso che, attraverso le parole, aiuta a mettere a fuoco ciò...",
-    "excerptIT": "[Sicurezza] Governance, metodo e responsabilità: dall’arte militare alle norme tecniche, dalla direttiva al consiglio di amministrazione. Ecco un percorso che, attraverso le parole, aiuta a...",
-    "icon": "🔐",
-    "link": "https://www.cybersecurity360.it/legal/nis2-il-timoniere-e-il-generale-che-cosa-significa-governare-la-sicurezza/"
-  },
-  {
-    "id": "news-9320cfc6",
-    "date": "2026-12-18",
-    "dateLabel": "Dec 18, 2026",
-    "category": "Security",
-    "titleEN": "Assunzioni nella sicurezza informatica: come valutare i CISO",
-    "titleIT": "Assunzioni nella sicurezza informatica: come valutare i CISO",
-    "excerptEN": "I vecchi criteri di selezione e gestione delle risorse stanno esponendo le imprese a gravi incidenti cyber: dalla scelta della leadership alla razionalizzazione degli strumenti fino al controllo...",
-    "excerptIT": "[Sicurezza] I vecchi criteri di selezione e gestione delle risorse stanno esponendo le imprese a gravi incidenti cyber: dalla scelta della leadership alla razionalizzazione degli strumenti...",
-    "icon": "🔐",
-    "link": "https://www.cybersecurity360.it/cultura-cyber/assunzioni-nella-sicurezza-informatica-come-valutare-i-ciso/"
-  },
-  {
-    "id": "news-3e61f9eb",
-    "date": "2026-12-18",
-    "dateLabel": "Dec 18, 2026",
-    "category": "Tech",
-    "titleEN": "Anitec-Assinform, 22 nuovi ingressi: più forte la rappresentanza dell’industria digitale",
-    "titleIT": "Anitec-Assinform, 22 nuovi ingressi: più forte la rappresentanza dell’industria digitale",
-    "excerptEN": "L’associazione di Confindustria supera quota 700 aziende, ampliando le competenze dall’AI alla cybersecurity, fino all’e-commerce e alla ricerca applicata. Il presidente Dal Checco: “Pronti a...",
-    "excerptIT": "[Tecnologia] L’associazione di Confindustria supera quota 700 aziende, ampliando le competenze dall’AI alla cybersecurity, fino all’e-commerce e alla ricerca applicata. Il presidente Dal...",
-    "icon": "📡",
-    "link": "https://www.corrierecomunicazioni.it/digital-economy/anitec-assinform-22-nuovi-ingressi-piu-forte-la-rappresentanza-dellindustria-digitale/"
-  },
-  {
-    "id": "news-d2ee401b",
-    "date": "2026-12-18",
-    "dateLabel": "Dec 18, 2026",
-    "category": "Tech",
-    "titleEN": "Tim: 500 milioni dalla BEI per 5G, cloud e data center",
-    "titleIT": "Tim: 500 milioni dalla BEI per 5G, cloud e data center",
-    "excerptEN": "Il piano punta a raggiungere il 95% della popolazione italiana con la rete mobile. Previsto il potenziamento di quattro strutture nelle aree di Torino e Milano, mentre circa un quarto degli...",
-    "excerptIT": "[Tecnologia] Il piano punta a raggiungere il 95% della popolazione italiana con la rete mobile. Previsto il potenziamento di quattro strutture nelle aree di Torino e Milano, mentre circa un...",
-    "icon": "📡",
-    "link": "https://www.corrierecomunicazioni.it/telco/tim-500-milioni-dalla-bei-per-5g-cloud-e-data-center/"
-  },
-  {
-    "id": "news-bd64e5dd",
-    "date": "2026-12-18",
-    "dateLabel": "Dec 18, 2026",
-    "category": "Tech",
-    "titleEN": "Intelligenza artificiale, ora i clienti sono gli agenti: cosa cambia per le telco",
-    "titleIT": "Intelligenza artificiale, ora i clienti sono gli agenti: cosa cambia per le telco",
-    "excerptEN": "L'introduzione delle nuove funzionalità agentiche da parte di Meta e OpenAI ha già cominciato a rivoluzionare il rapporto tra persone e imprese. Gli operatori devono muoversi tempestivamente se non...",
-    "excerptIT": "[Tecnologia] L'introduzione delle nuove funzionalità agentiche da parte di Meta e OpenAI ha già cominciato a rivoluzionare il rapporto tra persone e imprese. Gli operatori devono muoversi...",
-    "icon": "📡",
-    "link": "https://www.corrierecomunicazioni.it/telco/intelligenza-artificiale-ora-i-clienti-sono-gli-agenti-cosa-cambia-per-le-telco/"
-  },
-  {
-    "id": "news-e8b7a991",
-    "date": "2026-12-18",
-    "dateLabel": "Dec 18, 2026",
-    "category": "Tech",
-    "titleEN": "AI, Miscione: “Per generare ritorni economici serve ripensare i processi aziendali”",
-    "titleIT": "AI, Miscione: “Per generare ritorni economici serve ripensare i processi aziendali”",
-    "excerptEN": "A Telco per l'Italia il Senior Manager, Account Cloud Engineer di Oracle spiega come la federazione delle fonti di dati, il monitoraggio dei modelli e la gestione delle autorizzazioni abilitino...",
-    "excerptIT": "[Tecnologia] A Telco per l'Italia il Senior Manager, Account Cloud Engineer di Oracle spiega come la federazione delle fonti di dati, il monitoraggio dei modelli e la gestione delle...",
-    "icon": "📡",
-    "link": "https://www.corrierecomunicazioni.it/telco/ai-miscione-per-generare-ritorni-economici-serve-ripensare-i-processi-aziendali/"
-  },
-  {
-    "id": "news-4868e62d",
-    "date": "2026-12-18",
-    "dateLabel": "Dec 18, 2026",
-    "category": "Tech",
-    "titleEN": "Data center, dalle intese nazionali alla regia territoriale",
-    "titleIT": "Data center, dalle intese nazionali alla regia territoriale",
-    "excerptEN": "Investimenti, autorizzazioni, territori ed energia non possono essere gestiti in ordine sparso: il settore ha bisogno di una governance chiara e multilivello L'articolo Data center, dalle intese...",
-    "excerptIT": "[Tecnologia] Investimenti, autorizzazioni, territori ed energia non possono essere gestiti in ordine sparso: il settore ha bisogno di una governance chiara e multilivello L'articolo Data...",
-    "icon": "📡",
-    "link": "https://www.corrierecomunicazioni.it/data-center/data-center-dalle-intese-nazionali-alla-regia-territoriale/"
-  },
-  {
-    "id": "news-5bcc5453",
-    "date": "2026-12-17",
-    "dateLabel": "Dec 17, 2026",
-    "category": "Security",
-    "titleEN": "Abbott Suffers 14M+ Data Breach & Class 1 Device Recall",
-    "titleIT": "Abbott Suffers 14M+ Data Breach & Class 1 Device Recall",
-    "excerptEN": "The healthcare giant is juggling cyber incidents across two separate divisions, which affect millions.",
-    "excerptIT": "[Sicurezza] The healthcare giant is juggling cyber incidents across two separate divisions, which affect millions.",
-    "icon": "🔐",
-    "link": "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall"
-  },
-  {
-    "id": "news-665fd1ab",
-    "date": "2026-12-17",
-    "dateLabel": "Dec 17, 2026",
-    "category": "Security",
-    "titleEN": "What We Missed: Chinese Code Found in Air Force's Platform One",
-    "titleIT": "What We Missed: Chinese Code Found in Air Force's Platform One",
-    "excerptEN": "In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, including a major breach at HashiCorp and a new warning from Microsoft regarding AI safety.",
-    "excerptIT": "[Sicurezza] In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, including a major breach at HashiCorp and a new warning from Microsoft regarding AI...",
-    "icon": "🔐",
-    "link": "https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one"
-  },
-  {
-    "id": "news-4600f515",
-    "date": "2026-12-17",
-    "dateLabel": "Dec 17, 2026",
-    "category": "Security",
-    "titleEN": "UAE, Saudi Institutions Targeted by Hackers for Hire",
-    "titleIT": "UAE, Saudi Institutions Targeted by Hackers for Hire",
-    "excerptEN": "A mysterious threat group working on behalf of unknown clients is collecting data on Gulf region policies and investment strategies.",
-    "excerptIT": "[Sicurezza] A mysterious threat group working on behalf of unknown clients is collecting data on Gulf region policies and investment strategies.",
-    "icon": "🔐",
-    "link": "https://www.darkreading.com/cyberattacks-data-breaches/uae-saudi-institutions-hackers-hire"
   },
   {
     "id": "news-c049e4da",
@@ -328,29 +292,5 @@ const NEWS = [
     "excerptIT": "[Sicurezza] Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the recent data breach at IDScan.net...",
     "icon": "🔐",
     "link": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/"
-  },
-  {
-    "id": "news-0f903d85",
-    "date": "2026-12-01",
-    "dateLabel": "Dec 01, 2026",
-    "category": "ISACA",
-    "titleEN": "Understanding the Certified Cybersecurity Specialist (CCS): Answers to Frequently Asked Questions",
-    "titleIT": "Understanding the Certified Cybersecurity Specialist (CCS): Answers to Frequently Asked Questions",
-    "excerptEN": "ISACA’s Certified Cybersecurity Specialist™️ (CCS) is a credential designed for early-career cybersecurity professionals and IT staff transitioning into the growing cybersecurity field.",
-    "excerptIT": "[ISACA] ISACA’s Certified Cybersecurity Specialist™️ (CCS) is a credential designed for early-career cybersecurity professionals and IT staff transitioning into the growing cybersecurity...",
-    "icon": "🏛️",
-    "link": "https://www.isaca.org/resources/news-and-trends/isaca-now-blog/2026/understanding-the-certified-cybersecurity-specialist-ccs-answers-to-frequently-asked-questions"
-  },
-  {
-    "id": "news-5939c80e",
-    "date": "2026-11-21",
-    "dateLabel": "Nov 21, 2026",
-    "category": "Security",
-    "titleEN": "CTO of ‘RansomwareHelp’ Indicted for Wire Fraud",
-    "titleIT": "CTO of ‘RansomwareHelp’ Indicted for Wire Fraud",
-    "excerptEN": "The chief technology officer and co-founder of ransomwarehelp.com, a six year old Florida business that claimed to use \"advanced cryptographic tools\" to restore data locked by ransomware, has been...",
-    "excerptIT": "[Sicurezza] The chief technology officer and co-founder of ransomwarehelp.com, a six year old Florida business that claimed to use \"advanced cryptographic tools\" to restore data locked by...",
-    "icon": "🔐",
-    "link": "https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/"
   }
 ];
