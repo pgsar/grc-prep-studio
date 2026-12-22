@@ -1,10 +1,142 @@
 // ============================================================
 //  news-data.js — GRC Prep Studio
-//  Aggiornato automaticamente il 2026-12-21 16:44 UTC
+//  Aggiornato automaticamente il 2026-12-22 14:52 UTC
 //  Script: update_news.py | GitHub Actions
 // ============================================================
 
 const NEWS = [
+  {
+    "id": "news-9f32c68f",
+    "date": "2026-12-22",
+    "dateLabel": "Dec 22, 2026",
+    "category": "Security",
+    "titleEN": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
+    "titleIT": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
+    "excerptEN": "Anthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabilities, days after Google released Gemini Titanium, its new frontier cybersecurity model....",
+    "excerptIT": "[Sicurezza] Anthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabilities, days after Google released Gemini Titanium, its new frontier...",
+    "icon": "🔐",
+    "link": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html"
+  },
+  {
+    "id": "news-9976e5ed",
+    "date": "2026-12-22",
+    "dateLabel": "Dec 22, 2026",
+    "category": "Security",
+    "titleEN": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
+    "titleIT": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
+    "excerptEN": "Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Preview—a domain-specific large language...",
+    "excerptIT": "[Sicurezza] Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Preview—a...",
+    "icon": "🔐",
+    "link": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html"
+  },
+  {
+    "id": "news-ae01621b",
+    "date": "2026-12-22",
+    "dateLabel": "Dec 22, 2026",
+    "category": "Security",
+    "titleEN": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+    "titleIT": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+    "excerptEN": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks. The vulnerability, tracked as CVE-2026-145459 (CVSS...",
+    "excerptIT": "[Sicurezza] Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks. The vulnerability, tracked as...",
+    "icon": "🔐",
+    "link": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html"
+  },
+  {
+    "id": "news-4d11c228",
+    "date": "2026-12-22",
+    "dateLabel": "Dec 22, 2026",
+    "category": "Security",
+    "titleEN": "Cifratura a rischio, la stretta svizzera apre all’intelligence e minaccia le chat globali",
+    "titleIT": "Cifratura a rischio, la stretta svizzera apre all’intelligence e minaccia le chat globali",
+    "excerptEN": "La natura della minaccia cyber, sempre più alta e politica, vede una pressione costante sull'Ufficio federale della cibersicurezza (UFCS), mentre la Russia rappresenta la minaccia più immediata. Ecco...",
+    "excerptIT": "[Sicurezza] La natura della minaccia cyber, sempre più alta e politica, vede una pressione costante sull'Ufficio federale della cibersicurezza (UFCS), mentre la Russia rappresenta la minaccia...",
+    "icon": "🔐",
+    "link": "https://www.cybersecurity360.it/nuove-minacce/cifratura-a-rischio-la-stretta-svizzera-apre-allintelligence-e-minaccia-le-chat-globali/"
+  },
+  {
+    "id": "news-0af58ca5",
+    "date": "2026-12-22",
+    "dateLabel": "Dec 22, 2026",
+    "category": "Security",
+    "titleEN": "La FRIA: che cos’è, chi la deve fare e che cosa aggiunge alla DPIA",
+    "titleIT": "La FRIA: che cos’è, chi la deve fare e che cosa aggiunge alla DPIA",
+    "excerptEN": "La FRIA non sostituisce la DPIA e non la duplica: attinge alla DPIA per ciò che la valutazione d'impatto sulla protezione dei dati già contiene e aggiunge ciò che la stessa valutazione, per sua...",
+    "excerptIT": "[Sicurezza] La FRIA non sostituisce la DPIA e non la duplica: attinge alla DPIA per ciò che la valutazione d'impatto sulla protezione dei dati già contiene e aggiunge ciò che la stessa...",
+    "icon": "🔐",
+    "link": "https://www.cybersecurity360.it/legal/privacy-dati-personali/la-fria-che-cose-chi-la-deve-fare-e-che-cosa-aggiunge-alla-dpia/"
+  },
+  {
+    "id": "news-20d7a815",
+    "date": "2026-12-22",
+    "dateLabel": "Dec 22, 2026",
+    "category": "Security",
+    "titleEN": "Cloud Lifetime, pCloud propone fino a 10 TB con un pagamento una tantum",
+    "titleIT": "Cloud Lifetime, pCloud propone fino a 10 TB con un pagamento una tantum",
+    "excerptEN": "pCloud propone piani cloud Lifetime con pagamento una tantum e spazio fino a 10 TB. L'offerta comprende strumenti di sincronizzazione, backup, condivisione e protezione dei file L'articolo Cloud...",
+    "excerptIT": "[Sicurezza] pCloud propone piani cloud Lifetime con pagamento una tantum e spazio fino a 10 TB. L'offerta comprende strumenti di sincronizzazione, backup, condivisione e protezione dei file...",
+    "icon": "🔐",
+    "link": "https://www.cybersecurity360.it/cultura-cyber/cloud-lifetime-pcloud-prezzi-spazio-archiviazione/"
+  },
+  {
+    "id": "news-cca8667b",
+    "date": "2026-12-22",
+    "dateLabel": "Dec 22, 2026",
+    "category": "Tech",
+    "titleEN": "Digitale, l’AI accelera il mercato italiano. La sfida è il dopo Pnrr",
+    "titleIT": "Digitale, l’AI accelera il mercato italiano. La sfida è il dopo Pnrr",
+    "excerptEN": "Nel 2026 la spesa tecnologica raggiunge 87,3 miliardi di euro (+3,4%) e punta a quota 97 miliardi nel 2029. Cloud e cybersecurity trainano la domanda, mentre prosegue la flessione dei servizi di...",
+    "excerptIT": "[Tecnologia] Nel 2026 la spesa tecnologica raggiunge 87,3 miliardi di euro (+3,4%) e punta a quota 97 miliardi nel 2029. Cloud e cybersecurity trainano la domanda, mentre prosegue la flessione...",
+    "icon": "📡",
+    "link": "https://www.corrierecomunicazioni.it/digital-economy/digitale-lai-accelera-il-mercato-italiano-la-sfida-e-il-dopo-pnrr/"
+  },
+  {
+    "id": "news-fad2129f",
+    "date": "2026-12-22",
+    "dateLabel": "Dec 22, 2026",
+    "category": "Tech",
+    "titleEN": "Space economy, il 2027 sia l’anno della svolta industriale italiana",
+    "titleIT": "Space economy, il 2027 sia l’anno della svolta industriale italiana",
+    "excerptEN": "Dalla sovranità algoritmica alle reti satellitari, dall’intelligenza artificiale al capitale privato: perché l'anno che verrà dovrà trasformare la tecnologia spaziale italiana in potere economico...",
+    "excerptIT": "[Tecnologia] Dalla sovranità algoritmica alle reti satellitari, dall’intelligenza artificiale al capitale privato: perché l'anno che verrà dovrà trasformare la tecnologia spaziale italiana in...",
+    "icon": "📡",
+    "link": "https://www.corrierecomunicazioni.it/spaceconomy/space-economy-il-2027-sia-lanno-della-svolta-industriale-italiana/"
+  },
+  {
+    "id": "news-91e4cbb8",
+    "date": "2026-12-22",
+    "dateLabel": "Dec 22, 2026",
+    "category": "Tech",
+    "titleEN": "Internet, traffico dei bot a +94%. Cresce la sicurezza delle reti",
+    "titleIT": "Internet, traffico dei bot a +94%. Cresce la sicurezza delle reti",
+    "excerptEN": "Il rapporto annuale di Cloudflare fotografa l’evoluzione del Web nel 2026: le macchine generano ormai il 60% delle richieste di pagine sulla sua infrastruttura e avanzano i crawler legati...",
+    "excerptIT": "[Tecnologia] Il rapporto annuale di Cloudflare fotografa l’evoluzione del Web nel 2026: le macchine generano ormai il 60% delle richieste di pagine sulla sua infrastruttura e avanzano i...",
+    "icon": "📡",
+    "link": "https://www.corrierecomunicazioni.it/digital-economy/internet-traffico-dei-bot-a-94-cresce-la-sicurezza-delle-reti/"
+  },
+  {
+    "id": "news-37c8e490",
+    "date": "2026-12-22",
+    "dateLabel": "Dec 22, 2026",
+    "category": "Tech",
+    "titleEN": "Data center, Ericsson accelera sulle soluzioni per infrastrutture cloud e AI",
+    "titleIT": "Data center, Ericsson accelera sulle soluzioni per infrastrutture cloud e AI",
+    "excerptEN": "Il gruppo annuncia un piano di espansione nel settore. L'obiettivo è combinare la presenza globale con le competenze locali, fornendo agli investitori una consolidata esperienza nella gestione di...",
+    "excerptIT": "[Tecnologia] Il gruppo annuncia un piano di espansione nel settore. L'obiettivo è combinare la presenza globale con le competenze locali, fornendo agli investitori una consolidata esperienza...",
+    "icon": "📡",
+    "link": "https://www.corrierecomunicazioni.it/data-center/data-center-ericsson-accelera-sulle-soluzioni-per-infrastrutture-cloud-e-ai/"
+  },
+  {
+    "id": "news-7c95c8ea",
+    "date": "2026-12-22",
+    "dateLabel": "Dec 22, 2026",
+    "category": "Tech",
+    "titleEN": "Sovranità digitale, il modello CSI Piemonte per ridurre il lock-in nella PA",
+    "titleIT": "Sovranità digitale, il modello CSI Piemonte per ridurre il lock-in nella PA",
+    "excerptEN": "Il blackout di Microsoft riapre il dibattito sulla dipendenza dagli hyperscaler. Il direttore generale Pietro Pacini indica le priorità: open source, cloud federato, competenze interne e criteri per...",
+    "excerptIT": "[Tecnologia] Il blackout di Microsoft riapre il dibattito sulla dipendenza dagli hyperscaler. Il direttore generale Pietro Pacini indica le priorità: open source, cloud federato, competenze...",
+    "icon": "📡",
+    "link": "https://www.corrierecomunicazioni.it/pa-digitale/sovranita-digitale-il-modello-csi-piemonte-per-ridurre-il-lock-in-nella-pa/"
+  },
   {
     "id": "news-93e72495",
     "date": "2026-12-21",
@@ -18,52 +150,64 @@ const NEWS = [
     "link": "https://www.isaca.org/resources/news-and-trends/isaca-now-blog/2026/when-a-clean-access-review-means-nothing"
   },
   {
-    "id": "news-8498efda",
+    "id": "news-2de5ae7b",
     "date": "2026-12-21",
     "dateLabel": "Dec 21, 2026",
     "category": "Security",
-    "titleEN": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
-    "titleIT": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
-    "excerptEN": "Somewhere in an old database, a security bug survived for 24 years. That's a long time for something nobody wants to find. And now that it's public, people are already poking at it. The newer stuff...",
-    "excerptIT": "[Sicurezza] Somewhere in an old database, a security bug survived for 24 years. That's a long time for something nobody wants to find. And now that it's public, people are already poking at...",
+    "titleEN": "ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member",
+    "titleIT": "ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member",
+    "excerptEN": "A suspected ShinyHunters hacker tried to have two people killed, Dutch prosecutors said in court today: a researcher who investigated the data theft group at Google, and one of the group's own former...",
+    "excerptIT": "[Sicurezza] A suspected ShinyHunters hacker tried to have two people killed, Dutch prosecutors said in court today: a researcher who investigated the data theft group at Google, and one of...",
     "icon": "🔐",
-    "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
+    "link": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html"
   },
   {
-    "id": "news-69b90359",
+    "id": "news-7ac979cc",
     "date": "2026-12-21",
     "dateLabel": "Dec 21, 2026",
     "category": "Security",
-    "titleEN": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
-    "titleIT": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
-    "excerptEN": "Cybersecurity researchers have disclosed details of two different mobile malware families that are distributed through a fraudulent online investment platform named AuroraEx. The threat leads to the...",
-    "excerptIT": "[Sicurezza] Cybersecurity researchers have disclosed details of two different mobile malware families that are distributed through a fraudulent online investment platform named AuroraEx. The...",
+    "titleEN": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
+    "titleIT": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
+    "excerptEN": "A threat actor known for primarily attacking Asian countries and Russia has been observed targeting Belarus, suggesting a possible expansion of the group's victimology footprint. The activity,...",
+    "excerptIT": "[Sicurezza] A threat actor known for primarily attacking Asian countries and Russia has been observed targeting Belarus, suggesting a possible expansion of the group's victimology footprint....",
     "icon": "🔐",
-    "link": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html"
+    "link": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html"
   },
   {
-    "id": "news-c0a72dae",
+    "id": "news-793cf684",
     "date": "2026-12-21",
     "dateLabel": "Dec 21, 2026",
     "category": "Security",
-    "titleEN": "Your Post-Quantum Migration Needs Five Deadlines",
-    "titleIT": "Your Post-Quantum Migration Needs Five Deadlines",
-    "excerptEN": "Your post-quantum deadline is not 2030. NIST says it will set an earlier date, and Chrome has already set one for March 15, 2027. Both moves followed a week of AI-driven cryptography news. On Nov....",
-    "excerptIT": "[Sicurezza] Your post-quantum deadline is not 2030. NIST says it will set an earlier date, and Chrome has already set one for March 15, 2027. Both moves followed a week of AI-driven...",
+    "titleEN": "AI Auditors Are Training Up to Find Proof of Governance In Action",
+    "titleIT": "AI Auditors Are Training Up to Find Proof of Governance In Action",
+    "excerptEN": "A new certificate teaches auditors how to ask for and evaluate proof that AI governance isn't just a vague checklist filed someplace; it's being followed and enforced.",
+    "excerptIT": "[Sicurezza] A new certificate teaches auditors how to ask for and evaluate proof that AI governance isn't just a vague checklist filed someplace; it's being followed and enforced.",
     "icon": "🔐",
-    "link": "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html"
+    "link": "https://www.darkreading.com/cybersecurity-careers/ai-auditors-trust-issues-job-requirement"
   },
   {
-    "id": "news-07e504ca",
+    "id": "news-05de198f",
     "date": "2026-12-21",
     "dateLabel": "Dec 21, 2026",
     "category": "Security",
-    "titleEN": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
-    "titleIT": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
-    "excerptEN": "The U.S. Federal Bureau of Investigation (FBI) is warning of a malicious social engineering campaign orchestrated by the North Korea-linked TraderTraitor (aka Jade Sleet, Slow Pisces, and UNC4899)...",
-    "excerptIT": "[Sicurezza] The U.S. Federal Bureau of Investigation (FBI) is warning of a malicious social engineering campaign orchestrated by the North Korea-linked TraderTraitor (aka Jade Sleet, Slow...",
+    "titleEN": "1Password Breach Illustrates the Dangers of Fake Interviews",
+    "titleIT": "1Password Breach Illustrates the Dangers of Fake Interviews",
+    "excerptEN": "A phony \"live coding challenge\" posed to a developer shows how attackers can jump from personal devices to the corporate network in just a few steps.",
+    "excerptIT": "[Sicurezza] A phony \"live coding challenge\" posed to a developer shows how attackers can jump from personal devices to the corporate network in just a few steps.",
     "icon": "🔐",
-    "link": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html"
+    "link": "https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews"
+  },
+  {
+    "id": "news-c1fbdb92",
+    "date": "2026-12-21",
+    "dateLabel": "Dec 21, 2026",
+    "category": "Security",
+    "titleEN": "Pig Butchering Scam Adds Mobile Malware to Steal Crypto, Keychains",
+    "titleIT": "Pig Butchering Scam Adds Mobile Malware to Steal Crypto, Keychains",
+    "excerptEN": "The threat actors behind AuroraEx, a cryptocurrency investment scam, have found new ways to steal funds from unsuspecting victims.",
+    "excerptIT": "[Sicurezza] The threat actors behind AuroraEx, a cryptocurrency investment scam, have found new ways to steal funds from unsuspecting victims.",
+    "icon": "🔐",
+    "link": "https://www.darkreading.com/mobile-security/pig-butchering-scam-mobile-malware-crypto-keychains"
   },
   {
     "id": "news-6de7e085",
@@ -90,30 +234,6 @@ const NEWS = [
     "link": "https://www.darkreading.com/cyber-risk/america-cybersecurity-wake-up-call"
   },
   {
-    "id": "news-60958e77",
-    "date": "2026-12-21",
-    "dateLabel": "Dec 21, 2026",
-    "category": "Security",
-    "titleEN": "Theresa Lanowitz on AI-driven offensive security and cyber resilience",
-    "titleIT": "Theresa Lanowitz on AI-driven offensive security and cyber resilience",
-    "excerptEN": "Theresa Lanowitz of Omdia explains how AI accelerates vulnerability exploitation, why traditional pen testing falls short and how continuous, outcome-driven security builds true cyber resilience.",
-    "excerptIT": "[Sicurezza] Theresa Lanowitz of Omdia explains how AI accelerates vulnerability exploitation, why traditional pen testing falls short and how continuous, outcome-driven security builds true...",
-    "icon": "🔐",
-    "link": "https://www.darkreading.com/cybersecurity-operations/theresa-lanowitz-on-ai-driven-offensive-security-and-cyber-resilience"
-  },
-  {
-    "id": "news-7cdd70d8",
-    "date": "2026-12-21",
-    "dateLabel": "Dec 21, 2026",
-    "category": "Security",
-    "titleEN": "Rik Turner on AI's double-edged impact on cybersecurity and 2027 risks",
-    "titleIT": "Rik Turner on AI's double-edged impact on cybersecurity and 2027 risks",
-    "excerptEN": "Rik Turner, Chief Analyst at Omdia, examines AI's dual role as both a cybersecurity force multiplier and threat, plus digital sovereignty and quantum risks CISOs must prepare for in 2027.",
-    "excerptIT": "[Sicurezza] Rik Turner, Chief Analyst at Omdia, examines AI's dual role as both a cybersecurity force multiplier and threat, plus digital sovereignty and quantum risks CISOs must prepare for...",
-    "icon": "🔐",
-    "link": "https://www.darkreading.com/cybersecurity-operations/rik-turner-on-ai-s-double-edged-impact-on-cybersecurity-and-2027-risks"
-  },
-  {
     "id": "news-765ae95a",
     "date": "2026-12-21",
     "dateLabel": "Dec 21, 2026",
@@ -138,66 +258,6 @@ const NEWS = [
     "link": "https://www.cybersecurity360.it/cybersecurity-nazionale/manovra-2027-incentivi-alla-cybersecurity-ma-tagli-ai-fondi-strategici/"
   },
   {
-    "id": "news-0cc7df0c",
-    "date": "2026-12-21",
-    "dateLabel": "Dec 21, 2026",
-    "category": "Security",
-    "titleEN": "False app di Meta Muse nell’App Store: a rischio gli account Facebook",
-    "titleIT": "False app di Meta Muse nell’App Store: a rischio gli account Facebook",
-    "excerptEN": "Quattro false app di Meta Muse e degli strumenti pubblicitari erano progettate per sottrarre le sessioni Facebook anche con autenticazione a due fattori; una quinta imitava il marchio senza furto...",
-    "excerptIT": "[Sicurezza] Quattro false app di Meta Muse e degli strumenti pubblicitari erano progettate per sottrarre le sessioni Facebook anche con autenticazione a due fattori; una quinta imitava il...",
-    "icon": "🔐",
-    "link": "https://www.cybersecurity360.it/nuove-minacce/false-app-di-meta-muse-nellapp-store-a-rischio-gli-account-facebook/"
-  },
-  {
-    "id": "news-37a3fd74",
-    "date": "2026-12-21",
-    "dateLabel": "Dec 21, 2026",
-    "category": "Security",
-    "titleEN": "Sistemi IoT e OT: infrastrutture critiche europee sempre più esposte a cyber attacchi",
-    "titleIT": "Sistemi IoT e OT: infrastrutture critiche europee sempre più esposte a cyber attacchi",
-    "excerptEN": "Secondo una nuova ricercam, i sistemi IoT e OT risultano esposti alle minacce informatiche. Intanto l'intelligenza artificiale accelera le capacità offensive. Ecco una panoramica dello scenario delle...",
-    "excerptIT": "[Sicurezza] Secondo una nuova ricercam, i sistemi IoT e OT risultano esposti alle minacce informatiche. Intanto l'intelligenza artificiale accelera le capacità offensive. Ecco una panoramica...",
-    "icon": "🔐",
-    "link": "https://www.cybersecurity360.it/nuove-minacce/sistemi-iot-e-ot-infrastrutture-critiche-europee-sempre-piu-esposte-a-cyber-attacchi/"
-  },
-  {
-    "id": "news-ad9d042a",
-    "date": "2026-12-21",
-    "dateLabel": "Dec 21, 2026",
-    "category": "Security",
-    "titleEN": "Cyber Solidarity Act, la risposta agli attacchi informatici diventa una responsabilità condivisa",
-    "titleIT": "Cyber Solidarity Act, la risposta agli attacchi informatici diventa una responsabilità condivisa",
-    "excerptEN": "Lo schema di decreto italiano sul Cyber Solidarity Act rafforza il ruolo di ACN, prevede una rete nazionale dei CSIRT regionali e disciplina l'accesso alla Riserva europea. Non nuovi obblighi di...",
-    "excerptIT": "[Sicurezza] Lo schema di decreto italiano sul Cyber Solidarity Act rafforza il ruolo di ACN, prevede una rete nazionale dei CSIRT regionali e disciplina l'accesso alla Riserva europea. Non...",
-    "icon": "🔐",
-    "link": "https://www.cybersecurity360.it/legal/cyber-solidarity-act-la-risposta-agli-attacchi-informatici-diventa-una-responsabilita-condivisa/"
-  },
-  {
-    "id": "news-7eca6f93",
-    "date": "2026-12-21",
-    "dateLabel": "Dec 21, 2026",
-    "category": "Tech",
-    "titleEN": "De Carolis: “Il futuro delle telco passa dall’integrazione tra connettività e capacità di calcolo”",
-    "titleIT": "De Carolis: “Il futuro delle telco passa dall’integrazione tra connettività e capacità di calcolo”",
-    "excerptEN": "A Telco per l'Italia il ceo di Sirti Digital Solutions spiega perché gli operatori debbano recuperare competenze tecnologiche e diversificare l’offerta, puntando su cloud, cybersecurity e...",
-    "excerptIT": "[Tecnologia] A Telco per l'Italia il ceo di Sirti Digital Solutions spiega perché gli operatori debbano recuperare competenze tecnologiche e diversificare l’offerta, puntando su cloud,...",
-    "icon": "📡",
-    "link": "https://www.corrierecomunicazioni.it/telco/de-carolis-il-futuro-delle-telco-passa-dallintegrazione-tra-connettivita-e-capacita-di-calcolo/"
-  },
-  {
-    "id": "news-9a13517a",
-    "date": "2026-12-19",
-    "dateLabel": "Dec 19, 2026",
-    "category": "Security",
-    "titleEN": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
-    "titleIT": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
-    "excerptEN": "Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram....",
-    "excerptIT": "[Sicurezza] Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with...",
-    "icon": "🔐",
-    "link": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html"
-  },
-  {
     "id": "news-d4f119a8",
     "date": "2026-12-18",
     "dateLabel": "Dec 18, 2026",
@@ -208,18 +268,6 @@ const NEWS = [
     "excerptIT": "[ISACA] Learn how Infrastructure as Code (IaC) helps organizations balance cloud speed with strong governance, reducing risk while supporting innovation and efficient deployment.",
     "icon": "🏛️",
     "link": "https://www.isaca.org/resources/news-and-trends/isaca-now-blog/2026/infrastructure-as-code-the-missing-link-between-cloud-speed-and-cloud-governance"
-  },
-  {
-    "id": "news-e4acd1c4",
-    "date": "2026-12-18",
-    "dateLabel": "Dec 18, 2026",
-    "category": "Security",
-    "titleEN": "Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack",
-    "titleIT": "Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack",
-    "excerptEN": "Organizations need to patch or replace their edge devices quickly to protect against exploitation of the bugs, now listed in CISA's Known Exploited Vulnerabilities catalog.",
-    "excerptIT": "[Sicurezza] Organizations need to patch or replace their edge devices quickly to protect against exploitation of the bugs, now listed in CISA's Known Exploited Vulnerabilities catalog.",
-    "icon": "🔐",
-    "link": "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack"
   },
   {
     "id": "news-c049e4da",
