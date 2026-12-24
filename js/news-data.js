@@ -1,10 +1,142 @@
 // ============================================================
 //  news-data.js — GRC Prep Studio
-//  Aggiornato automaticamente il 2026-12-23 14:44 UTC
+//  Aggiornato automaticamente il 2026-12-24 14:43 UTC
 //  Script: update_news.py | GitHub Actions
 // ============================================================
 
 const NEWS = [
+  {
+    "id": "news-87408a12",
+    "date": "2027-02-09",
+    "dateLabel": "Feb 09, 2027",
+    "category": "Security",
+    "titleEN": "[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats",
+    "titleIT": "[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats",
+    "excerptEN": "[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats",
+    "excerptIT": "[Sicurezza] [VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats",
+    "icon": "🔐",
+    "link": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats"
+  },
+  {
+    "id": "news-5ecccbb6",
+    "date": "2026-12-24",
+    "dateLabel": "Dec 24, 2026",
+    "category": "Security",
+    "titleEN": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
+    "titleIT": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
+    "excerptEN": "The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that spans more than 300...",
+    "excerptIT": "[Sicurezza] The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that...",
+    "icon": "🔐",
+    "link": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html"
+  },
+  {
+    "id": "news-51991465",
+    "date": "2026-12-24",
+    "dateLabel": "Dec 24, 2026",
+    "category": "Security",
+    "titleEN": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
+    "titleIT": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
+    "excerptEN": "A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work. The people suspected of hijacking a newsroom's confidential tip line seem to have...",
+    "excerptIT": "[Sicurezza] A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work. The people suspected of hijacking a newsroom's confidential...",
+    "icon": "🔐",
+    "link": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html"
+  },
+  {
+    "id": "news-ccbc475c",
+    "date": "2026-12-24",
+    "dateLabel": "Dec 24, 2026",
+    "category": "Security",
+    "titleEN": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+    "titleIT": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+    "excerptEN": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure....",
+    "excerptIT": "[Sicurezza] Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI)...",
+    "icon": "🔐",
+    "link": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html"
+  },
+  {
+    "id": "news-bd5777a3",
+    "date": "2026-12-24",
+    "dateLabel": "Dec 24, 2026",
+    "category": "Security",
+    "titleEN": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+    "titleIT": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+    "excerptEN": "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned. The three critical-severity security flaws are...",
+    "excerptIT": "[Sicurezza] Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned. The three critical-severity...",
+    "icon": "🔐",
+    "link": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html"
+  },
+  {
+    "id": "news-06e28d8a",
+    "date": "2026-12-24",
+    "dateLabel": "Dec 24, 2026",
+    "category": "Security",
+    "titleEN": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+    "titleIT": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+    "excerptEN": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited...",
+    "excerptIT": "[Sicurezza] The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known...",
+    "icon": "🔐",
+    "link": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html"
+  },
+  {
+    "id": "news-f73c7d57",
+    "date": "2026-12-24",
+    "dateLabel": "Dec 24, 2026",
+    "category": "Security",
+    "titleEN": "The Case for Boring Cybersecurity: Why the Basics Still Do the Heavy Lifting",
+    "titleIT": "The Case for Boring Cybersecurity: Why the Basics Still Do the Heavy Lifting",
+    "excerptEN": "Security culture works best when the dull, essential routines become the easiest thing for people to do.",
+    "excerptIT": "[Sicurezza] Security culture works best when the dull, essential routines become the easiest thing for people to do.",
+    "icon": "🔐",
+    "link": "https://www.darkreading.com/cybersecurity-operations/boring-cybersecurity-basics-still-do-heavy-lifting"
+  },
+  {
+    "id": "news-23765106",
+    "date": "2026-12-24",
+    "dateLabel": "Dec 24, 2026",
+    "category": "Security",
+    "titleEN": "As AI Finds More Flaws, Insurers Debate the Breach Risk",
+    "titleIT": "As AI Finds More Flaws, Insurers Debate the Breach Risk",
+    "excerptEN": "The consensus is in: Artificial intelligence has driven up the number of reported vulnerabilities. But whether that will lead to more breaches is up for debate.",
+    "excerptIT": "[Sicurezza] The consensus is in: Artificial intelligence has driven up the number of reported vulnerabilities. But whether that will lead to more breaches is up for debate.",
+    "icon": "🔐",
+    "link": "https://www.darkreading.com/cyber-risk/ai-finds-flaws-insurers-debate-breach-risk"
+  },
+  {
+    "id": "news-a6842f1f",
+    "date": "2026-12-24",
+    "dateLabel": "Dec 24, 2026",
+    "category": "Security",
+    "titleEN": "Anthropic’s 222 Cryptography Research Results",
+    "titleIT": "Anthropic’s 222 Cryptography Research Results",
+    "excerptEN": "Without fanfare or explanation, Anthropic created a Github repository with 222 cryptography research papers. Initial perusals aren’t very positive: Takeaway: AI-assisted theorem proving is genuinely...",
+    "excerptIT": "[Sicurezza] Without fanfare or explanation, Anthropic created a Github repository with 222 cryptography research papers. Initial perusals aren’t very positive: Takeaway: AI-assisted theorem...",
+    "icon": "🔐",
+    "link": "https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html"
+  },
+  {
+    "id": "news-8b339a2e",
+    "date": "2026-12-24",
+    "dateLabel": "Dec 24, 2026",
+    "category": "Security",
+    "titleEN": "Mamma ho perso il controllo!",
+    "titleIT": "Mamma ho perso il controllo!",
+    "excerptEN": "Mantenere la capacità di controllare asset e strumenti impiegati nella gestione della sicurezza cyber dell'organizzazione è un must-have fondamentale, soprattutto con una frontiera tecnologica in...",
+    "excerptIT": "[Sicurezza] Mantenere la capacità di controllare asset e strumenti impiegati nella gestione della sicurezza cyber dell'organizzazione è un must-have fondamentale, soprattutto con una...",
+    "icon": "🔐",
+    "link": "https://www.cybersecurity360.it/cultura-cyber/mamma-ho-perso-il-controllo/"
+  },
+  {
+    "id": "news-31d3febf",
+    "date": "2026-12-24",
+    "dateLabel": "Dec 24, 2026",
+    "category": "Security",
+    "titleEN": "Cyber attacchi, è escalation e il 2027 si annuncia terribile: ecco perché",
+    "titleIT": "Cyber attacchi, è escalation e il 2027 si annuncia terribile: ecco perché",
+    "excerptEN": "I dati sono da cyber pandemia. Aumento a doppia cifra percentuale di attacchi e di vulnerabilità scoperte, secondo gli ultimi report. Tutta colpa dell'AI. Le autorità sono sommerse. Idem gli esperti....",
+    "excerptIT": "[Sicurezza] I dati sono da cyber pandemia. Aumento a doppia cifra percentuale di attacchi e di vulnerabilità scoperte, secondo gli ultimi report. Tutta colpa dell'AI. Le autorità sono...",
+    "icon": "🔐",
+    "link": "https://www.cybersecurity360.it/nuove-minacce/cyber-attacchi-e-escalation-e-il-2027-si-annuncia-terribile-ecco-perche/"
+  },
   {
     "id": "news-a944ca3e",
     "date": "2026-12-23",
@@ -16,66 +148,6 @@ const NEWS = [
     "excerptIT": "[ISACA] The refreshed COBIT framework, COBIT 7, is designed to be more user-friendly, as the digital format, role-based views and practical artifacts help users to apply the framework...",
     "icon": "🏛️",
     "link": "https://www.isaca.org/resources/news-and-trends/isaca-now-blog/2026/adopting-cobit-7-a-more-modern-user-friendly-framework"
-  },
-  {
-    "id": "news-3c1367f2",
-    "date": "2026-12-23",
-    "dateLabel": "Dec 23, 2026",
-    "category": "Security",
-    "titleEN": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
-    "titleIT": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
-    "excerptEN": "The Linux kernel project announced 548 CVEs in a single day yesterday, 71% more than in the previous two weeks combined. Among them is a 14-year-old flaw in the TUN network driver that allows an...",
-    "excerptIT": "[Sicurezza] The Linux kernel project announced 548 CVEs in a single day yesterday, 71% more than in the previous two weeks combined. Among them is a 14-year-old flaw in the TUN network driver...",
-    "icon": "🔐",
-    "link": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html"
-  },
-  {
-    "id": "news-8943f09b",
-    "date": "2026-12-23",
-    "dateLabel": "Dec 23, 2026",
-    "category": "Security",
-    "titleEN": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
-    "titleIT": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
-    "excerptEN": "Credentials exposed in last week's breach of Redis's development systems have been used to gain unauthorized access, the company said yesterday. It has restricted the access it found, is still seeing...",
-    "excerptIT": "[Sicurezza] Credentials exposed in last week's breach of Redis's development systems have been used to gain unauthorized access, the company said yesterday. It has restricted the access it...",
-    "icon": "🔐",
-    "link": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html"
-  },
-  {
-    "id": "news-64e86d74",
-    "date": "2026-12-23",
-    "dateLabel": "Dec 23, 2026",
-    "category": "Security",
-    "titleEN": "Why Helpdesk Verification Has to Work Both Ways",
-    "titleIT": "Why Helpdesk Verification Has to Work Both Ways",
-    "excerptEN": "A Teams message arrives from \"IT Service Desk.\" Teams marks the sender as external, but the request sounds routine. There's a problem with the employee's mailbox, and IT needs a quick remote session...",
-    "excerptIT": "[Sicurezza] A Teams message arrives from \"IT Service Desk.\" Teams marks the sender as external, but the request sounds routine. There's a problem with the employee's mailbox, and IT needs a...",
-    "icon": "🔐",
-    "link": "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html"
-  },
-  {
-    "id": "news-5df3e111",
-    "date": "2026-12-23",
-    "dateLabel": "Dec 23, 2026",
-    "category": "Security",
-    "titleEN": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
-    "titleIT": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
-    "excerptEN": "The attacker who broke into Scylla Cloud last week got back in on Saturday, using stolen credentials that ScyllaDB had already deleted from its Jenkins build server, according to NebuSec, the...",
-    "excerptIT": "[Sicurezza] The attacker who broke into Scylla Cloud last week got back in on Saturday, using stolen credentials that ScyllaDB had already deleted from its Jenkins build server, according to...",
-    "icon": "🔐",
-    "link": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html"
-  },
-  {
-    "id": "news-9c039777",
-    "date": "2026-12-23",
-    "dateLabel": "Dec 23, 2026",
-    "category": "Security",
-    "titleEN": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
-    "titleIT": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
-    "excerptEN": "Attackers who gained access to customers' Microsoft environments using credentials stolen from Ivanti's cloud service desk created their own secrets for other applications there and signed in with...",
-    "excerptIT": "[Sicurezza] Attackers who gained access to customers' Microsoft environments using credentials stolen from Ivanti's cloud service desk created their own secrets for other applications there...",
-    "icon": "🔐",
-    "link": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html"
   },
   {
     "id": "news-46e4c98e",
@@ -114,18 +186,6 @@ const NEWS = [
     "link": "https://www.cybersecurity360.it/legal/nis2-e-misure-rafforzate-vediamo-se-siamo-giunti-al-traguardo/"
   },
   {
-    "id": "news-7f40edfc",
-    "date": "2026-12-23",
-    "dateLabel": "Dec 23, 2026",
-    "category": "Security",
-    "titleEN": "DevSecOps e AI: come ridurre i falsi positivi nell’analisi di sicurezza del codice",
-    "titleIT": "DevSecOps e AI: come ridurre i falsi positivi nell’analisi di sicurezza del codice",
-    "excerptEN": "Il problema della sicurezza del codice non è trovare più vulnerabilità, ma capire quali meritano attenzione. L'integrazione tra SAST e LLM propone un cambio di paradigma per il DevSecOps: utilizzare...",
-    "excerptIT": "[Sicurezza] Il problema della sicurezza del codice non è trovare più vulnerabilità, ma capire quali meritano attenzione. L'integrazione tra SAST e LLM propone un cambio di paradigma per il...",
-    "icon": "🔐",
-    "link": "https://www.cybersecurity360.it/soluzioni-aziendali/devsecops-e-ai-come-ridurre-i-falsi-positivi-nellanalisi-di-sicurezza-del-codice/"
-  },
-  {
     "id": "news-1ec858e9",
     "date": "2026-12-23",
     "dateLabel": "Dec 23, 2026",
@@ -148,30 +208,6 @@ const NEWS = [
     "excerptIT": "[Tecnologia] Dalla ricerca scientifica alla telemedicina, dall’intelligenza artificiale nelle pubbliche amministrazioni alla competitività delle imprese. La rete Open Fiber sta contribuendo a...",
     "icon": "📡",
     "link": "https://www.corrierecomunicazioni.it/telco/fibra-ottica-dai-borghi-allo-spazio-viaggio-nellitalia-che-innova/"
-  },
-  {
-    "id": "news-7ca14df3",
-    "date": "2026-12-23",
-    "dateLabel": "Dec 23, 2026",
-    "category": "Tech",
-    "titleEN": "Telco, l’AI open source accelera: più autonomia tecnologica per gli operatori",
-    "titleIT": "Telco, l’AI open source accelera: più autonomia tecnologica per gli operatori",
-    "excerptEN": "AT&T e Gsma lanciano OTel 2.5: quattro modelli specializzati per la gestione delle reti, la risoluzione dei guasti e il supporto ai processi decisionali. Elaborati oltre 3mila miliardi di token. La...",
-    "excerptIT": "[Tecnologia] AT&T e Gsma lanciano OTel 2.5: quattro modelli specializzati per la gestione delle reti, la risoluzione dei guasti e il supporto ai processi decisionali. Elaborati oltre 3mila...",
-    "icon": "📡",
-    "link": "https://www.corrierecomunicazioni.it/telco/telco-lai-open-source-accelera-piu-autonomia-tecnologica-per-gli-operatori/"
-  },
-  {
-    "id": "news-4acd871d",
-    "date": "2026-12-23",
-    "dateLabel": "Dec 23, 2026",
-    "category": "Tech",
-    "titleEN": "Quantum computing, mercato fino a 5 miliardi nel 2030: scatta la corsa al quantum-safe",
-    "titleIT": "Quantum computing, mercato fino a 5 miliardi nel 2030: scatta la corsa al quantum-safe",
-    "excerptEN": "Banche e assicurazioni trainano gli investimenti nel quantum computing, ma la priorità è mettere in sicurezza le infrastrutture critiche entro il 2030. Gianfranco Cuscito, Managing Director e Partner...",
-    "excerptIT": "[Tecnologia] Banche e assicurazioni trainano gli investimenti nel quantum computing, ma la priorità è mettere in sicurezza le infrastrutture critiche entro il 2030. Gianfranco Cuscito,...",
-    "icon": "📡",
-    "link": "https://www.corrierecomunicazioni.it/digital-economy/quantum-computing-mercato-fino-a-5-miliardi-nel-2030-scatta-la-corsa-al-quantum-safe/"
   },
   {
     "id": "news-7fa6b829",
@@ -210,18 +246,6 @@ const NEWS = [
     "link": "https://www.darkreading.com/identity-access-management-security/identity-security-2027-four-predictions-and-recommendations"
   },
   {
-    "id": "news-0851227f",
-    "date": "2026-12-22",
-    "dateLabel": "Dec 22, 2026",
-    "category": "Security",
-    "titleEN": "NIS2 alla prova degli attacchi agentici: le raccomandazioni di Enisa",
-    "titleIT": "NIS2 alla prova degli attacchi agentici: le raccomandazioni di Enisa",
-    "excerptEN": "Enisa ha messo in consultazione fino al 21 gennaio 2027 una bozza con 13 controlli e 11 rischi legati alle minacce AI per i soggetti NIS2. Gli attacchi agentici impongono difese più rapide, ma...",
-    "excerptIT": "[Sicurezza] Enisa ha messo in consultazione fino al 21 gennaio 2027 una bozza con 13 controlli e 11 rischi legati alle minacce AI per i soggetti NIS2. Gli attacchi agentici impongono difese...",
-    "icon": "🔐",
-    "link": "https://www.cybersecurity360.it/nuove-minacce/nis2-alla-prova-degli-attacchi-agentici-le-raccomandazioni-di-enisa/"
-  },
-  {
     "id": "news-93e72495",
     "date": "2026-12-21",
     "dateLabel": "Dec 21, 2026",
@@ -232,42 +256,6 @@ const NEWS = [
     "excerptIT": "[ISACA] Explore key questions that should be asked and understood by audit professionals for more meaningful access reviews.",
     "icon": "🏛️",
     "link": "https://www.isaca.org/resources/news-and-trends/isaca-now-blog/2026/when-a-clean-access-review-means-nothing"
-  },
-  {
-    "id": "news-86ceb2de",
-    "date": "2026-12-21",
-    "dateLabel": "Dec 21, 2026",
-    "category": "Security",
-    "titleEN": "AI Auditors Are Training Up to Find Proof of Governance in Action",
-    "titleIT": "AI Auditors Are Training Up to Find Proof of Governance in Action",
-    "excerptEN": "A new certificate teaches auditors how to ask for and evaluate proof that AI governance isn't just a vague checklist filed someplace.",
-    "excerptIT": "[Sicurezza] A new certificate teaches auditors how to ask for and evaluate proof that AI governance isn't just a vague checklist filed someplace.",
-    "icon": "🔐",
-    "link": "https://www.darkreading.com/cybersecurity-careers/ai-auditors-trust-issues-job-requirement"
-  },
-  {
-    "id": "news-05de198f",
-    "date": "2026-12-21",
-    "dateLabel": "Dec 21, 2026",
-    "category": "Security",
-    "titleEN": "1Password Breach Illustrates the Dangers of Fake Interviews",
-    "titleIT": "1Password Breach Illustrates the Dangers of Fake Interviews",
-    "excerptEN": "A phony \"live coding challenge\" posed to a developer shows how attackers can jump from personal devices to the corporate network in just a few steps.",
-    "excerptIT": "[Sicurezza] A phony \"live coding challenge\" posed to a developer shows how attackers can jump from personal devices to the corporate network in just a few steps.",
-    "icon": "🔐",
-    "link": "https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews"
-  },
-  {
-    "id": "news-c1fbdb92",
-    "date": "2026-12-21",
-    "dateLabel": "Dec 21, 2026",
-    "category": "Security",
-    "titleEN": "Pig Butchering Scam Adds Mobile Malware to Steal Crypto, Keychains",
-    "titleIT": "Pig Butchering Scam Adds Mobile Malware to Steal Crypto, Keychains",
-    "excerptEN": "The threat actors behind AuroraEx, a cryptocurrency investment scam, have found new ways to steal funds from unsuspecting victims.",
-    "excerptIT": "[Sicurezza] The threat actors behind AuroraEx, a cryptocurrency investment scam, have found new ways to steal funds from unsuspecting victims.",
-    "icon": "🔐",
-    "link": "https://www.darkreading.com/mobile-security/pig-butchering-scam-mobile-malware-crypto-keychains"
   },
   {
     "id": "news-d4f119a8",
