@@ -1,6 +1,6 @@
 // ============================================================
 //  news-data.js — GRC Prep Studio
-//  Aggiornato automaticamente il 2026-12-24 14:43 UTC
+//  Aggiornato automaticamente il 2026-12-25 14:37 UTC
 //  Script: update_news.py | GitHub Actions
 // ============================================================
 
@@ -16,6 +16,54 @@ const NEWS = [
     "excerptIT": "[Sicurezza] [VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats",
     "icon": "🔐",
     "link": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats"
+  },
+  {
+    "id": "news-be8af6cf",
+    "date": "2026-12-25",
+    "dateLabel": "Dec 25, 2026",
+    "category": "Security",
+    "titleEN": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+    "titleIT": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+    "excerptEN": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in...",
+    "excerptIT": "[Sicurezza] Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra),...",
+    "icon": "🔐",
+    "link": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html"
+  },
+  {
+    "id": "news-0af394d6",
+    "date": "2026-12-25",
+    "dateLabel": "Dec 25, 2026",
+    "category": "Security",
+    "titleEN": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+    "titleIT": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+    "excerptEN": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges. The modification, which...",
+    "excerptIT": "[Sicurezza] Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges. The...",
+    "icon": "🔐",
+    "link": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html"
+  },
+  {
+    "id": "news-51201d02",
+    "date": "2026-12-25",
+    "dateLabel": "Dec 25, 2026",
+    "category": "Security",
+    "titleEN": "Avast antivirus, sconti fino al 60% sul primo anno: protezione per 10 dispositivi contro malware, ransomware e phishing",
+    "titleIT": "Avast antivirus, sconti fino al 60% sul primo anno: protezione per 10 dispositivi contro malware, ransomware e phishing",
+    "excerptEN": "Avast propone sconti fino al 60% sul primo anno per le sue soluzioni di sicurezza. I pacchetti proteggono fino a 10 dispositivi e includono strumenti contro malware, ransomware, phishing e truffe...",
+    "excerptIT": "[Sicurezza] Avast propone sconti fino al 60% sul primo anno per le sue soluzioni di sicurezza. I pacchetti proteggono fino a 10 dispositivi e includono strumenti contro malware, ransomware,...",
+    "icon": "🔐",
+    "link": "https://www.cybersecurity360.it/cultura-cyber/avast-antivirus-sconti-60-per-cento-protezione-dispositivi/"
+  },
+  {
+    "id": "news-1cd1e903",
+    "date": "2026-12-24",
+    "dateLabel": "Dec 24, 2026",
+    "category": "Security",
+    "titleEN": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+    "titleIT": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+    "excerptEN": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as...",
+    "excerptIT": "[Sicurezza] PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what...",
+    "icon": "🔐",
+    "link": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html"
   },
   {
     "id": "news-5ecccbb6",
@@ -40,42 +88,6 @@ const NEWS = [
     "excerptIT": "[Sicurezza] A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work. The people suspected of hijacking a newsroom's confidential...",
     "icon": "🔐",
     "link": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html"
-  },
-  {
-    "id": "news-ccbc475c",
-    "date": "2026-12-24",
-    "dateLabel": "Dec 24, 2026",
-    "category": "Security",
-    "titleEN": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
-    "titleIT": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
-    "excerptEN": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure....",
-    "excerptIT": "[Sicurezza] Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI)...",
-    "icon": "🔐",
-    "link": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html"
-  },
-  {
-    "id": "news-bd5777a3",
-    "date": "2026-12-24",
-    "dateLabel": "Dec 24, 2026",
-    "category": "Security",
-    "titleEN": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
-    "titleIT": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
-    "excerptEN": "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned. The three critical-severity security flaws are...",
-    "excerptIT": "[Sicurezza] Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned. The three critical-severity...",
-    "icon": "🔐",
-    "link": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html"
-  },
-  {
-    "id": "news-06e28d8a",
-    "date": "2026-12-24",
-    "dateLabel": "Dec 24, 2026",
-    "category": "Security",
-    "titleEN": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
-    "titleIT": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
-    "excerptEN": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited...",
-    "excerptIT": "[Sicurezza] The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known...",
-    "icon": "🔐",
-    "link": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html"
   },
   {
     "id": "news-f73c7d57",
@@ -172,18 +184,6 @@ const NEWS = [
     "excerptIT": "[Sicurezza] La sfida della Shadow AI in azienda consiste nell’uso di applicazioni, servizi o agenti automatizzati di intelligenza artificiale al di fuori delle policy approvate e dei sistemi...",
     "icon": "🔐",
     "link": "https://www.cybersecurity360.it/nuove-minacce/shadow-ai-il-rischio-piu-pericoloso-legato-allai-e-gia-in-azienda/"
-  },
-  {
-    "id": "news-0faa0ce3",
-    "date": "2026-12-23",
-    "dateLabel": "Dec 23, 2026",
-    "category": "Security",
-    "titleEN": "NIS2 e misure rafforzate: vediamo se siamo giunti al traguardo",
-    "titleIT": "NIS2 e misure rafforzate: vediamo se siamo giunti al traguardo",
-    "excerptEN": "Forse è l'ora di smettere di domandarci quando saremo finalmente conformi alla NIS2 e iniziare a chiederci quando saremo realmente in grado di affrontare ciò per cui la NIS2 è stata concepita. Perché...",
-    "excerptIT": "[Sicurezza] Forse è l'ora di smettere di domandarci quando saremo finalmente conformi alla NIS2 e iniziare a chiederci quando saremo realmente in grado di affrontare ciò per cui la NIS2 è...",
-    "icon": "🔐",
-    "link": "https://www.cybersecurity360.it/legal/nis2-e-misure-rafforzate-vediamo-se-siamo-giunti-al-traguardo/"
   },
   {
     "id": "news-1ec858e9",
