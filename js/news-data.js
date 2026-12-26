@@ -1,6 +1,6 @@
 // ============================================================
 //  news-data.js — GRC Prep Studio
-//  Aggiornato automaticamente il 2026-12-25 14:37 UTC
+//  Aggiornato automaticamente il 2026-12-26 14:01 UTC
 //  Script: update_news.py | GitHub Actions
 // ============================================================
 
@@ -16,6 +16,54 @@ const NEWS = [
     "excerptIT": "[Sicurezza] [VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats",
     "icon": "🔐",
     "link": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats"
+  },
+  {
+    "id": "news-b1e54dda",
+    "date": "2026-12-26",
+    "dateLabel": "Dec 26, 2026",
+    "category": "Security",
+    "titleEN": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+    "titleIT": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+    "excerptEN": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of...",
+    "excerptIT": "[Sicurezza] Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited...",
+    "icon": "🔐",
+    "link": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html"
+  },
+  {
+    "id": "news-d5ace303",
+    "date": "2026-12-26",
+    "dateLabel": "Dec 26, 2026",
+    "category": "Security",
+    "titleEN": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+    "titleIT": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+    "excerptEN": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to...",
+    "excerptIT": "[Sicurezza] Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack...",
+    "icon": "🔐",
+    "link": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html"
+  },
+  {
+    "id": "news-ffc0371f",
+    "date": "2026-12-26",
+    "dateLabel": "Dec 26, 2026",
+    "category": "Security",
+    "titleEN": "Attacco informatico a Nexi: perché il furto dei CVV è rilevante",
+    "titleIT": "Attacco informatico a Nexi: perché il furto dei CVV è rilevante",
+    "excerptEN": "L'attacco informatico a Nexi ha coinvolto dati di carte relativi a circa 42 mila transazioni, anche i codici di sicurezza (CVV) in alcuni casi. Il gruppo riferisce di aver contenuto l'incidente, ma...",
+    "excerptIT": "[Sicurezza] L'attacco informatico a Nexi ha coinvolto dati di carte relativi a circa 42 mila transazioni, anche i codici di sicurezza (CVV) in alcuni casi. Il gruppo riferisce di aver...",
+    "icon": "🔐",
+    "link": "https://www.cybersecurity360.it/nuove-minacce/attacco-informatico-a-nexi-perche-il-furto-dei-cvv-e-rilevante/"
+  },
+  {
+    "id": "news-cea050f9",
+    "date": "2026-12-25",
+    "dateLabel": "Dec 25, 2026",
+    "category": "Security",
+    "titleEN": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+    "titleIT": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+    "excerptEN": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target...",
+    "excerptIT": "[Sicurezza] Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack...",
+    "icon": "🔐",
+    "link": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html"
   },
   {
     "id": "news-be8af6cf",
@@ -42,6 +90,30 @@ const NEWS = [
     "link": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html"
   },
   {
+    "id": "news-3cde5ea5",
+    "date": "2026-12-25",
+    "dateLabel": "Dec 25, 2026",
+    "category": "Security",
+    "titleEN": "Dora, incidenti informatici: come segnalarli alla Banca d’Italia",
+    "titleIT": "Dora, incidenti informatici: come segnalarli alla Banca d’Italia",
+    "excerptEN": "La Banca d’Italia ha pubblicato le istruzioni e il modulo per la segnalazione degli incidenti informatici gravi nel quadro di Dora. Dal primo gennaio 2027 l’obbligo si estende agli intermediari...",
+    "excerptIT": "[Sicurezza] La Banca d’Italia ha pubblicato le istruzioni e il modulo per la segnalazione degli incidenti informatici gravi nel quadro di Dora. Dal primo gennaio 2027 l’obbligo si estende...",
+    "icon": "🔐",
+    "link": "https://www.cybersecurity360.it/legal/dora-incidenti-informatici-come-segnalarli-alla-banca-ditalia/"
+  },
+  {
+    "id": "news-41714f5b",
+    "date": "2026-12-25",
+    "dateLabel": "Dec 25, 2026",
+    "category": "Security",
+    "titleEN": "Attacco ad A2A a Natale: chiariamo le conseguenze",
+    "titleIT": "Attacco ad A2A a Natale: chiariamo le conseguenze",
+    "excerptEN": "Un tentativo di attacco informatico ad A2A ha bloccato sito, area clienti e app dalla Vigilia. Non sono accertati furti di dati o danni alle forniture. Chiariamo punti chiave, distinguendo tra DDoS e...",
+    "excerptIT": "[Sicurezza] Un tentativo di attacco informatico ad A2A ha bloccato sito, area clienti e app dalla Vigilia. Non sono accertati furti di dati o danni alle forniture. Chiariamo punti chiave,...",
+    "icon": "🔐",
+    "link": "https://www.cybersecurity360.it/nuove-minacce/attacco-ad-a2a-a-natale-chiariamo-le-conseguenze/"
+  },
+  {
     "id": "news-51201d02",
     "date": "2026-12-25",
     "dateLabel": "Dec 25, 2026",
@@ -52,42 +124,6 @@ const NEWS = [
     "excerptIT": "[Sicurezza] Avast propone sconti fino al 60% sul primo anno per le sue soluzioni di sicurezza. I pacchetti proteggono fino a 10 dispositivi e includono strumenti contro malware, ransomware,...",
     "icon": "🔐",
     "link": "https://www.cybersecurity360.it/cultura-cyber/avast-antivirus-sconti-60-per-cento-protezione-dispositivi/"
-  },
-  {
-    "id": "news-1cd1e903",
-    "date": "2026-12-24",
-    "dateLabel": "Dec 24, 2026",
-    "category": "Security",
-    "titleEN": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
-    "titleIT": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
-    "excerptEN": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as...",
-    "excerptIT": "[Sicurezza] PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what...",
-    "icon": "🔐",
-    "link": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html"
-  },
-  {
-    "id": "news-5ecccbb6",
-    "date": "2026-12-24",
-    "dateLabel": "Dec 24, 2026",
-    "category": "Security",
-    "titleEN": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
-    "titleIT": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
-    "excerptEN": "The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that spans more than 300...",
-    "excerptIT": "[Sicurezza] The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that...",
-    "icon": "🔐",
-    "link": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html"
-  },
-  {
-    "id": "news-51991465",
-    "date": "2026-12-24",
-    "dateLabel": "Dec 24, 2026",
-    "category": "Security",
-    "titleEN": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
-    "titleIT": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
-    "excerptEN": "A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work. The people suspected of hijacking a newsroom's confidential tip line seem to have...",
-    "excerptIT": "[Sicurezza] A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work. The people suspected of hijacking a newsroom's confidential...",
-    "icon": "🔐",
-    "link": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html"
   },
   {
     "id": "news-f73c7d57",
@@ -138,18 +174,6 @@ const NEWS = [
     "link": "https://www.cybersecurity360.it/cultura-cyber/mamma-ho-perso-il-controllo/"
   },
   {
-    "id": "news-31d3febf",
-    "date": "2026-12-24",
-    "dateLabel": "Dec 24, 2026",
-    "category": "Security",
-    "titleEN": "Cyber attacchi, è escalation e il 2027 si annuncia terribile: ecco perché",
-    "titleIT": "Cyber attacchi, è escalation e il 2027 si annuncia terribile: ecco perché",
-    "excerptEN": "I dati sono da cyber pandemia. Aumento a doppia cifra percentuale di attacchi e di vulnerabilità scoperte, secondo gli ultimi report. Tutta colpa dell'AI. Le autorità sono sommerse. Idem gli esperti....",
-    "excerptIT": "[Sicurezza] I dati sono da cyber pandemia. Aumento a doppia cifra percentuale di attacchi e di vulnerabilità scoperte, secondo gli ultimi report. Tutta colpa dell'AI. Le autorità sono...",
-    "icon": "🔐",
-    "link": "https://www.cybersecurity360.it/nuove-minacce/cyber-attacchi-e-escalation-e-il-2027-si-annuncia-terribile-ecco-perche/"
-  },
-  {
     "id": "news-a944ca3e",
     "date": "2026-12-23",
     "dateLabel": "Dec 23, 2026",
@@ -160,30 +184,6 @@ const NEWS = [
     "excerptIT": "[ISACA] The refreshed COBIT framework, COBIT 7, is designed to be more user-friendly, as the digital format, role-based views and practical artifacts help users to apply the framework...",
     "icon": "🏛️",
     "link": "https://www.isaca.org/resources/news-and-trends/isaca-now-blog/2026/adopting-cobit-7-a-more-modern-user-friendly-framework"
-  },
-  {
-    "id": "news-46e4c98e",
-    "date": "2026-12-23",
-    "dateLabel": "Dec 23, 2026",
-    "category": "Security",
-    "titleEN": "IIS2Bleed, oltre la patch: anatomia dell’exploit e strategie di difesa per i server IIS",
-    "titleIT": "IIS2Bleed, oltre la patch: anatomia dell’exploit e strategie di difesa per i server IIS",
-    "excerptEN": "Un server risponde «404 Not Found», ma il contenuto del file è già nella sua memoria. Da questo apparente paradosso emerge la pericolosità di IIS2Bleed. Il racconto di chi ha scoperto la...",
-    "excerptIT": "[Sicurezza] Un server risponde «404 Not Found», ma il contenuto del file è già nella sua memoria. Da questo apparente paradosso emerge la pericolosità di IIS2Bleed. Il racconto di chi ha...",
-    "icon": "🔐",
-    "link": "https://www.cybersecurity360.it/nuove-minacce/iis2bleed-oltre-la-patch-anatomia-dellexploit-e-strategie-di-difesa-per-i-server-iis/"
-  },
-  {
-    "id": "news-33e16a0d",
-    "date": "2026-12-23",
-    "dateLabel": "Dec 23, 2026",
-    "category": "Security",
-    "titleEN": "Shadow AI: il rischio più pericoloso legato all’AI è già in azienda",
-    "titleIT": "Shadow AI: il rischio più pericoloso legato all’AI è già in azienda",
-    "excerptEN": "La sfida della Shadow AI in azienda consiste nell’uso di applicazioni, servizi o agenti automatizzati di intelligenza artificiale al di fuori delle policy approvate e dei sistemi di controllo...",
-    "excerptIT": "[Sicurezza] La sfida della Shadow AI in azienda consiste nell’uso di applicazioni, servizi o agenti automatizzati di intelligenza artificiale al di fuori delle policy approvate e dei sistemi...",
-    "icon": "🔐",
-    "link": "https://www.cybersecurity360.it/nuove-minacce/shadow-ai-il-rischio-piu-pericoloso-legato-allai-e-gia-in-azienda/"
   },
   {
     "id": "news-1ec858e9",
