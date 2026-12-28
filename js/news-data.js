@@ -1,6 +1,6 @@
 // ============================================================
 //  news-data.js — GRC Prep Studio
-//  Aggiornato automaticamente il 2026-12-27 14:19 UTC
+//  Aggiornato automaticamente il 2026-12-28 17:36 UTC
 //  Script: update_news.py | GitHub Actions
 // ============================================================
 
@@ -18,28 +18,148 @@ const NEWS = [
     "link": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats"
   },
   {
-    "id": "news-b1e54dda",
-    "date": "2026-12-26",
-    "dateLabel": "Dec 26, 2026",
+    "id": "news-b81a2bdc",
+    "date": "2026-12-28",
+    "dateLabel": "Dec 28, 2026",
     "category": "Security",
-    "titleEN": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
-    "titleIT": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
-    "excerptEN": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of...",
-    "excerptIT": "[Sicurezza] Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited...",
+    "titleEN": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
+    "titleIT": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
+    "excerptEN": "Cybersecurity researchers have disclosed details of a cybersecurity campaign in which an unknown threat actor has been observed attempting to target artificial intelligence (AI) infrastructure with...",
+    "excerptIT": "[Sicurezza] Cybersecurity researchers have disclosed details of a cybersecurity campaign in which an unknown threat actor has been observed attempting to target artificial intelligence (AI)...",
     "icon": "🔐",
-    "link": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html"
+    "link": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html"
   },
   {
-    "id": "news-d5ace303",
-    "date": "2026-12-26",
-    "dateLabel": "Dec 26, 2026",
+    "id": "news-7afb67cc",
+    "date": "2026-12-28",
+    "dateLabel": "Dec 28, 2026",
     "category": "Security",
-    "titleEN": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
-    "titleIT": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
-    "excerptEN": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to...",
-    "excerptIT": "[Sicurezza] Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack...",
+    "titleEN": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
+    "titleIT": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
+    "excerptEN": "Unknown threat actors managed to push nine malicious versions of a Python library named adalflow over a span of two hours to push a credential stealer, according to findings from StepSecurity. The...",
+    "excerptIT": "[Sicurezza] Unknown threat actors managed to push nine malicious versions of a Python library named adalflow over a span of two hours to push a credential stealer, according to findings from...",
     "icon": "🔐",
-    "link": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html"
+    "link": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html"
+  },
+  {
+    "id": "news-2379fce1",
+    "date": "2026-12-28",
+    "dateLabel": "Dec 28, 2026",
+    "category": "Security",
+    "titleEN": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
+    "titleIT": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
+    "excerptEN": "Cybersecurity researchers have disclosed details of a sophisticated malware campaign dubbed CryRaster that employs three seemingly harmless npm packages to distribute a Windows remote access trojan...",
+    "excerptIT": "[Sicurezza] Cybersecurity researchers have disclosed details of a sophisticated malware campaign dubbed CryRaster that employs three seemingly harmless npm packages to distribute a Windows...",
+    "icon": "🔐",
+    "link": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html"
+  },
+  {
+    "id": "news-28d0abd9",
+    "date": "2026-12-28",
+    "dateLabel": "Dec 28, 2026",
+    "category": "Security",
+    "titleEN": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
+    "titleIT": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
+    "excerptEN": "Google on Sunday said it has started rolling out safeguards into its latest Gemini artificial intelligence (AI) models to prevent them from being used to crack widely-used cryptographic schemes,...",
+    "excerptIT": "[Sicurezza] Google on Sunday said it has started rolling out safeguards into its latest Gemini artificial intelligence (AI) models to prevent them from being used to crack widely-used...",
+    "icon": "🔐",
+    "link": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html"
+  },
+  {
+    "id": "news-416caeb4",
+    "date": "2026-12-28",
+    "dateLabel": "Dec 28, 2026",
+    "category": "Security",
+    "titleEN": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+    "titleIT": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+    "excerptEN": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to...",
+    "excerptIT": "[Sicurezza] A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx...",
+    "icon": "🔐",
+    "link": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html"
+  },
+  {
+    "id": "news-4bd2e925",
+    "date": "2026-12-28",
+    "dateLabel": "Dec 28, 2026",
+    "category": "Security",
+    "titleEN": "Re-Evaluating the Cyber Crystal Ball: Did 2026 Live Up to Expectations?",
+    "titleIT": "Re-Evaluating the Cyber Crystal Ball: Did 2026 Live Up to Expectations?",
+    "excerptEN": "A year after Dark Reading’s 2026 prediction roundup, the results show which cybersecurity trends accelerated, which stalled, and where AI changed the story without rewriting the fundamentals.",
+    "excerptIT": "[Sicurezza] A year after Dark Reading’s 2026 prediction roundup, the results show which cybersecurity trends accelerated, which stalled, and where AI changed the story without rewriting the...",
+    "icon": "🔐",
+    "link": "https://www.darkreading.com/threat-intelligence/cyber-crystal-ball-2026-expectation"
+  },
+  {
+    "id": "news-bc9924b5",
+    "date": "2026-12-28",
+    "dateLabel": "Dec 28, 2026",
+    "category": "Security",
+    "titleEN": "Backdoor in Debian Linux",
+    "titleIT": "Backdoor in Debian Linux",
+    "excerptEN": "Google just discovered a backdoor in Debian Linux: During an audit of Debian packages, we discovered a backdoor in anacron affecting versions 2.3-46 through 2.3-53. This backdoor allows an attacker...",
+    "excerptIT": "[Sicurezza] Google just discovered a backdoor in Debian Linux: During an audit of Debian packages, we discovered a backdoor in anacron affecting versions 2.3-46 through 2.3-53. This backdoor...",
+    "icon": "🔐",
+    "link": "https://www.schneier.com/blog/archives/2026/12/backdoor-in-debian-linux.html"
+  },
+  {
+    "id": "news-ffe1a1e1",
+    "date": "2026-12-28",
+    "dateLabel": "Dec 28, 2026",
+    "category": "Security",
+    "titleEN": "Dall’automobile alla rete elettrica, i rischi cyber nascosti nelle colonnine di ricarica",
+    "titleIT": "Dall’automobile alla rete elettrica, i rischi cyber nascosti nelle colonnine di ricarica",
+    "excerptEN": "La ricarica intelligente lega auto, colonnine e piattaforme cloud. I sistemi di gestione possono diventare bersagli di attacchi coordinati, ma i disservizi già documentati vanno distinti dagli...",
+    "excerptIT": "[Sicurezza] La ricarica intelligente lega auto, colonnine e piattaforme cloud. I sistemi di gestione possono diventare bersagli di attacchi coordinati, ma i disservizi già documentati vanno...",
+    "icon": "🔐",
+    "link": "https://www.cybersecurity360.it/outlook/rischi-cyber-colonnine-ricarica/"
+  },
+  {
+    "id": "news-b9ead53c",
+    "date": "2026-12-28",
+    "dateLabel": "Dec 28, 2026",
+    "category": "Tech",
+    "titleEN": "Itu, l’agenda 2027: reti resilienti e due miliardi di persone da connettere",
+    "titleIT": "Itu, l’agenda 2027: reti resilienti e due miliardi di persone da connettere",
+    "excerptEN": "Nel messaggio di fine anno Doreen Bogdan-Martin richiama governi e industria alla cooperazione internazionale. Dagli standard per l’intelligenza artificiale e il 6G alla sicurezza dei cavi...",
+    "excerptIT": "[Tecnologia] Nel messaggio di fine anno Doreen Bogdan-Martin richiama governi e industria alla cooperazione internazionale. Dagli standard per l’intelligenza artificiale e il 6G alla sicurezza...",
+    "icon": "📡",
+    "link": "https://www.corrierecomunicazioni.it/telco/itu-lagenda-2027-reti-resilienti-e-due-miliardi-di-persone-da-connettere/"
+  },
+  {
+    "id": "news-e9c3e134",
+    "date": "2026-12-28",
+    "dateLabel": "Dec 28, 2026",
+    "category": "Tech",
+    "titleEN": "Telco e AI, Bazzana: “L’accesso ai dati è il vero ostacolo all’industrializzazione”",
+    "titleIT": "Telco e AI, Bazzana: “L’accesso ai dati è il vero ostacolo all’industrializzazione”",
+    "excerptEN": "Il chief artificial intelligence officer di Alten Group illustra le opportunità dell’AI per ottimizzare le reti 5G, migliorare i processi e sviluppare nuovi servizi. Sicurezza, governance dei sistemi...",
+    "excerptIT": "[Tecnologia] Il chief artificial intelligence officer di Alten Group illustra le opportunità dell’AI per ottimizzare le reti 5G, migliorare i processi e sviluppare nuovi servizi. Sicurezza,...",
+    "icon": "📡",
+    "link": "https://www.corrierecomunicazioni.it/telco/telco-e-ai-bazzana-laccesso-ai-dati-e-il-vero-ostacolo-allindustrializzazione/"
+  },
+  {
+    "id": "news-0dc0fcf1",
+    "date": "2026-12-28",
+    "dateLabel": "Dec 28, 2026",
+    "category": "Tech",
+    "titleEN": "Open Fiber, traffico Internet in crescita del 67%: aumentano i consumi di video e cloud",
+    "titleIT": "Open Fiber, traffico Internet in crescita del 67%: aumentano i consumi di video e cloud",
+    "excerptEN": "Streaming, social network e navigazione web generano oltre il 65% dei download, mentre i volumi in upload salgono del 63% su base annua. L’intelligenza artificiale è diffusa tra oltre il 90% degli...",
+    "excerptIT": "[Tecnologia] Streaming, social network e navigazione web generano oltre il 65% dei download, mentre i volumi in upload salgono del 63% su base annua. L’intelligenza artificiale è diffusa tra...",
+    "icon": "📡",
+    "link": "https://www.corrierecomunicazioni.it/telco/open-fiber-traffico-internet-in-crescita-del-67-aumentano-i-consumi-di-video-e-cloud/"
+  },
+  {
+    "id": "news-a52a3836",
+    "date": "2026-12-28",
+    "dateLabel": "Dec 28, 2026",
+    "category": "Tech",
+    "titleEN": "FiberCop, il 2026 della crescita: accelera la fibra, completati i progetti Pnrr e nuovi investimenti nell’innovazione",
+    "titleIT": "FiberCop, il 2026 della crescita: accelera la fibra, completati i progetti Pnrr e nuovi investimenti nell’innovazione",
+    "excerptEN": "A settembre la copertura Ftth raggiunge quota 16 milioni, con un incremento di 2,3 milioni su base annua. Nel terzo trimestre le linee attive aumentano del 24%. Avanti con il Piano autonomo e con la...",
+    "excerptIT": "[Tecnologia] A settembre la copertura Ftth raggiunge quota 16 milioni, con un incremento di 2,3 milioni su base annua. Nel terzo trimestre le linee attive aumentano del 24%. Avanti con il...",
+    "icon": "📡",
+    "link": "https://www.corrierecomunicazioni.it/telco/fibercop-il-2026-della-crescita-accelera-la-fibra-completati-i-progetti-pnrr-e-nuovi-investimenti-nellinnovazione/"
   },
   {
     "id": "news-ffc0371f",
@@ -52,42 +172,6 @@ const NEWS = [
     "excerptIT": "[Sicurezza] L'attacco informatico a Nexi ha coinvolto dati di carte relativi a circa 42 mila transazioni, anche i codici di sicurezza (CVV) in alcuni casi. Il gruppo riferisce di aver...",
     "icon": "🔐",
     "link": "https://www.cybersecurity360.it/nuove-minacce/attacco-informatico-a-nexi-perche-il-furto-dei-cvv-e-rilevante/"
-  },
-  {
-    "id": "news-cea050f9",
-    "date": "2026-12-25",
-    "dateLabel": "Dec 25, 2026",
-    "category": "Security",
-    "titleEN": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
-    "titleIT": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
-    "excerptEN": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target...",
-    "excerptIT": "[Sicurezza] Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack...",
-    "icon": "🔐",
-    "link": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html"
-  },
-  {
-    "id": "news-be8af6cf",
-    "date": "2026-12-25",
-    "dateLabel": "Dec 25, 2026",
-    "category": "Security",
-    "titleEN": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
-    "titleIT": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
-    "excerptEN": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in...",
-    "excerptIT": "[Sicurezza] Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra),...",
-    "icon": "🔐",
-    "link": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html"
-  },
-  {
-    "id": "news-0af394d6",
-    "date": "2026-12-25",
-    "dateLabel": "Dec 25, 2026",
-    "category": "Security",
-    "titleEN": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
-    "titleIT": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
-    "excerptEN": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges. The modification, which...",
-    "excerptIT": "[Sicurezza] Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges. The...",
-    "icon": "🔐",
-    "link": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html"
   },
   {
     "id": "news-3cde5ea5",
@@ -162,18 +246,6 @@ const NEWS = [
     "link": "https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html"
   },
   {
-    "id": "news-8b339a2e",
-    "date": "2026-12-24",
-    "dateLabel": "Dec 24, 2026",
-    "category": "Security",
-    "titleEN": "Mamma ho perso il controllo!",
-    "titleIT": "Mamma ho perso il controllo!",
-    "excerptEN": "Mantenere la capacità di controllare asset e strumenti impiegati nella gestione della sicurezza cyber dell'organizzazione è un must-have fondamentale, soprattutto con una frontiera tecnologica in...",
-    "excerptIT": "[Sicurezza] Mantenere la capacità di controllare asset e strumenti impiegati nella gestione della sicurezza cyber dell'organizzazione è un must-have fondamentale, soprattutto con una...",
-    "icon": "🔐",
-    "link": "https://www.cybersecurity360.it/cultura-cyber/mamma-ho-perso-il-controllo/"
-  },
-  {
     "id": "news-a944ca3e",
     "date": "2026-12-23",
     "dateLabel": "Dec 23, 2026",
@@ -184,30 +256,6 @@ const NEWS = [
     "excerptIT": "[ISACA] The refreshed COBIT framework, COBIT 7, is designed to be more user-friendly, as the digital format, role-based views and practical artifacts help users to apply the framework...",
     "icon": "🏛️",
     "link": "https://www.isaca.org/resources/news-and-trends/isaca-now-blog/2026/adopting-cobit-7-a-more-modern-user-friendly-framework"
-  },
-  {
-    "id": "news-1ec858e9",
-    "date": "2026-12-23",
-    "dateLabel": "Dec 23, 2026",
-    "category": "Tech",
-    "titleEN": "Gigafactory AI, Tim-Poste verso il ritiro: a rischio la candidatura italiana al progetto UE",
-    "titleIT": "Gigafactory AI, Tim-Poste verso il ritiro: a rischio la candidatura italiana al progetto UE",
-    "excerptEN": "Perplessità sui ritorni: la domanda è incerta e c'è l'obbligo di acquisto anticipato di chip. Per Intermonte l'eventuale abbandono del progetto (che costa fino a 5 miliardi di euro) sarebbe negativo...",
-    "excerptIT": "[Tecnologia] Perplessità sui ritorni: la domanda è incerta e c'è l'obbligo di acquisto anticipato di chip. Per Intermonte l'eventuale abbandono del progetto (che costa fino a 5 miliardi di...",
-    "icon": "📡",
-    "link": "https://www.corrierecomunicazioni.it/digital-economy/gigafactory-ai-tim-poste-verso-il-ritiro-a-rischio-la-candidatura-italiana-al-progetto-ue/"
-  },
-  {
-    "id": "news-a3edfc6d",
-    "date": "2026-12-23",
-    "dateLabel": "Dec 23, 2026",
-    "category": "Tech",
-    "titleEN": "Fibra ottica, dai borghi allo spazio: viaggio nell’Italia che innova",
-    "titleIT": "Fibra ottica, dai borghi allo spazio: viaggio nell’Italia che innova",
-    "excerptEN": "Dalla ricerca scientifica alla telemedicina, dall’intelligenza artificiale nelle pubbliche amministrazioni alla competitività delle imprese. La rete Open Fiber sta contribuendo a ridisegnare la...",
-    "excerptIT": "[Tecnologia] Dalla ricerca scientifica alla telemedicina, dall’intelligenza artificiale nelle pubbliche amministrazioni alla competitività delle imprese. La rete Open Fiber sta contribuendo a...",
-    "icon": "📡",
-    "link": "https://www.corrierecomunicazioni.it/telco/fibra-ottica-dai-borghi-allo-spazio-viaggio-nellitalia-che-innova/"
   },
   {
     "id": "news-7fa6b829",
@@ -232,18 +280,6 @@ const NEWS = [
     "excerptIT": "[Sicurezza] Two French nationals will face trial for allegedly playing key roles in ShinyHunters' extortion schemes and running the BreachForums cybercrime marketplace.",
     "icon": "🔐",
     "link": "https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted"
-  },
-  {
-    "id": "news-694ab31c",
-    "date": "2026-12-22",
-    "dateLabel": "Dec 22, 2026",
-    "category": "Security",
-    "titleEN": "Identity Security 2027: Four Predictions and Recommendations",
-    "titleIT": "Identity Security 2027: Four Predictions and Recommendations",
-    "excerptEN": "Agentic AI adoption, IGA mid-market expansion, SOC-identity team collaboration, and identity platform consolidation — my identity security predictions for the New Year.",
-    "excerptIT": "[Sicurezza] Agentic AI adoption, IGA mid-market expansion, SOC-identity team collaboration, and identity platform consolidation — my identity security predictions for the New Year.",
-    "icon": "🔐",
-    "link": "https://www.darkreading.com/identity-access-management-security/identity-security-2027-four-predictions-and-recommendations"
   },
   {
     "id": "news-93e72495",
