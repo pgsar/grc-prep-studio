@@ -1,81 +1,165 @@
 // ============================================================
 //  news-data.js — GRC Prep Studio
-//  Aggiornato automaticamente il 2026-12-28 17:36 UTC
+//  Aggiornato automaticamente il 2026-12-29 15:41 UTC
 //  Script: update_news.py | GitHub Actions
 // ============================================================
 
 const NEWS = [
   {
-    "id": "news-87408a12",
-    "date": "2027-02-09",
-    "dateLabel": "Feb 09, 2027",
-    "category": "Security",
-    "titleEN": "[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats",
-    "titleIT": "[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats",
-    "excerptEN": "[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats",
-    "excerptIT": "[Sicurezza] [VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats",
-    "icon": "🔐",
-    "link": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats"
+    "id": "news-febf07de",
+    "date": "2026-12-29",
+    "dateLabel": "Dec 29, 2026",
+    "category": "ISACA",
+    "titleEN": "When a Critical Vulnerability Lands: What Risk-Based Prioritization Looks Like in Practice",
+    "titleIT": "When a Critical Vulnerability Lands: What Risk-Based Prioritization Looks Like in Practice",
+    "excerptEN": "Explore a risk-based approach to vulnerability prioritization in cybersecurity, emphasizing the importance of governance, context and human decision-making for effective remediation.",
+    "excerptIT": "[ISACA] Explore a risk-based approach to vulnerability prioritization in cybersecurity, emphasizing the importance of governance, context and human decision-making for effective...",
+    "icon": "🏛️",
+    "link": "https://www.isaca.org/resources/news-and-trends/isaca-now-blog/2026/when-a-critical-vulnerability-lands-what-risk-based-prioritization-looks-like-in-practice"
   },
   {
-    "id": "news-b81a2bdc",
+    "id": "news-46b90436",
+    "date": "2026-12-29",
+    "dateLabel": "Dec 29, 2026",
+    "category": "Security",
+    "titleEN": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
+    "titleIT": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
+    "excerptEN": "Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution. The vulnerability, which does...",
+    "excerptIT": "[Sicurezza] Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution. The...",
+    "icon": "🔐",
+    "link": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html"
+  },
+  {
+    "id": "news-3bc13013",
+    "date": "2026-12-29",
+    "dateLabel": "Dec 29, 2026",
+    "category": "Security",
+    "titleEN": "A Defensive Framework to Mitigate Agentic Attacks",
+    "titleIT": "A Defensive Framework to Mitigate Agentic Attacks",
+    "excerptEN": "The intrusion attack no longer needs a person Attackers now hand the whole intrusion to software. Agentic offensive frameworks give AI agents a goal and a set of ordinary hacking tools. The agents...",
+    "excerptIT": "[Sicurezza] The intrusion attack no longer needs a person Attackers now hand the whole intrusion to software. Agentic offensive frameworks give AI agents a goal and a set of ordinary hacking...",
+    "icon": "🔐",
+    "link": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html"
+  },
+  {
+    "id": "news-1a243f75",
+    "date": "2026-12-29",
+    "dateLabel": "Dec 29, 2026",
+    "category": "Security",
+    "titleEN": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws",
+    "titleIT": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws",
+    "excerptEN": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added three security flaws impacting Six Apart Movable Type, SonicWall Secure Mobile Access 1000 (SMA 1000) series...",
+    "excerptIT": "[Sicurezza] The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added three security flaws impacting Six Apart Movable Type, SonicWall Secure Mobile Access 1000 (SMA...",
+    "icon": "🔐",
+    "link": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html"
+  },
+  {
+    "id": "news-d5d0745f",
+    "date": "2026-12-29",
+    "dateLabel": "Dec 29, 2026",
+    "category": "Security",
+    "titleEN": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+    "titleIT": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+    "excerptEN": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. The vulnerability, tracked as...",
+    "excerptIT": "[Sicurezza] A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. The vulnerability,...",
+    "icon": "🔐",
+    "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html"
+  },
+  {
+    "id": "news-c37a9bed",
+    "date": "2026-12-29",
+    "dateLabel": "Dec 29, 2026",
+    "category": "Security",
+    "titleEN": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+    "titleIT": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+    "excerptEN": "Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform. \"Exploitation of the...",
+    "excerptIT": "[Sicurezza] Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform....",
+    "icon": "🔐",
+    "link": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html"
+  },
+  {
+    "id": "news-e6b1bbba",
+    "date": "2026-12-29",
+    "dateLabel": "Dec 29, 2026",
+    "category": "Security",
+    "titleEN": "3 AI Adoption Risks That Can Be Corrected — If You Act Now",
+    "titleIT": "3 AI Adoption Risks That Can Be Corrected — If You Act Now",
+    "excerptEN": "Rapid deployment of AI has expanded enterprise attack surfaces with insecure MCP servers, over-privileged agents, and other issues that threat actors are all too eager to weaponize.",
+    "excerptIT": "[Sicurezza] Rapid deployment of AI has expanded enterprise attack surfaces with insecure MCP servers, over-privileged agents, and other issues that threat actors are all too eager to...",
+    "icon": "🔐",
+    "link": "https://www.darkreading.com/cybersecurity-operations/ai-adoption-risks-corrected-act-now"
+  },
+  {
+    "id": "news-aaf486c1",
+    "date": "2026-12-29",
+    "dateLabel": "Dec 29, 2026",
+    "category": "Security",
+    "titleEN": "Effetto spettatore nei SOC: quando la responsabilità condivisa diventa una vulnerabilità",
+    "titleIT": "Effetto spettatore nei SOC: quando la responsabilità condivisa diventa una vulnerabilità",
+    "excerptEN": "La visibilità di una minaccia non garantisce la capacità di reagire. Quando tutti ricevono lo stesso allarme, ciascuno può presumere che intervenga qualcun altro. L'effetto spettatore mette in...",
+    "excerptIT": "[Sicurezza] La visibilità di una minaccia non garantisce la capacità di reagire. Quando tutti ricevono lo stesso allarme, ciascuno può presumere che intervenga qualcun altro. L'effetto...",
+    "icon": "🔐",
+    "link": "https://www.cybersecurity360.it/nuove-minacce/effetto-spettatore-nei-soc-quando-la-responsabilita-condivisa-diventa-una-vulnerabilita/"
+  },
+  {
+    "id": "news-16960b13",
+    "date": "2026-12-29",
+    "dateLabel": "Dec 29, 2026",
+    "category": "Security",
+    "titleEN": "AI in azienda: il rischio cambia anche quando la licenza resta la stessa",
+    "titleIT": "AI in azienda: il rischio cambia anche quando la licenza resta la stessa",
+    "excerptEN": "I casi Cursor e Claude Desktop evidenziano due criticità diverse, dalla compromissione della filiera software alla trasparenza dei trattamenti. Per CISO, IT manager e CdA si pone un problema comune:...",
+    "excerptIT": "[Sicurezza] I casi Cursor e Claude Desktop evidenziano due criticità diverse, dalla compromissione della filiera software alla trasparenza dei trattamenti. Per CISO, IT manager e CdA si pone...",
+    "icon": "🔐",
+    "link": "https://www.cybersecurity360.it/cultura-cyber/ai-in-azienda-il-rischio-cambia-anche-quando-la-licenza-resta-la-stessa/"
+  },
+  {
+    "id": "news-8a39608f",
+    "date": "2026-12-29",
+    "dateLabel": "Dec 29, 2026",
+    "category": "Security",
+    "titleEN": "DPIA, LIA e FRIA: quando servono, in quale ordine e come coordinarle",
+    "titleIT": "DPIA, LIA e FRIA: quando servono, in quale ordine e come coordinarle",
+    "excerptEN": "La DPIA si apre per prima e si chiude per ultima: una regola solo apparentemente controintuitiva. Il coordinamento con LIA e FRIA richiede infatti un processo decisionale integrato, nel quale la base...",
+    "excerptIT": "[Sicurezza] La DPIA si apre per prima e si chiude per ultima: una regola solo apparentemente controintuitiva. Il coordinamento con LIA e FRIA richiede infatti un processo decisionale...",
+    "icon": "🔐",
+    "link": "https://www.cybersecurity360.it/legal/privacy-dati-personali/dpia-lia-e-fria-quando-servono-in-quale-ordine-e-come-coordinarle/"
+  },
+  {
+    "id": "news-a3f8b525",
+    "date": "2026-12-29",
+    "dateLabel": "Dec 29, 2026",
+    "category": "Tech",
+    "titleEN": "AI, le telco puntano sull’edge per aumentare le capacità di elaborazione",
+    "titleIT": "AI, le telco puntano sull’edge per aumentare le capacità di elaborazione",
+    "excerptEN": "Secondo il report “Tmt Predictions 2027” di Deloitte, gli operatori Tlc dovranno attendersi i ritorni più concreti dall’ottimizzazione delle reti e dei processi interni, mentre i servizi ai clienti...",
+    "excerptIT": "[Tecnologia] Secondo il report “Tmt Predictions 2027” di Deloitte, gli operatori Tlc dovranno attendersi i ritorni più concreti dall’ottimizzazione delle reti e dei processi interni, mentre i...",
+    "icon": "📡",
+    "link": "https://www.corrierecomunicazioni.it/telco/ai-le-telco-puntano-sulledge-per-aumentare-le-capacita-di-elaborazione/"
+  },
+  {
+    "id": "news-fa53fbef",
+    "date": "2026-12-28",
+    "dateLabel": "Dec 28, 2026",
+    "category": "ISACA",
+    "titleEN": "AI Governance, Assurance and Accountability",
+    "titleIT": "AI Governance, Assurance and Accountability",
+    "excerptEN": "Absent the visibility needed to understand how AI decisions are happening, providing the needed assurance will be extremely difficult.",
+    "excerptIT": "[ISACA] Absent the visibility needed to understand how AI decisions are happening, providing the needed assurance will be extremely difficult.",
+    "icon": "🏛️",
+    "link": "https://www.isaca.org/resources/news-and-trends/isaca-now-blog/2026/ai-governance-assurance-and-accountability"
+  },
+  {
+    "id": "news-8186e076",
     "date": "2026-12-28",
     "dateLabel": "Dec 28, 2026",
     "category": "Security",
-    "titleEN": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
-    "titleIT": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
-    "excerptEN": "Cybersecurity researchers have disclosed details of a cybersecurity campaign in which an unknown threat actor has been observed attempting to target artificial intelligence (AI) infrastructure with...",
-    "excerptIT": "[Sicurezza] Cybersecurity researchers have disclosed details of a cybersecurity campaign in which an unknown threat actor has been observed attempting to target artificial intelligence (AI)...",
+    "titleEN": "A Tour of Hacktivism in the United States",
+    "titleIT": "A Tour of Hacktivism in the United States",
+    "excerptEN": "Dark Reading Confidential Episode 24: Threat landscape experts offer an overview of hacktivism in the US, including what is and isn't hacktivism, and who needs to care about it.",
+    "excerptIT": "[Sicurezza] Dark Reading Confidential Episode 24: Threat landscape experts offer an overview of hacktivism in the US, including what is and isn't hacktivism, and who needs to care about it.",
     "icon": "🔐",
-    "link": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html"
-  },
-  {
-    "id": "news-7afb67cc",
-    "date": "2026-12-28",
-    "dateLabel": "Dec 28, 2026",
-    "category": "Security",
-    "titleEN": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
-    "titleIT": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
-    "excerptEN": "Unknown threat actors managed to push nine malicious versions of a Python library named adalflow over a span of two hours to push a credential stealer, according to findings from StepSecurity. The...",
-    "excerptIT": "[Sicurezza] Unknown threat actors managed to push nine malicious versions of a Python library named adalflow over a span of two hours to push a credential stealer, according to findings from...",
-    "icon": "🔐",
-    "link": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html"
-  },
-  {
-    "id": "news-2379fce1",
-    "date": "2026-12-28",
-    "dateLabel": "Dec 28, 2026",
-    "category": "Security",
-    "titleEN": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
-    "titleIT": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
-    "excerptEN": "Cybersecurity researchers have disclosed details of a sophisticated malware campaign dubbed CryRaster that employs three seemingly harmless npm packages to distribute a Windows remote access trojan...",
-    "excerptIT": "[Sicurezza] Cybersecurity researchers have disclosed details of a sophisticated malware campaign dubbed CryRaster that employs three seemingly harmless npm packages to distribute a Windows...",
-    "icon": "🔐",
-    "link": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html"
-  },
-  {
-    "id": "news-28d0abd9",
-    "date": "2026-12-28",
-    "dateLabel": "Dec 28, 2026",
-    "category": "Security",
-    "titleEN": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
-    "titleIT": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
-    "excerptEN": "Google on Sunday said it has started rolling out safeguards into its latest Gemini artificial intelligence (AI) models to prevent them from being used to crack widely-used cryptographic schemes,...",
-    "excerptIT": "[Sicurezza] Google on Sunday said it has started rolling out safeguards into its latest Gemini artificial intelligence (AI) models to prevent them from being used to crack widely-used...",
-    "icon": "🔐",
-    "link": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html"
-  },
-  {
-    "id": "news-416caeb4",
-    "date": "2026-12-28",
-    "dateLabel": "Dec 28, 2026",
-    "category": "Security",
-    "titleEN": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
-    "titleIT": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
-    "excerptEN": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to...",
-    "excerptIT": "[Sicurezza] A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx...",
-    "icon": "🔐",
-    "link": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html"
+    "link": "https://www.darkreading.com/cyber-risk/tour-of-hacktivism-united-states"
   },
   {
     "id": "news-4bd2e925",
@@ -124,90 +208,6 @@ const NEWS = [
     "excerptIT": "[Tecnologia] Nel messaggio di fine anno Doreen Bogdan-Martin richiama governi e industria alla cooperazione internazionale. Dagli standard per l’intelligenza artificiale e il 6G alla sicurezza...",
     "icon": "📡",
     "link": "https://www.corrierecomunicazioni.it/telco/itu-lagenda-2027-reti-resilienti-e-due-miliardi-di-persone-da-connettere/"
-  },
-  {
-    "id": "news-e9c3e134",
-    "date": "2026-12-28",
-    "dateLabel": "Dec 28, 2026",
-    "category": "Tech",
-    "titleEN": "Telco e AI, Bazzana: “L’accesso ai dati è il vero ostacolo all’industrializzazione”",
-    "titleIT": "Telco e AI, Bazzana: “L’accesso ai dati è il vero ostacolo all’industrializzazione”",
-    "excerptEN": "Il chief artificial intelligence officer di Alten Group illustra le opportunità dell’AI per ottimizzare le reti 5G, migliorare i processi e sviluppare nuovi servizi. Sicurezza, governance dei sistemi...",
-    "excerptIT": "[Tecnologia] Il chief artificial intelligence officer di Alten Group illustra le opportunità dell’AI per ottimizzare le reti 5G, migliorare i processi e sviluppare nuovi servizi. Sicurezza,...",
-    "icon": "📡",
-    "link": "https://www.corrierecomunicazioni.it/telco/telco-e-ai-bazzana-laccesso-ai-dati-e-il-vero-ostacolo-allindustrializzazione/"
-  },
-  {
-    "id": "news-0dc0fcf1",
-    "date": "2026-12-28",
-    "dateLabel": "Dec 28, 2026",
-    "category": "Tech",
-    "titleEN": "Open Fiber, traffico Internet in crescita del 67%: aumentano i consumi di video e cloud",
-    "titleIT": "Open Fiber, traffico Internet in crescita del 67%: aumentano i consumi di video e cloud",
-    "excerptEN": "Streaming, social network e navigazione web generano oltre il 65% dei download, mentre i volumi in upload salgono del 63% su base annua. L’intelligenza artificiale è diffusa tra oltre il 90% degli...",
-    "excerptIT": "[Tecnologia] Streaming, social network e navigazione web generano oltre il 65% dei download, mentre i volumi in upload salgono del 63% su base annua. L’intelligenza artificiale è diffusa tra...",
-    "icon": "📡",
-    "link": "https://www.corrierecomunicazioni.it/telco/open-fiber-traffico-internet-in-crescita-del-67-aumentano-i-consumi-di-video-e-cloud/"
-  },
-  {
-    "id": "news-a52a3836",
-    "date": "2026-12-28",
-    "dateLabel": "Dec 28, 2026",
-    "category": "Tech",
-    "titleEN": "FiberCop, il 2026 della crescita: accelera la fibra, completati i progetti Pnrr e nuovi investimenti nell’innovazione",
-    "titleIT": "FiberCop, il 2026 della crescita: accelera la fibra, completati i progetti Pnrr e nuovi investimenti nell’innovazione",
-    "excerptEN": "A settembre la copertura Ftth raggiunge quota 16 milioni, con un incremento di 2,3 milioni su base annua. Nel terzo trimestre le linee attive aumentano del 24%. Avanti con il Piano autonomo e con la...",
-    "excerptIT": "[Tecnologia] A settembre la copertura Ftth raggiunge quota 16 milioni, con un incremento di 2,3 milioni su base annua. Nel terzo trimestre le linee attive aumentano del 24%. Avanti con il...",
-    "icon": "📡",
-    "link": "https://www.corrierecomunicazioni.it/telco/fibercop-il-2026-della-crescita-accelera-la-fibra-completati-i-progetti-pnrr-e-nuovi-investimenti-nellinnovazione/"
-  },
-  {
-    "id": "news-ffc0371f",
-    "date": "2026-12-26",
-    "dateLabel": "Dec 26, 2026",
-    "category": "Security",
-    "titleEN": "Attacco informatico a Nexi: perché il furto dei CVV è rilevante",
-    "titleIT": "Attacco informatico a Nexi: perché il furto dei CVV è rilevante",
-    "excerptEN": "L'attacco informatico a Nexi ha coinvolto dati di carte relativi a circa 42 mila transazioni, anche i codici di sicurezza (CVV) in alcuni casi. Il gruppo riferisce di aver contenuto l'incidente, ma...",
-    "excerptIT": "[Sicurezza] L'attacco informatico a Nexi ha coinvolto dati di carte relativi a circa 42 mila transazioni, anche i codici di sicurezza (CVV) in alcuni casi. Il gruppo riferisce di aver...",
-    "icon": "🔐",
-    "link": "https://www.cybersecurity360.it/nuove-minacce/attacco-informatico-a-nexi-perche-il-furto-dei-cvv-e-rilevante/"
-  },
-  {
-    "id": "news-3cde5ea5",
-    "date": "2026-12-25",
-    "dateLabel": "Dec 25, 2026",
-    "category": "Security",
-    "titleEN": "Dora, incidenti informatici: come segnalarli alla Banca d’Italia",
-    "titleIT": "Dora, incidenti informatici: come segnalarli alla Banca d’Italia",
-    "excerptEN": "La Banca d’Italia ha pubblicato le istruzioni e il modulo per la segnalazione degli incidenti informatici gravi nel quadro di Dora. Dal primo gennaio 2027 l’obbligo si estende agli intermediari...",
-    "excerptIT": "[Sicurezza] La Banca d’Italia ha pubblicato le istruzioni e il modulo per la segnalazione degli incidenti informatici gravi nel quadro di Dora. Dal primo gennaio 2027 l’obbligo si estende...",
-    "icon": "🔐",
-    "link": "https://www.cybersecurity360.it/legal/dora-incidenti-informatici-come-segnalarli-alla-banca-ditalia/"
-  },
-  {
-    "id": "news-41714f5b",
-    "date": "2026-12-25",
-    "dateLabel": "Dec 25, 2026",
-    "category": "Security",
-    "titleEN": "Attacco ad A2A a Natale: chiariamo le conseguenze",
-    "titleIT": "Attacco ad A2A a Natale: chiariamo le conseguenze",
-    "excerptEN": "Un tentativo di attacco informatico ad A2A ha bloccato sito, area clienti e app dalla Vigilia. Non sono accertati furti di dati o danni alle forniture. Chiariamo punti chiave, distinguendo tra DDoS e...",
-    "excerptIT": "[Sicurezza] Un tentativo di attacco informatico ad A2A ha bloccato sito, area clienti e app dalla Vigilia. Non sono accertati furti di dati o danni alle forniture. Chiariamo punti chiave,...",
-    "icon": "🔐",
-    "link": "https://www.cybersecurity360.it/nuove-minacce/attacco-ad-a2a-a-natale-chiariamo-le-conseguenze/"
-  },
-  {
-    "id": "news-51201d02",
-    "date": "2026-12-25",
-    "dateLabel": "Dec 25, 2026",
-    "category": "Security",
-    "titleEN": "Avast antivirus, sconti fino al 60% sul primo anno: protezione per 10 dispositivi contro malware, ransomware e phishing",
-    "titleIT": "Avast antivirus, sconti fino al 60% sul primo anno: protezione per 10 dispositivi contro malware, ransomware e phishing",
-    "excerptEN": "Avast propone sconti fino al 60% sul primo anno per le sue soluzioni di sicurezza. I pacchetti proteggono fino a 10 dispositivi e includono strumenti contro malware, ransomware, phishing e truffe...",
-    "excerptIT": "[Sicurezza] Avast propone sconti fino al 60% sul primo anno per le sue soluzioni di sicurezza. I pacchetti proteggono fino a 10 dispositivi e includono strumenti contro malware, ransomware,...",
-    "icon": "🔐",
-    "link": "https://www.cybersecurity360.it/cultura-cyber/avast-antivirus-sconti-60-per-cento-protezione-dispositivi/"
   },
   {
     "id": "news-f73c7d57",
@@ -270,18 +270,6 @@ const NEWS = [
     "link": "https://www.isaca.org/resources/news-and-trends/isaca-now-blog/2026/explainability-risks-in-ai-driven-ot-security"
   },
   {
-    "id": "news-8185d667",
-    "date": "2026-12-22",
-    "dateLabel": "Dec 22, 2026",
-    "category": "Security",
-    "titleEN": "Alleged ShinyHunters Members, BreachForums Founders Indicted",
-    "titleIT": "Alleged ShinyHunters Members, BreachForums Founders Indicted",
-    "excerptEN": "Two French nationals will face trial for allegedly playing key roles in ShinyHunters' extortion schemes and running the BreachForums cybercrime marketplace.",
-    "excerptIT": "[Sicurezza] Two French nationals will face trial for allegedly playing key roles in ShinyHunters' extortion schemes and running the BreachForums cybercrime marketplace.",
-    "icon": "🔐",
-    "link": "https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted"
-  },
-  {
     "id": "news-93e72495",
     "date": "2026-12-21",
     "dateLabel": "Dec 21, 2026",
@@ -294,18 +282,6 @@ const NEWS = [
     "link": "https://www.isaca.org/resources/news-and-trends/isaca-now-blog/2026/when-a-clean-access-review-means-nothing"
   },
   {
-    "id": "news-d4f119a8",
-    "date": "2026-12-18",
-    "dateLabel": "Dec 18, 2026",
-    "category": "ISACA",
-    "titleEN": "Infrastructure as Code: The Missing Link Between Cloud Speed and Cloud Governance",
-    "titleIT": "Infrastructure as Code: The Missing Link Between Cloud Speed and Cloud Governance",
-    "excerptEN": "Learn how Infrastructure as Code (IaC) helps organizations balance cloud speed with strong governance, reducing risk while supporting innovation and efficient deployment.",
-    "excerptIT": "[ISACA] Learn how Infrastructure as Code (IaC) helps organizations balance cloud speed with strong governance, reducing risk while supporting innovation and efficient deployment.",
-    "icon": "🏛️",
-    "link": "https://www.isaca.org/resources/news-and-trends/isaca-now-blog/2026/infrastructure-as-code-the-missing-link-between-cloud-speed-and-cloud-governance"
-  },
-  {
     "id": "news-c049e4da",
     "date": "2026-12-16",
     "dateLabel": "Dec 16, 2026",
@@ -316,18 +292,6 @@ const NEWS = [
     "excerptIT": "[Sicurezza] The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government...",
     "icon": "🔐",
     "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/"
-  },
-  {
-    "id": "news-e0d96b1f",
-    "date": "2026-12-14",
-    "dateLabel": "Dec 14, 2026",
-    "category": "ISACA",
-    "titleEN": "Five Power Moves for Cyber Leaders to Control Shadow Identities",
-    "titleIT": "Five Power Moves for Cyber Leaders to Control Shadow Identities",
-    "excerptEN": "Shadow identity is a governance challenge but one that is within organizations' control to effectively address.",
-    "excerptIT": "[ISACA] Shadow identity is a governance challenge but one that is within organizations' control to effectively address.",
-    "icon": "🏛️",
-    "link": "https://www.isaca.org/resources/news-and-trends/isaca-now-blog/2026/five-power-moves-for-cyber-leaders-to-control-shadow-identities"
   },
   {
     "id": "news-f7a045ec",
