@@ -1,10 +1,154 @@
 // ============================================================
 //  news-data.js — GRC Prep Studio
-//  Aggiornato automaticamente il 2026-12-29 15:41 UTC
+//  Aggiornato automaticamente il 2026-12-30 14:56 UTC
 //  Script: update_news.py | GitHub Actions
 // ============================================================
 
 const NEWS = [
+  {
+    "id": "news-8579af42",
+    "date": "2026-12-30",
+    "dateLabel": "Dec 30, 2026",
+    "category": "ISACA",
+    "titleEN": "Bias Is Not an Ethics Problem: It’s a Reliability Problem",
+    "titleIT": "Bias Is Not an Ethics Problem: It’s a Reliability Problem",
+    "excerptEN": "The challenge of AI bias extends beyond fairness and ethics to a significant security concern for CISOs, as limited training data can create critical gaps in threat detection, offering adversaries an...",
+    "excerptIT": "[ISACA] The challenge of AI bias extends beyond fairness and ethics to a significant security concern for CISOs, as limited training data can create critical gaps in threat detection,...",
+    "icon": "🏛️",
+    "link": "https://www.isaca.org/resources/news-and-trends/isaca-now-blog/2026/bias-is-not-an-ethics-problem-its-a-reliability-problem"
+  },
+  {
+    "id": "news-6e5e5eb7",
+    "date": "2026-12-30",
+    "dateLabel": "Dec 30, 2026",
+    "category": "Security",
+    "titleEN": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
+    "titleIT": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
+    "excerptEN": "Cybersecurity researchers have disclosed a new macOS information stealer named RPG Stealer that masquerades as a Google Chrome updater and can harvest a wide range of data from compromised Macs....",
+    "excerptIT": "[Sicurezza] Cybersecurity researchers have disclosed a new macOS information stealer named RPG Stealer that masquerades as a Google Chrome updater and can harvest a wide range of data from...",
+    "icon": "🔐",
+    "link": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html"
+  },
+  {
+    "id": "news-7974ede5",
+    "date": "2026-12-30",
+    "dateLabel": "Dec 30, 2026",
+    "category": "Security",
+    "titleEN": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+    "titleIT": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+    "excerptEN": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known...",
+    "excerptIT": "[Sicurezza] The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and...",
+    "icon": "🔐",
+    "link": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html"
+  },
+  {
+    "id": "news-ebb0080a",
+    "date": "2026-12-30",
+    "dateLabel": "Dec 30, 2026",
+    "category": "Security",
+    "titleEN": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+    "titleIT": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+    "excerptEN": "An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week. The way...",
+    "excerptIT": "[Sicurezza] An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted...",
+    "icon": "🔐",
+    "link": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html"
+  },
+  {
+    "id": "news-6cfff195",
+    "date": "2026-12-30",
+    "dateLabel": "Dec 30, 2026",
+    "category": "Security",
+    "titleEN": "Why One-Size-Fits-All AI Governance Fails in APAC",
+    "titleIT": "Why One-Size-Fits-All AI Governance Fails in APAC",
+    "excerptEN": "Global AI strategies often fall short in the Asia-Pacific region. In this video Q&A, IQSIGHT's Sudhir Tiku explains why localized governance, edge AI, and data sovereignty matter, and how to find a...",
+    "excerptIT": "[Sicurezza] Global AI strategies often fall short in the Asia-Pacific region. In this video Q&A, IQSIGHT's Sudhir Tiku explains why localized governance, edge AI, and data sovereignty matter,...",
+    "icon": "🔐",
+    "link": "https://www.darkreading.com/cybersecurity-operations/one-size-ai-governance-fails-apac"
+  },
+  {
+    "id": "news-ee3d01c1",
+    "date": "2026-12-30",
+    "dateLabel": "Dec 30, 2026",
+    "category": "Security",
+    "titleEN": "NIS2 e supply chain: il framework per valutare i fornitori critici",
+    "titleIT": "NIS2 e supply chain: il framework per valutare i fornitori critici",
+    "excerptEN": "La NIS2 impone di governare il rischio cyber lungo la catena di fornitura. Dalla classificazione dei vendor critici alla due diligence informatica, fino allo scoring di sicurezza e al monitoraggio...",
+    "excerptIT": "[Sicurezza] La NIS2 impone di governare il rischio cyber lungo la catena di fornitura. Dalla classificazione dei vendor critici alla due diligence informatica, fino allo scoring di sicurezza...",
+    "icon": "🔐",
+    "link": "https://www.cybersecurity360.it/legal/nis2-e-supply-chain-il-framework-per-valutare-i-fornitori-critici/"
+  },
+  {
+    "id": "news-6cc97e04",
+    "date": "2026-12-30",
+    "dateLabel": "Dec 30, 2026",
+    "category": "Security",
+    "titleEN": "Compliance GDPR e business: non percorsi paralleli, ma convergenti",
+    "titleIT": "Compliance GDPR e business: non percorsi paralleli, ma convergenti",
+    "excerptEN": "Un'azienda non dovrebbe essere costretta a interrompere il proprio lavoro per cercare altrove la conformità normativa. Integrare la compliance GDPR nei processi ordinari significa ripensare il modo...",
+    "excerptIT": "[Sicurezza] Un'azienda non dovrebbe essere costretta a interrompere il proprio lavoro per cercare altrove la conformità normativa. Integrare la compliance GDPR nei processi ordinari significa...",
+    "icon": "🔐",
+    "link": "https://www.cybersecurity360.it/legal/compliance-gdpr-e-business-non-percorsi-paralleli-ma-convergenti/"
+  },
+  {
+    "id": "news-6cbe2c71",
+    "date": "2026-12-30",
+    "dateLabel": "Dec 30, 2026",
+    "category": "Security",
+    "titleEN": "Il CISO e i primi 5 secondi davanti al Cda: dalla competenza tecnica alla leadership strategica",
+    "titleIT": "Il CISO e i primi 5 secondi davanti al Cda: dalla competenza tecnica alla leadership strategica",
+    "excerptEN": "Comunicare il rischio informatico, costruire fiducia e accompagnare il Consiglio di amministrazione verso decisioni consapevoli. Cosa possono imparare i professionisti della cyber security dalla...",
+    "excerptIT": "[Sicurezza] Comunicare il rischio informatico, costruire fiducia e accompagnare il Consiglio di amministrazione verso decisioni consapevoli. Cosa possono imparare i professionisti della cyber...",
+    "icon": "🔐",
+    "link": "https://www.cybersecurity360.it/nuove-minacce/il-ciso-e-i-primi-5-secondi-davanti-al-cda-dalla-competenza-tecnica-alla-leadership-strategica/"
+  },
+  {
+    "id": "news-49cb982f",
+    "date": "2026-12-30",
+    "dateLabel": "Dec 30, 2026",
+    "category": "Tech",
+    "titleEN": "Cybersecurity, incidenti decuplicati in Italia: vertice a Palazzo Chigi",
+    "titleIT": "Cybersecurity, incidenti decuplicati in Italia: vertice a Palazzo Chigi",
+    "excerptEN": "Tra il 1° ottobre e il 28 dicembre rilevati 1.422 casi con impatto confermato, contro 137 dello stesso periodo del 2025. L’AI agentica accelera l’individuazione delle vulnerabilità....",
+    "excerptIT": "[Tecnologia] Tra il 1° ottobre e il 28 dicembre rilevati 1.422 casi con impatto confermato, contro 137 dello stesso periodo del 2025. L’AI agentica accelera l’individuazione delle...",
+    "icon": "📡",
+    "link": "https://www.corrierecomunicazioni.it/cyber-security/cybersecurity-incidenti-decuplicati-in-italia-vertice-a-palazzo-chigi/"
+  },
+  {
+    "id": "news-d023f00e",
+    "date": "2026-12-30",
+    "dateLabel": "Dec 30, 2026",
+    "category": "Tech",
+    "titleEN": "Sanità digitale: da Consip 460 milioni per la governance dei dati e le soluzioni AI",
+    "titleIT": "Sanità digitale: da Consip 460 milioni per la governance dei dati e le soluzioni AI",
+    "excerptEN": "Attivato l'Accordo che facilita l'accesso del Ssn a tecnologie e competenze: gli enti possono acquisire soluzioni pronte e servizi per progetti personalizzati senza bandire nuove gare. L'obiettivo è...",
+    "excerptIT": "[Tecnologia] Attivato l'Accordo che facilita l'accesso del Ssn a tecnologie e competenze: gli enti possono acquisire soluzioni pronte e servizi per progetti personalizzati senza bandire nuove...",
+    "icon": "📡",
+    "link": "https://www.corrierecomunicazioni.it/pa-digitale/sanita-digitale-da-consip-460-milioni-per-la-governance-dei-dati-e-le-soluzioni-ai/"
+  },
+  {
+    "id": "news-9e85b5a5",
+    "date": "2026-12-30",
+    "dateLabel": "Dec 30, 2026",
+    "category": "Tech",
+    "titleEN": "Tlc, offerte operator attack: il Tar conferma i paletti Agcom sui dati di rete",
+    "titleIT": "Tlc, offerte operator attack: il Tar conferma i paletti Agcom sui dati di rete",
+    "excerptEN": "Respinti i ricorsi di Tim e WindTre. Il divieto comprende anche le stime ottenute elaborando informazioni tecnico-operative con l’intelligenza artificiale. Restano possibili le promozioni selettive...",
+    "excerptIT": "[Tecnologia] Respinti i ricorsi di Tim e WindTre. Il divieto comprende anche le stime ottenute elaborando informazioni tecnico-operative con l’intelligenza artificiale. Restano possibili le...",
+    "icon": "📡",
+    "link": "https://www.corrierecomunicazioni.it/telco/tlc-offerte-operator-attack-il-tar-conferma-i-paletti-agcom-sui-dati-di-rete/"
+  },
+  {
+    "id": "news-74361915",
+    "date": "2026-12-30",
+    "dateLabel": "Dec 30, 2026",
+    "category": "Tech",
+    "titleEN": "Psn, Poste rileva il 20% da Cdp e sale al 65% con Tim per l’affondo sul cloud sovrano",
+    "titleIT": "Psn, Poste rileva il 20% da Cdp e sale al 65% con Tim per l’affondo sul cloud sovrano",
+    "excerptEN": "Passaggio per 19,9 milioni di euro. Cdp Equity, che ha promosso il Psn e sostenuto la sua crescita, libera risorse da reinvestire nello sviluppo del Paese, mentre Poste con Tim contribuirà allo...",
+    "excerptIT": "[Tecnologia] Passaggio per 19,9 milioni di euro. Cdp Equity, che ha promosso il Psn e sostenuto la sua crescita, libera risorse da reinvestire nello sviluppo del Paese, mentre Poste con Tim...",
+    "icon": "📡",
+    "link": "https://www.corrierecomunicazioni.it/digital-economy/psn-poste-rileva-il-20-da-cdp-e-sale-al-65-con-tim-per-laffondo-sul-cloud-sovrano/"
+  },
   {
     "id": "news-febf07de",
     "date": "2026-12-29",
@@ -16,6 +160,18 @@ const NEWS = [
     "excerptIT": "[ISACA] Explore a risk-based approach to vulnerability prioritization in cybersecurity, emphasizing the importance of governance, context and human decision-making for effective...",
     "icon": "🏛️",
     "link": "https://www.isaca.org/resources/news-and-trends/isaca-now-blog/2026/when-a-critical-vulnerability-lands-what-risk-based-prioritization-looks-like-in-practice"
+  },
+  {
+    "id": "news-0ae00974",
+    "date": "2026-12-29",
+    "dateLabel": "Dec 29, 2026",
+    "category": "Security",
+    "titleEN": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+    "titleIT": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+    "excerptEN": "Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code. The cyber...",
+    "excerptIT": "[Sicurezza] Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and...",
+    "icon": "🔐",
+    "link": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html"
   },
   {
     "id": "news-46b90436",
@@ -30,54 +186,6 @@ const NEWS = [
     "link": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html"
   },
   {
-    "id": "news-3bc13013",
-    "date": "2026-12-29",
-    "dateLabel": "Dec 29, 2026",
-    "category": "Security",
-    "titleEN": "A Defensive Framework to Mitigate Agentic Attacks",
-    "titleIT": "A Defensive Framework to Mitigate Agentic Attacks",
-    "excerptEN": "The intrusion attack no longer needs a person Attackers now hand the whole intrusion to software. Agentic offensive frameworks give AI agents a goal and a set of ordinary hacking tools. The agents...",
-    "excerptIT": "[Sicurezza] The intrusion attack no longer needs a person Attackers now hand the whole intrusion to software. Agentic offensive frameworks give AI agents a goal and a set of ordinary hacking...",
-    "icon": "🔐",
-    "link": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html"
-  },
-  {
-    "id": "news-1a243f75",
-    "date": "2026-12-29",
-    "dateLabel": "Dec 29, 2026",
-    "category": "Security",
-    "titleEN": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws",
-    "titleIT": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws",
-    "excerptEN": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added three security flaws impacting Six Apart Movable Type, SonicWall Secure Mobile Access 1000 (SMA 1000) series...",
-    "excerptIT": "[Sicurezza] The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added three security flaws impacting Six Apart Movable Type, SonicWall Secure Mobile Access 1000 (SMA...",
-    "icon": "🔐",
-    "link": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html"
-  },
-  {
-    "id": "news-d5d0745f",
-    "date": "2026-12-29",
-    "dateLabel": "Dec 29, 2026",
-    "category": "Security",
-    "titleEN": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
-    "titleIT": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
-    "excerptEN": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. The vulnerability, tracked as...",
-    "excerptIT": "[Sicurezza] A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. The vulnerability,...",
-    "icon": "🔐",
-    "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html"
-  },
-  {
-    "id": "news-c37a9bed",
-    "date": "2026-12-29",
-    "dateLabel": "Dec 29, 2026",
-    "category": "Security",
-    "titleEN": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
-    "titleIT": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
-    "excerptEN": "Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform. \"Exploitation of the...",
-    "excerptIT": "[Sicurezza] Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform....",
-    "icon": "🔐",
-    "link": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html"
-  },
-  {
     "id": "news-e6b1bbba",
     "date": "2026-12-29",
     "dateLabel": "Dec 29, 2026",
@@ -88,6 +196,18 @@ const NEWS = [
     "excerptIT": "[Sicurezza] Rapid deployment of AI has expanded enterprise attack surfaces with insecure MCP servers, over-privileged agents, and other issues that threat actors are all too eager to...",
     "icon": "🔐",
     "link": "https://www.darkreading.com/cybersecurity-operations/ai-adoption-risks-corrected-act-now"
+  },
+  {
+    "id": "news-30a7a1fb",
+    "date": "2026-12-29",
+    "dateLabel": "Dec 29, 2026",
+    "category": "Security",
+    "titleEN": "Codice di Gemini 4 Carbon copiato: che cosa rivelano le carte di Google",
+    "titleIT": "Codice di Gemini 4 Carbon copiato: che cosa rivelano le carte di Google",
+    "excerptEN": "Un attaccante ha copiato da un ambiente di test di Google codice di versioni di Gemini 4 Hydrogen e Gemini 4 Carbon. A novembre l'azienda aveva scritto di non poter escludere che Carbon, senza...",
+    "excerptIT": "[Sicurezza] Un attaccante ha copiato da un ambiente di test di Google codice di versioni di Gemini 4 Hydrogen e Gemini 4 Carbon. A novembre l'azienda aveva scritto di non poter escludere che...",
+    "icon": "🔐",
+    "link": "https://www.cybersecurity360.it/nuove-minacce/codice-di-gemini-4-carbon-copiato-che-cosa-rivelano-le-carte-di-google/"
   },
   {
     "id": "news-aaf486c1",
@@ -102,40 +222,16 @@ const NEWS = [
     "link": "https://www.cybersecurity360.it/nuove-minacce/effetto-spettatore-nei-soc-quando-la-responsabilita-condivisa-diventa-una-vulnerabilita/"
   },
   {
-    "id": "news-16960b13",
-    "date": "2026-12-29",
-    "dateLabel": "Dec 29, 2026",
-    "category": "Security",
-    "titleEN": "AI in azienda: il rischio cambia anche quando la licenza resta la stessa",
-    "titleIT": "AI in azienda: il rischio cambia anche quando la licenza resta la stessa",
-    "excerptEN": "I casi Cursor e Claude Desktop evidenziano due criticità diverse, dalla compromissione della filiera software alla trasparenza dei trattamenti. Per CISO, IT manager e CdA si pone un problema comune:...",
-    "excerptIT": "[Sicurezza] I casi Cursor e Claude Desktop evidenziano due criticità diverse, dalla compromissione della filiera software alla trasparenza dei trattamenti. Per CISO, IT manager e CdA si pone...",
-    "icon": "🔐",
-    "link": "https://www.cybersecurity360.it/cultura-cyber/ai-in-azienda-il-rischio-cambia-anche-quando-la-licenza-resta-la-stessa/"
-  },
-  {
-    "id": "news-8a39608f",
-    "date": "2026-12-29",
-    "dateLabel": "Dec 29, 2026",
-    "category": "Security",
-    "titleEN": "DPIA, LIA e FRIA: quando servono, in quale ordine e come coordinarle",
-    "titleIT": "DPIA, LIA e FRIA: quando servono, in quale ordine e come coordinarle",
-    "excerptEN": "La DPIA si apre per prima e si chiude per ultima: una regola solo apparentemente controintuitiva. Il coordinamento con LIA e FRIA richiede infatti un processo decisionale integrato, nel quale la base...",
-    "excerptIT": "[Sicurezza] La DPIA si apre per prima e si chiude per ultima: una regola solo apparentemente controintuitiva. Il coordinamento con LIA e FRIA richiede infatti un processo decisionale...",
-    "icon": "🔐",
-    "link": "https://www.cybersecurity360.it/legal/privacy-dati-personali/dpia-lia-e-fria-quando-servono-in-quale-ordine-e-come-coordinarle/"
-  },
-  {
-    "id": "news-a3f8b525",
+    "id": "news-2eab78b4",
     "date": "2026-12-29",
     "dateLabel": "Dec 29, 2026",
     "category": "Tech",
-    "titleEN": "AI, le telco puntano sull’edge per aumentare le capacità di elaborazione",
-    "titleIT": "AI, le telco puntano sull’edge per aumentare le capacità di elaborazione",
-    "excerptEN": "Secondo il report “Tmt Predictions 2027” di Deloitte, gli operatori Tlc dovranno attendersi i ritorni più concreti dall’ottimizzazione delle reti e dei processi interni, mentre i servizi ai clienti...",
-    "excerptIT": "[Tecnologia] Secondo il report “Tmt Predictions 2027” di Deloitte, gli operatori Tlc dovranno attendersi i ritorni più concreti dall’ottimizzazione delle reti e dei processi interni, mentre i...",
+    "titleEN": "Physical AI, nel 2035 un mercato da oltre mille miliardi di dollari",
+    "titleIT": "Physical AI, nel 2035 un mercato da oltre mille miliardi di dollari",
+    "excerptEN": "Secondo il report stilato da McKinsey & Company, che analizza le prospettive di sviluppo dell’intelligenza artificiale fisica, la tecnologia garantirà miglioramenti della produttività e della qualità...",
+    "excerptIT": "[Tecnologia] Secondo il report stilato da McKinsey & Company, che analizza le prospettive di sviluppo dell’intelligenza artificiale fisica, la tecnologia garantirà miglioramenti della...",
     "icon": "📡",
-    "link": "https://www.corrierecomunicazioni.it/telco/ai-le-telco-puntano-sulledge-per-aumentare-le-capacita-di-elaborazione/"
+    "link": "https://www.corrierecomunicazioni.it/report/physical-ai-nel-2035-un-mercato-da-oltre-mille-miliardi-di-dollari/"
   },
   {
     "id": "news-fa53fbef",
@@ -186,30 +282,6 @@ const NEWS = [
     "link": "https://www.schneier.com/blog/archives/2026/12/backdoor-in-debian-linux.html"
   },
   {
-    "id": "news-ffe1a1e1",
-    "date": "2026-12-28",
-    "dateLabel": "Dec 28, 2026",
-    "category": "Security",
-    "titleEN": "Dall’automobile alla rete elettrica, i rischi cyber nascosti nelle colonnine di ricarica",
-    "titleIT": "Dall’automobile alla rete elettrica, i rischi cyber nascosti nelle colonnine di ricarica",
-    "excerptEN": "La ricarica intelligente lega auto, colonnine e piattaforme cloud. I sistemi di gestione possono diventare bersagli di attacchi coordinati, ma i disservizi già documentati vanno distinti dagli...",
-    "excerptIT": "[Sicurezza] La ricarica intelligente lega auto, colonnine e piattaforme cloud. I sistemi di gestione possono diventare bersagli di attacchi coordinati, ma i disservizi già documentati vanno...",
-    "icon": "🔐",
-    "link": "https://www.cybersecurity360.it/outlook/rischi-cyber-colonnine-ricarica/"
-  },
-  {
-    "id": "news-b9ead53c",
-    "date": "2026-12-28",
-    "dateLabel": "Dec 28, 2026",
-    "category": "Tech",
-    "titleEN": "Itu, l’agenda 2027: reti resilienti e due miliardi di persone da connettere",
-    "titleIT": "Itu, l’agenda 2027: reti resilienti e due miliardi di persone da connettere",
-    "excerptEN": "Nel messaggio di fine anno Doreen Bogdan-Martin richiama governi e industria alla cooperazione internazionale. Dagli standard per l’intelligenza artificiale e il 6G alla sicurezza dei cavi...",
-    "excerptIT": "[Tecnologia] Nel messaggio di fine anno Doreen Bogdan-Martin richiama governi e industria alla cooperazione internazionale. Dagli standard per l’intelligenza artificiale e il 6G alla sicurezza...",
-    "icon": "📡",
-    "link": "https://www.corrierecomunicazioni.it/telco/itu-lagenda-2027-reti-resilienti-e-due-miliardi-di-persone-da-connettere/"
-  },
-  {
     "id": "news-f73c7d57",
     "date": "2026-12-24",
     "dateLabel": "Dec 24, 2026",
@@ -220,18 +292,6 @@ const NEWS = [
     "excerptIT": "[Sicurezza] Security culture works best when the dull, essential routines become the easiest thing for people to do.",
     "icon": "🔐",
     "link": "https://www.darkreading.com/cybersecurity-operations/boring-cybersecurity-basics-still-do-heavy-lifting"
-  },
-  {
-    "id": "news-23765106",
-    "date": "2026-12-24",
-    "dateLabel": "Dec 24, 2026",
-    "category": "Security",
-    "titleEN": "As AI Finds More Flaws, Insurers Debate the Breach Risk",
-    "titleIT": "As AI Finds More Flaws, Insurers Debate the Breach Risk",
-    "excerptEN": "The consensus is in: Artificial intelligence has driven up the number of reported vulnerabilities. But whether that will lead to more breaches is up for debate.",
-    "excerptIT": "[Sicurezza] The consensus is in: Artificial intelligence has driven up the number of reported vulnerabilities. But whether that will lead to more breaches is up for debate.",
-    "icon": "🔐",
-    "link": "https://www.darkreading.com/cyber-risk/ai-finds-flaws-insurers-debate-breach-risk"
   },
   {
     "id": "news-a6842f1f",
@@ -268,18 +328,6 @@ const NEWS = [
     "excerptIT": "[ISACA] Governance is more than a technical issue as the widening AI explainability gap become a major challenge on the operational technology security landscape.",
     "icon": "🏛️",
     "link": "https://www.isaca.org/resources/news-and-trends/isaca-now-blog/2026/explainability-risks-in-ai-driven-ot-security"
-  },
-  {
-    "id": "news-93e72495",
-    "date": "2026-12-21",
-    "dateLabel": "Dec 21, 2026",
-    "category": "ISACA",
-    "titleEN": "When a Clean Access Review Means Nothing",
-    "titleIT": "When a Clean Access Review Means Nothing",
-    "excerptEN": "Explore key questions that should be asked and understood by audit professionals for more meaningful access reviews.",
-    "excerptIT": "[ISACA] Explore key questions that should be asked and understood by audit professionals for more meaningful access reviews.",
-    "icon": "🏛️",
-    "link": "https://www.isaca.org/resources/news-and-trends/isaca-now-blog/2026/when-a-clean-access-review-means-nothing"
   },
   {
     "id": "news-c049e4da",
