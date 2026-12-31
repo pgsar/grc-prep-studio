@@ -1,10 +1,106 @@
 // ============================================================
 //  news-data.js — GRC Prep Studio
-//  Aggiornato automaticamente il 2026-12-30 14:56 UTC
+//  Aggiornato automaticamente il 2026-12-31 15:09 UTC
 //  Script: update_news.py | GitHub Actions
 // ============================================================
 
 const NEWS = [
+  {
+    "id": "news-0f961f99",
+    "date": "2026-12-31",
+    "dateLabel": "Dec 31, 2026",
+    "category": "Security",
+    "titleEN": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
+    "titleIT": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
+    "excerptEN": "GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to compromise some Actions workflows. \"Last night we became...",
+    "excerptIT": "[Sicurezza] GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to compromise some Actions workflows....",
+    "icon": "🔐",
+    "link": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html"
+  },
+  {
+    "id": "news-9693a082",
+    "date": "2026-12-31",
+    "dateLabel": "Dec 31, 2026",
+    "category": "Security",
+    "titleEN": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+    "titleIT": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+    "excerptEN": "Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week. The AI behemoth detected and successfully...",
+    "excerptIT": "[Sicurezza] Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week. The AI behemoth detected...",
+    "icon": "🔐",
+    "link": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html"
+  },
+  {
+    "id": "news-dfe6ac9f",
+    "date": "2026-12-31",
+    "dateLabel": "Dec 31, 2026",
+    "category": "Security",
+    "titleEN": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+    "titleIT": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+    "excerptEN": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added eight security flaws impacting Trellix HX Console, Broadcom VMware vCenter, and PaperCut NG and MF to its Known...",
+    "excerptIT": "[Sicurezza] The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added eight security flaws impacting Trellix HX Console, Broadcom VMware vCenter, and PaperCut NG and...",
+    "icon": "🔐",
+    "link": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html"
+  },
+  {
+    "id": "news-176be46a",
+    "date": "2026-12-31",
+    "dateLabel": "Dec 31, 2026",
+    "category": "Security",
+    "titleEN": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
+    "titleIT": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
+    "excerptEN": "Google has announced that it's upgrading Android's network stack to be quantum-resistant to combat the threat posed by the advent of a future quantum computer. To that end, the tech giant said it's...",
+    "excerptIT": "[Sicurezza] Google has announced that it's upgrading Android's network stack to be quantum-resistant to combat the threat posed by the advent of a future quantum computer. To that end, the...",
+    "icon": "🔐",
+    "link": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html"
+  },
+  {
+    "id": "news-8ac080d5",
+    "date": "2026-12-31",
+    "dateLabel": "Dec 31, 2026",
+    "category": "Security",
+    "titleEN": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
+    "titleIT": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
+    "excerptEN": "The U.S. National Institute of Standards and Technology has deprecated P-256 and Ed25519, two widely used signature and key-exchange algorithms, and will disallow their use for new digital signatures...",
+    "excerptIT": "[Sicurezza] The U.S. National Institute of Standards and Technology has deprecated P-256 and Ed25519, two widely used signature and key-exchange algorithms, and will disallow their use for...",
+    "icon": "🔐",
+    "link": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html"
+  },
+  {
+    "id": "news-90b0169e",
+    "date": "2026-12-31",
+    "dateLabel": "Dec 31, 2026",
+    "category": "Security",
+    "titleEN": "The Good News: Cybersecurity's Bright Spots in 2026",
+    "titleIT": "The Good News: Cybersecurity's Bright Spots in 2026",
+    "excerptEN": "Industry leaders highlight AI-driven patching gains, communitywide collaboration, and a heightened public security conversation as silver linings in a rocky year.",
+    "excerptIT": "[Sicurezza] Industry leaders highlight AI-driven patching gains, communitywide collaboration, and a heightened public security conversation as silver linings in a rocky year.",
+    "icon": "🔐",
+    "link": "https://www.darkreading.com/cybersecurity-operations/good-news-cybersecurity-bright-spots-2026"
+  },
+  {
+    "id": "news-9f742cad",
+    "date": "2026-12-31",
+    "dateLabel": "Dec 31, 2026",
+    "category": "Security",
+    "titleEN": "DORA: quali test fare, con quali priorità e periodicità",
+    "titleIT": "DORA: quali test fare, con quali priorità e periodicità",
+    "excerptEN": "Eseguire più test non significa necessariamente aumentare la resilienza digitale. Il regolamento DORA impone di ripensare le strategie di testing in funzione del rischio, della criticità dei servizi...",
+    "excerptIT": "[Sicurezza] Eseguire più test non significa necessariamente aumentare la resilienza digitale. Il regolamento DORA impone di ripensare le strategie di testing in funzione del rischio, della...",
+    "icon": "🔐",
+    "link": "https://www.cybersecurity360.it/legal/dora-quali-test-fare-con-quali-priorita-e-periodicita/"
+  },
+  {
+    "id": "news-2075bbe5",
+    "date": "2026-12-31",
+    "dateLabel": "Dec 31, 2026",
+    "category": "Security",
+    "titleEN": "Omnibus IV e GDPR: meno adempimenti e stessa accountability, cosa cambia per le aziende",
+    "titleIT": "Omnibus IV e GDPR: meno adempimenti e stessa accountability, cosa cambia per le aziende",
+    "excerptEN": "Dal 18 gennaio 2027 il regolamento UE 2026/2835 modifica il GDPR, ampliando la deroga all'obbligo di tenuta del registro dei trattamenti per le organizzazioni con meno di 1.000 addetti. La...",
+    "excerptIT": "[Sicurezza] Dal 18 gennaio 2027 il regolamento UE 2026/2835 modifica il GDPR, ampliando la deroga all'obbligo di tenuta del registro dei trattamenti per le organizzazioni con meno di 1.000...",
+    "icon": "🔐",
+    "link": "https://www.cybersecurity360.it/legal/privacy-dati-personali/omnibus-iv-e-gdpr-meno-adempimenti-e-stessa-accountability-cosa-cambia-per-le-aziende/"
+  },
   {
     "id": "news-8579af42",
     "date": "2026-12-30",
@@ -16,42 +112,6 @@ const NEWS = [
     "excerptIT": "[ISACA] The challenge of AI bias extends beyond fairness and ethics to a significant security concern for CISOs, as limited training data can create critical gaps in threat detection,...",
     "icon": "🏛️",
     "link": "https://www.isaca.org/resources/news-and-trends/isaca-now-blog/2026/bias-is-not-an-ethics-problem-its-a-reliability-problem"
-  },
-  {
-    "id": "news-6e5e5eb7",
-    "date": "2026-12-30",
-    "dateLabel": "Dec 30, 2026",
-    "category": "Security",
-    "titleEN": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
-    "titleIT": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
-    "excerptEN": "Cybersecurity researchers have disclosed a new macOS information stealer named RPG Stealer that masquerades as a Google Chrome updater and can harvest a wide range of data from compromised Macs....",
-    "excerptIT": "[Sicurezza] Cybersecurity researchers have disclosed a new macOS information stealer named RPG Stealer that masquerades as a Google Chrome updater and can harvest a wide range of data from...",
-    "icon": "🔐",
-    "link": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html"
-  },
-  {
-    "id": "news-7974ede5",
-    "date": "2026-12-30",
-    "dateLabel": "Dec 30, 2026",
-    "category": "Security",
-    "titleEN": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
-    "titleIT": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
-    "excerptEN": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known...",
-    "excerptIT": "[Sicurezza] The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and...",
-    "icon": "🔐",
-    "link": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html"
-  },
-  {
-    "id": "news-ebb0080a",
-    "date": "2026-12-30",
-    "dateLabel": "Dec 30, 2026",
-    "category": "Security",
-    "titleEN": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
-    "titleIT": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
-    "excerptEN": "An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week. The way...",
-    "excerptIT": "[Sicurezza] An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted...",
-    "icon": "🔐",
-    "link": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html"
   },
   {
     "id": "news-6cfff195",
@@ -66,6 +126,30 @@ const NEWS = [
     "link": "https://www.darkreading.com/cybersecurity-operations/one-size-ai-governance-fails-apac"
   },
   {
+    "id": "news-5775a4d8",
+    "date": "2026-12-30",
+    "dateLabel": "Dec 30, 2026",
+    "category": "Security",
+    "titleEN": "Fine anno da brividi per la finanza italiana: tre fronti di rischio cyber",
+    "titleIT": "Fine anno da brividi per la finanza italiana: tre fronti di rischio cyber",
+    "excerptEN": "Cse sospenderà l'home banking per 85 ore, l'attacco a Xchanging avrebbe coinvolto 30 società e Nexi ha subito un furto di dati di pagamento. Cresce la minaccia cyber per il settore finanziario. La...",
+    "excerptIT": "[Sicurezza] Cse sospenderà l'home banking per 85 ore, l'attacco a Xchanging avrebbe coinvolto 30 società e Nexi ha subito un furto di dati di pagamento. Cresce la minaccia cyber per il...",
+    "icon": "🔐",
+    "link": "https://www.cybersecurity360.it/nuove-minacce/fine-anno-da-brividi-per-la-finanza-italiana-tre-fronti-di-rischio-cyber/"
+  },
+  {
+    "id": "news-9c8aa8ff",
+    "date": "2026-12-30",
+    "dateLabel": "Dec 30, 2026",
+    "category": "Security",
+    "titleEN": "Attacchi cyber in Italia aumentati dieci volte in un anno",
+    "titleIT": "Attacchi cyber in Italia aumentati dieci volte in un anno",
+    "excerptEN": "Dal primo ottobre al 28 dicembre 2026 gli attacchi cyber in Italia con impatto confermato sono stati 1.422 contro 137 nel 2025. Picco anche per il Garante privacy. Il governo segnala il ruolo dell’AI...",
+    "excerptIT": "[Sicurezza] Dal primo ottobre al 28 dicembre 2026 gli attacchi cyber in Italia con impatto confermato sono stati 1.422 contro 137 nel 2025. Picco anche per il Garante privacy. Il governo...",
+    "icon": "🔐",
+    "link": "https://www.cybersecurity360.it/nuove-minacce/attacchi-cyber-in-italia-aumentati-dieci-volte-in-un-anno/"
+  },
+  {
     "id": "news-ee3d01c1",
     "date": "2026-12-30",
     "dateLabel": "Dec 30, 2026",
@@ -76,30 +160,6 @@ const NEWS = [
     "excerptIT": "[Sicurezza] La NIS2 impone di governare il rischio cyber lungo la catena di fornitura. Dalla classificazione dei vendor critici alla due diligence informatica, fino allo scoring di sicurezza...",
     "icon": "🔐",
     "link": "https://www.cybersecurity360.it/legal/nis2-e-supply-chain-il-framework-per-valutare-i-fornitori-critici/"
-  },
-  {
-    "id": "news-6cc97e04",
-    "date": "2026-12-30",
-    "dateLabel": "Dec 30, 2026",
-    "category": "Security",
-    "titleEN": "Compliance GDPR e business: non percorsi paralleli, ma convergenti",
-    "titleIT": "Compliance GDPR e business: non percorsi paralleli, ma convergenti",
-    "excerptEN": "Un'azienda non dovrebbe essere costretta a interrompere il proprio lavoro per cercare altrove la conformità normativa. Integrare la compliance GDPR nei processi ordinari significa ripensare il modo...",
-    "excerptIT": "[Sicurezza] Un'azienda non dovrebbe essere costretta a interrompere il proprio lavoro per cercare altrove la conformità normativa. Integrare la compliance GDPR nei processi ordinari significa...",
-    "icon": "🔐",
-    "link": "https://www.cybersecurity360.it/legal/compliance-gdpr-e-business-non-percorsi-paralleli-ma-convergenti/"
-  },
-  {
-    "id": "news-6cbe2c71",
-    "date": "2026-12-30",
-    "dateLabel": "Dec 30, 2026",
-    "category": "Security",
-    "titleEN": "Il CISO e i primi 5 secondi davanti al Cda: dalla competenza tecnica alla leadership strategica",
-    "titleIT": "Il CISO e i primi 5 secondi davanti al Cda: dalla competenza tecnica alla leadership strategica",
-    "excerptEN": "Comunicare il rischio informatico, costruire fiducia e accompagnare il Consiglio di amministrazione verso decisioni consapevoli. Cosa possono imparare i professionisti della cyber security dalla...",
-    "excerptIT": "[Sicurezza] Comunicare il rischio informatico, costruire fiducia e accompagnare il Consiglio di amministrazione verso decisioni consapevoli. Cosa possono imparare i professionisti della cyber...",
-    "icon": "🔐",
-    "link": "https://www.cybersecurity360.it/nuove-minacce/il-ciso-e-i-primi-5-secondi-davanti-al-cda-dalla-competenza-tecnica-alla-leadership-strategica/"
   },
   {
     "id": "news-49cb982f",
@@ -162,30 +222,6 @@ const NEWS = [
     "link": "https://www.isaca.org/resources/news-and-trends/isaca-now-blog/2026/when-a-critical-vulnerability-lands-what-risk-based-prioritization-looks-like-in-practice"
   },
   {
-    "id": "news-0ae00974",
-    "date": "2026-12-29",
-    "dateLabel": "Dec 29, 2026",
-    "category": "Security",
-    "titleEN": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
-    "titleIT": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
-    "excerptEN": "Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code. The cyber...",
-    "excerptIT": "[Sicurezza] Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and...",
-    "icon": "🔐",
-    "link": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html"
-  },
-  {
-    "id": "news-46b90436",
-    "date": "2026-12-29",
-    "dateLabel": "Dec 29, 2026",
-    "category": "Security",
-    "titleEN": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
-    "titleIT": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
-    "excerptEN": "Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution. The vulnerability, which does...",
-    "excerptIT": "[Sicurezza] Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution. The...",
-    "icon": "🔐",
-    "link": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html"
-  },
-  {
     "id": "news-e6b1bbba",
     "date": "2026-12-29",
     "dateLabel": "Dec 29, 2026",
@@ -196,30 +232,6 @@ const NEWS = [
     "excerptIT": "[Sicurezza] Rapid deployment of AI has expanded enterprise attack surfaces with insecure MCP servers, over-privileged agents, and other issues that threat actors are all too eager to...",
     "icon": "🔐",
     "link": "https://www.darkreading.com/cybersecurity-operations/ai-adoption-risks-corrected-act-now"
-  },
-  {
-    "id": "news-30a7a1fb",
-    "date": "2026-12-29",
-    "dateLabel": "Dec 29, 2026",
-    "category": "Security",
-    "titleEN": "Codice di Gemini 4 Carbon copiato: che cosa rivelano le carte di Google",
-    "titleIT": "Codice di Gemini 4 Carbon copiato: che cosa rivelano le carte di Google",
-    "excerptEN": "Un attaccante ha copiato da un ambiente di test di Google codice di versioni di Gemini 4 Hydrogen e Gemini 4 Carbon. A novembre l'azienda aveva scritto di non poter escludere che Carbon, senza...",
-    "excerptIT": "[Sicurezza] Un attaccante ha copiato da un ambiente di test di Google codice di versioni di Gemini 4 Hydrogen e Gemini 4 Carbon. A novembre l'azienda aveva scritto di non poter escludere che...",
-    "icon": "🔐",
-    "link": "https://www.cybersecurity360.it/nuove-minacce/codice-di-gemini-4-carbon-copiato-che-cosa-rivelano-le-carte-di-google/"
-  },
-  {
-    "id": "news-aaf486c1",
-    "date": "2026-12-29",
-    "dateLabel": "Dec 29, 2026",
-    "category": "Security",
-    "titleEN": "Effetto spettatore nei SOC: quando la responsabilità condivisa diventa una vulnerabilità",
-    "titleIT": "Effetto spettatore nei SOC: quando la responsabilità condivisa diventa una vulnerabilità",
-    "excerptEN": "La visibilità di una minaccia non garantisce la capacità di reagire. Quando tutti ricevono lo stesso allarme, ciascuno può presumere che intervenga qualcun altro. L'effetto spettatore mette in...",
-    "excerptIT": "[Sicurezza] La visibilità di una minaccia non garantisce la capacità di reagire. Quando tutti ricevono lo stesso allarme, ciascuno può presumere che intervenga qualcun altro. L'effetto...",
-    "icon": "🔐",
-    "link": "https://www.cybersecurity360.it/nuove-minacce/effetto-spettatore-nei-soc-quando-la-responsabilita-condivisa-diventa-una-vulnerabilita/"
   },
   {
     "id": "news-2eab78b4",
@@ -280,18 +292,6 @@ const NEWS = [
     "excerptIT": "[Sicurezza] Google just discovered a backdoor in Debian Linux: During an audit of Debian packages, we discovered a backdoor in anacron affecting versions 2.3-46 through 2.3-53. This backdoor...",
     "icon": "🔐",
     "link": "https://www.schneier.com/blog/archives/2026/12/backdoor-in-debian-linux.html"
-  },
-  {
-    "id": "news-f73c7d57",
-    "date": "2026-12-24",
-    "dateLabel": "Dec 24, 2026",
-    "category": "Security",
-    "titleEN": "The Case for Boring Cybersecurity: Why the Basics Still Do the Heavy Lifting",
-    "titleIT": "The Case for Boring Cybersecurity: Why the Basics Still Do the Heavy Lifting",
-    "excerptEN": "Security culture works best when the dull, essential routines become the easiest thing for people to do.",
-    "excerptIT": "[Sicurezza] Security culture works best when the dull, essential routines become the easiest thing for people to do.",
-    "icon": "🔐",
-    "link": "https://www.darkreading.com/cybersecurity-operations/boring-cybersecurity-basics-still-do-heavy-lifting"
   },
   {
     "id": "news-a6842f1f",
