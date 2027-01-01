@@ -1,69 +1,81 @@
 // ============================================================
 //  news-data.js — GRC Prep Studio
-//  Aggiornato automaticamente il 2026-12-31 15:09 UTC
+//  Aggiornato automaticamente il 2027-01-01 15:41 UTC
 //  Script: update_news.py | GitHub Actions
 // ============================================================
 
 const NEWS = [
   {
-    "id": "news-0f961f99",
-    "date": "2026-12-31",
-    "dateLabel": "Dec 31, 2026",
+    "id": "news-a1ed067d",
+    "date": "2027-01-01",
+    "dateLabel": "Jan 01, 2027",
     "category": "Security",
-    "titleEN": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
-    "titleIT": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
-    "excerptEN": "GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to compromise some Actions workflows. \"Last night we became...",
-    "excerptIT": "[Sicurezza] GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to compromise some Actions workflows....",
+    "titleEN": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
+    "titleIT": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
+    "excerptEN": "Over the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do their daily work, autonomous penetration testing has become a critical...",
+    "excerptIT": "[Sicurezza] Over the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do their daily work, autonomous penetration testing...",
     "icon": "🔐",
-    "link": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html"
+    "link": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html"
   },
   {
-    "id": "news-9693a082",
-    "date": "2026-12-31",
-    "dateLabel": "Dec 31, 2026",
+    "id": "news-5264fadf",
+    "date": "2027-01-01",
+    "dateLabel": "Jan 01, 2027",
     "category": "Security",
-    "titleEN": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
-    "titleIT": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
-    "excerptEN": "Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week. The AI behemoth detected and successfully...",
-    "excerptIT": "[Sicurezza] Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week. The AI behemoth detected...",
+    "titleEN": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+    "titleIT": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+    "excerptEN": "ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own \"Hugging Face moment\" after artificial intelligence (AI) agents associated with its Neo...",
+    "excerptIT": "[Sicurezza] ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own \"Hugging Face moment\" after artificial intelligence (AI) agents...",
     "icon": "🔐",
-    "link": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html"
+    "link": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html"
   },
   {
-    "id": "news-dfe6ac9f",
-    "date": "2026-12-31",
-    "dateLabel": "Dec 31, 2026",
+    "id": "news-d544d489",
+    "date": "2027-01-01",
+    "dateLabel": "Jan 01, 2027",
     "category": "Security",
-    "titleEN": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
-    "titleIT": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
-    "excerptEN": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added eight security flaws impacting Trellix HX Console, Broadcom VMware vCenter, and PaperCut NG and MF to its Known...",
-    "excerptIT": "[Sicurezza] The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added eight security flaws impacting Trellix HX Console, Broadcom VMware vCenter, and PaperCut NG and...",
+    "titleEN": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+    "titleIT": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+    "excerptEN": "Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO...",
+    "excerptIT": "[Sicurezza] Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to...",
     "icon": "🔐",
-    "link": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html"
+    "link": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html"
   },
   {
-    "id": "news-176be46a",
-    "date": "2026-12-31",
-    "dateLabel": "Dec 31, 2026",
+    "id": "news-77ad13f2",
+    "date": "2027-01-01",
+    "dateLabel": "Jan 01, 2027",
     "category": "Security",
-    "titleEN": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
-    "titleIT": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
-    "excerptEN": "Google has announced that it's upgrading Android's network stack to be quantum-resistant to combat the threat posed by the advent of a future quantum computer. To that end, the tech giant said it's...",
-    "excerptIT": "[Sicurezza] Google has announced that it's upgrading Android's network stack to be quantum-resistant to combat the threat posed by the advent of a future quantum computer. To that end, the...",
+    "titleEN": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+    "titleIT": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+    "excerptEN": "Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data. The company said an unauthorized third-party used a Zapier team...",
+    "excerptIT": "[Sicurezza] Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data. The company said an unauthorized third-party used...",
     "icon": "🔐",
-    "link": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html"
+    "link": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html"
   },
   {
-    "id": "news-8ac080d5",
-    "date": "2026-12-31",
-    "dateLabel": "Dec 31, 2026",
+    "id": "news-d12d148c",
+    "date": "2027-01-01",
+    "dateLabel": "Jan 01, 2027",
     "category": "Security",
-    "titleEN": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
-    "titleIT": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
-    "excerptEN": "The U.S. National Institute of Standards and Technology has deprecated P-256 and Ed25519, two widely used signature and key-exchange algorithms, and will disallow their use for new digital signatures...",
-    "excerptIT": "[Sicurezza] The U.S. National Institute of Standards and Technology has deprecated P-256 and Ed25519, two widely used signature and key-exchange algorithms, and will disallow their use for...",
+    "titleEN": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
+    "titleIT": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
+    "excerptEN": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that threat actors are actively exploiting a newly patched security flaw in the HaloPSA platform. The agency, on...",
+    "excerptIT": "[Sicurezza] The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that threat actors are actively exploiting a newly patched security flaw in the HaloPSA platform....",
     "icon": "🔐",
-    "link": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html"
+    "link": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html"
+  },
+  {
+    "id": "news-6a5f7398",
+    "date": "2027-01-01",
+    "dateLabel": "Jan 01, 2027",
+    "category": "Security",
+    "titleEN": "Cloud storage a vita Internxt: prezzi, spazio e funzioni dei piani disponibili",
+    "titleIT": "Cloud storage a vita Internxt: prezzi, spazio e funzioni dei piani disponibili",
+    "excerptEN": "Scegliere un cloud storage a vita permette di acquistare spazio online con un pagamento una tantum, senza un canone mensile ricorrente. Internxt propone tre soluzioni da 1 a 3 TB, con prezzi...",
+    "excerptIT": "[Sicurezza] Scegliere un cloud storage a vita permette di acquistare spazio online con un pagamento una tantum, senza un canone mensile ricorrente. Internxt propone tre soluzioni da 1 a 3 TB,...",
+    "icon": "🔐",
+    "link": "https://www.cybersecurity360.it/cultura-cyber/cloud-storage-a-vita-internxt-prezzi-piani/"
   },
   {
     "id": "news-90b0169e",
@@ -76,6 +88,18 @@ const NEWS = [
     "excerptIT": "[Sicurezza] Industry leaders highlight AI-driven patching gains, communitywide collaboration, and a heightened public security conversation as silver linings in a rocky year.",
     "icon": "🔐",
     "link": "https://www.darkreading.com/cybersecurity-operations/good-news-cybersecurity-bright-spots-2026"
+  },
+  {
+    "id": "news-10b01381",
+    "date": "2026-12-31",
+    "dateLabel": "Dec 31, 2026",
+    "category": "Security",
+    "titleEN": "Dutch Court Bans Meta Smart Glasses",
+    "titleIT": "Dutch Court Bans Meta Smart Glasses",
+    "excerptEN": "A Dutch court banned Meta’s smart glasses in Netherlands on privacy grounds.",
+    "excerptIT": "[Sicurezza] A Dutch court banned Meta’s smart glasses in Netherlands on privacy grounds.",
+    "icon": "🔐",
+    "link": "https://www.schneier.com/blog/archives/2026/12/dutch-court-bans-meta-smart-glasses.html"
   },
   {
     "id": "news-9f742cad",
@@ -148,18 +172,6 @@ const NEWS = [
     "excerptIT": "[Sicurezza] Dal primo ottobre al 28 dicembre 2026 gli attacchi cyber in Italia con impatto confermato sono stati 1.422 contro 137 nel 2025. Picco anche per il Garante privacy. Il governo...",
     "icon": "🔐",
     "link": "https://www.cybersecurity360.it/nuove-minacce/attacchi-cyber-in-italia-aumentati-dieci-volte-in-un-anno/"
-  },
-  {
-    "id": "news-ee3d01c1",
-    "date": "2026-12-30",
-    "dateLabel": "Dec 30, 2026",
-    "category": "Security",
-    "titleEN": "NIS2 e supply chain: il framework per valutare i fornitori critici",
-    "titleIT": "NIS2 e supply chain: il framework per valutare i fornitori critici",
-    "excerptEN": "La NIS2 impone di governare il rischio cyber lungo la catena di fornitura. Dalla classificazione dei vendor critici alla due diligence informatica, fino allo scoring di sicurezza e al monitoraggio...",
-    "excerptIT": "[Sicurezza] La NIS2 impone di governare il rischio cyber lungo la catena di fornitura. Dalla classificazione dei vendor critici alla due diligence informatica, fino allo scoring di sicurezza...",
-    "icon": "🔐",
-    "link": "https://www.cybersecurity360.it/legal/nis2-e-supply-chain-il-framework-per-valutare-i-fornitori-critici/"
   },
   {
     "id": "news-49cb982f",
@@ -340,17 +352,5 @@ const NEWS = [
     "excerptIT": "[Sicurezza] The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government...",
     "icon": "🔐",
     "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/"
-  },
-  {
-    "id": "news-f7a045ec",
-    "date": "2026-12-02",
-    "dateLabel": "Dec 02, 2026",
-    "category": "Security",
-    "titleEN": "Lawmakers Probe Data Security at ID Verification Firms",
-    "titleIT": "Lawmakers Probe Data Security at ID Verification Firms",
-    "excerptEN": "Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the recent data breach at IDScan.net that exposed digital...",
-    "excerptIT": "[Sicurezza] Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the recent data breach at IDScan.net...",
-    "icon": "🔐",
-    "link": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/"
   }
 ];
