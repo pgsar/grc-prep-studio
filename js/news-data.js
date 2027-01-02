@@ -1,10 +1,46 @@
 // ============================================================
 //  news-data.js — GRC Prep Studio
-//  Aggiornato automaticamente il 2027-01-01 15:41 UTC
+//  Aggiornato automaticamente il 2027-01-02 14:19 UTC
 //  Script: update_news.py | GitHub Actions
 // ============================================================
 
 const NEWS = [
+  {
+    "id": "news-3ac684da",
+    "date": "2027-01-02",
+    "dateLabel": "Jan 02, 2027",
+    "category": "Security",
+    "titleEN": "Hackers Harvest 23,900+ WhatsApp Business Tokens to Text Customers as Real Businesses",
+    "titleIT": "Hackers Harvest 23,900+ WhatsApp Business Tokens to Text Customers as Real Businesses",
+    "excerptEN": "Attackers could send WhatsApp messages from the real numbers of banks, stores, and government agencies, using credentials collected in an ongoing campaign against the providers that send messages for...",
+    "excerptIT": "[Sicurezza] Attackers could send WhatsApp messages from the real numbers of banks, stores, and government agencies, using credentials collected in an ongoing campaign against the providers...",
+    "icon": "🔐",
+    "link": "https://thehackernews.com/2027/01/hackers-harvest-23900-whatsapp-business.html"
+  },
+  {
+    "id": "news-7e002a5a",
+    "date": "2027-01-02",
+    "dateLabel": "Jan 02, 2027",
+    "category": "Security",
+    "titleEN": "Hackers Breach AlmaLinux Bug Tracker via Suspected Zero-Day in MantisBT Software",
+    "titleIT": "Hackers Breach AlmaLinux Bug Tracker via Suspected Zero-Day in MantisBT Software",
+    "excerptEN": "AlmaLinux has reset the passwords of every account that has ever signed in to its public bug tracker, after attackers compromised the site by exploiting a flaw in MantisBT, the software the tracker...",
+    "excerptIT": "[Sicurezza] AlmaLinux has reset the passwords of every account that has ever signed in to its public bug tracker, after attackers compromised the site by exploiting a flaw in MantisBT, the...",
+    "icon": "🔐",
+    "link": "https://thehackernews.com/2027/01/hackers-breach-almalinux-bug-tracker.html"
+  },
+  {
+    "id": "news-b6222ead",
+    "date": "2027-01-02",
+    "dateLabel": "Jan 02, 2027",
+    "category": "Security",
+    "titleEN": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+    "titleIT": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+    "excerptEN": "The first known exploit chain targeting iOS 27 has emerged and threat actors are actively using it to infect targets via Apple's Safari web browser, according to new findings from iVerify and Report...",
+    "excerptIT": "[Sicurezza] The first known exploit chain targeting iOS 27 has emerged and threat actors are actively using it to infect targets via Apple's Safari web browser, according to new findings from...",
+    "icon": "🔐",
+    "link": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html"
+  },
   {
     "id": "news-a1ed067d",
     "date": "2027-01-01",
@@ -28,42 +64,6 @@ const NEWS = [
     "excerptIT": "[Sicurezza] ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own \"Hugging Face moment\" after artificial intelligence (AI) agents...",
     "icon": "🔐",
     "link": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html"
-  },
-  {
-    "id": "news-d544d489",
-    "date": "2027-01-01",
-    "dateLabel": "Jan 01, 2027",
-    "category": "Security",
-    "titleEN": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
-    "titleIT": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
-    "excerptEN": "Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO...",
-    "excerptIT": "[Sicurezza] Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to...",
-    "icon": "🔐",
-    "link": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html"
-  },
-  {
-    "id": "news-77ad13f2",
-    "date": "2027-01-01",
-    "dateLabel": "Jan 01, 2027",
-    "category": "Security",
-    "titleEN": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
-    "titleIT": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
-    "excerptEN": "Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data. The company said an unauthorized third-party used a Zapier team...",
-    "excerptIT": "[Sicurezza] Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data. The company said an unauthorized third-party used...",
-    "icon": "🔐",
-    "link": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html"
-  },
-  {
-    "id": "news-d12d148c",
-    "date": "2027-01-01",
-    "dateLabel": "Jan 01, 2027",
-    "category": "Security",
-    "titleEN": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
-    "titleIT": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
-    "excerptEN": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that threat actors are actively exploiting a newly patched security flaw in the HaloPSA platform. The agency, on...",
-    "excerptIT": "[Sicurezza] The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that threat actors are actively exploiting a newly patched security flaw in the HaloPSA platform....",
-    "icon": "🔐",
-    "link": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html"
   },
   {
     "id": "news-6a5f7398",
